@@ -13,7 +13,7 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 | Búsqueda | PubMed: `(guideline[pt] OR practice guideline[pt] OR "clinical practice guidelines"[ti]) AND (liver OR hepat* OR cirrhosis)` último mes | Guías de EASL/AASLD/ALEH/APASL/OMS nuevas |
 | Medicamentos | MinSalud resoluciones PBS (Anexos 1–4), POS Pópuli, INVIMA, MIPRES, compra centralizada hepatitis C | Cambios en financiación o registro de medicamentos de la tabla |
 | Cifras (portada) | GLOBOCAN, INS (BES, trasplantes), Rev Col Gastroenterol | Datos más recientes que reemplacen los actuales |
-| Novedades (portada) | Las 6 tarjetas | Mantener las 6 más recientes y relevantes; sin repetir años de más |
+| Novedades (portada) | Las 6 tarjetas | Mantener las 6 más recientes y relevantes. Ninguna se pierde al rotar: cada guía nueva debe estar también en guias.html y cada norma nueva en la tabla «Normas recientes» de medicamentos.html (más reciente primero) |
 
 ## Qué entregar en la pull request
 - Título: `Actualización AAAA-MM: <resumen>`.
