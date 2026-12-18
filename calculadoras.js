@@ -53,6 +53,16 @@ function albi(biliMgDl, albGdl) {
   return { score: s, grado: g };
 }
 
+// Hepatitis alcohólica
+function maddrey(tp, tpCtrl, bili) { return 4.6 * (tp - tpCtrl) + bili; }
+// Louvet et al., Hepatology 2007. Bilirrubina en mg/dL y albúmina en g/dL (se convierten a µmol/L y g/L).
+// Insuficiencia renal: creatinina > 1,3 mg/dL. Evolución de la bilirrubina: día 0 menos día 7.
+function lille(edad, albGdl, bili0, bili7, cr, tp) {
+  var b0 = bili0 * 17.1, b7 = bili7 * 17.1, ir = cr > 1.3 ? 1 : 0;
+  var r = 3.19 - 0.101 * edad + 0.147 * (albGdl * 10) + 0.0165 * (b0 - b7) - 0.206 * ir - 0.0065 * b0 - 0.0096 * tp;
+  return Math.exp(-r) / (1 + Math.exp(-r));
+}
+
 // ---- Conexión con los formularios ----
 function num(f, n) { var v = f.elements[n].value; return v === '' ? NaN : parseFloat(String(v).replace(',', '.')); }
 
@@ -83,6 +93,18 @@ var CALCS = {
     if (!allNum([s, u, p])) return null;
     return { n: fmt(apri(s, u, p), 2), l: '' };
   },
+  maddrey: function (f) {
+    var t = num(f, 'tp'), c = num(f, 'tpc'), b = num(f, 'bili');
+    if (!allNum([t, c, b])) return null;
+    var m = maddrey(t, c, b);
+    return { n: fmt(m, 1), l: '<b>' + (m >= 32 ? '≥ 32' : '&lt; 32') + '</b>' };
+  },
+  lille: function (f) {
+    var e = num(f, 'edad'), a = num(f, 'alb'), b0 = num(f, 'b0'), b7 = num(f, 'b7'), c = num(f, 'cr'), t = num(f, 'tp');
+    if (!allNum([e, a, b0, b7, c, t])) return null;
+    var s = lille(e, a, b0, b7, c, t);
+    return { n: fmt(s, 2), l: '<b>' + (s > 0.45 ? '&gt; 0,45' : '≤ 0,45') + '</b>' };
+  },
   albi: function (f) {
     var b = num(f, 'bili'), a = num(f, 'alb');
     if (!allNum([b, a])) return null;
@@ -108,5 +130,5 @@ if (typeof document !== 'undefined') {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { meldNa: meldNa, meld3: meld3, childPugh: childPugh, fib4: fib4, apri: apri, albi: albi };
+  module.exports = { meldNa: meldNa, meld3: meld3, childPugh: childPugh, fib4: fib4, apri: apri, albi: albi, maddrey: maddrey, lille: lille };
 }

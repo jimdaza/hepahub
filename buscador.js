@@ -15,6 +15,8 @@
     ['Child-Pugh', 'Calculadora', 'calculadoras.html#child-pugh', 'child pugh turcotte cirrosis funcion hepatica'],
     ['MELD-Na', 'Calculadora', 'calculadoras.html#meld-na', 'meld sodio pronostico trasplante'],
     ['MELD 3.0', 'Calculadora', 'calculadoras.html#meld-3', 'meld 3 albumina sexo pronostico trasplante'],
+    ['Maddrey', 'Calculadora', 'calculadoras.html#maddrey', 'maddrey funcion discriminante hepatitis alcoholica alcohol gravedad corticoides'],
+    ['Lille', 'Calculadora', 'calculadoras.html#lille', 'lille hepatitis alcoholica alcohol respuesta corticoides prednisolona'],
     ['ALBI', 'Calculadora', 'calculadoras.html#albi', 'albi albumina bilirrubina chc'],
     ['Encuentra un hepatólogo', 'Directorio ACH ↗', ACH, 'hepatologo especialista directorio medico ach asociacion'],
   ].map(([t, d, u, k]) => ({ t, d, u, k: norm(t + ' ' + k) }));

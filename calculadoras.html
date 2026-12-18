@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calculadoras · HepaHub Colombia</title>
-  <meta name="claude:search" content="Calculadoras de hepatología de HepaHub Colombia: FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0 y ALBI. Un menú a la izquierda elige una calculadora a la vez; el resultado aparece en grande en una franja verde azulada.">
-  <meta name="description" content="Calculadoras de hepatología: FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0 y ALBI.">
+  <meta name="claude:search" content="Calculadoras de hepatología de HepaHub Colombia: FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, Maddrey, Lille y ALBI. Un menú a la izquierda elige una calculadora a la vez; el resultado aparece en grande en una franja verde azulada.">
+  <meta name="description" content="Calculadoras de hepatología: FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, Maddrey, Lille y ALBI.">
   <link rel="icon" href="assets/icono.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,6 +42,8 @@
       <a href="#child-pugh" data-tab="child-pugh">Child-Pugh<small>Función hepática en cirrosis</small></a>
       <a href="#meld-na" data-tab="meld-na">MELD-Na<small>Pronóstico en cirrosis</small></a>
       <a href="#meld-3" data-tab="meld-3">MELD 3.0<small>Incluye sexo y albúmina</small></a>
+      <a href="#maddrey" data-tab="maddrey">Maddrey<small>Gravedad de la hepatitis alcohólica</small></a>
+      <a href="#lille" data-tab="lille">Lille<small>Respuesta a corticoides</small></a>
       <a href="#albi" data-tab="albi">ALBI<small>Función hepática en CHC</small></a>
     </nav>
 
@@ -123,6 +125,37 @@
           <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
         </form>
         <p class="note">Kim WR et al., Gastroenterology 2021. Valores &lt;1 se toman como 1; creatinina máxima 3,0; sodio 125–137; albúmina 1,5–3,5; máximo 40.</p>
+      </article>
+
+      <!-- Maddrey -->
+      <article class="panel" data-panel="maddrey">
+        <h2>Función discriminante de Maddrey</h2>
+        <form data-calc="maddrey" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="md-tp">Tiempo de protrombina del paciente</label><div class="in"><input id="md-tp" name="tp" type="number" inputmode="decimal" step="any" min="0"><span class="u">s</span></div></div>
+            <div class="field"><label for="md-tpc">Tiempo de protrombina control</label><div class="in"><input id="md-tpc" name="tpc" type="number" inputmode="decimal" step="any" min="0"><span class="u">s</span></div></div>
+            <div class="field"><label for="md-bili">Bilirrubina total</label><div class="in"><input id="md-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">4,6 × (TP del paciente − TP control) + bilirrubina. Un valor ≥ 32 define hepatitis alcohólica grave (Louvet et al., Hepatology 2007). La guía ACG 2024 prefiere MELD &gt; 20 para definir gravedad e indicar corticoides.</p>
+      </article>
+
+      <!-- Lille -->
+      <article class="panel" data-panel="lille">
+        <h2>Modelo de Lille</h2>
+        <form data-calc="lille" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="li-edad">Edad</label><div class="in"><input id="li-edad" name="edad" type="number" inputmode="decimal" step="any" min="0"><span class="u">años</span></div></div>
+            <div class="field"><label for="li-alb">Albúmina (día 0)</label><div class="in"><input id="li-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+            <div class="field"><label for="li-b0">Bilirrubina total (día 0)</label><div class="in"><input id="li-b0" name="b0" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="li-b7">Bilirrubina total (día 7)</label><div class="in"><input id="li-b7" name="b7" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="li-cr">Creatinina (día 0)</label><div class="in"><input id="li-cr" name="cr" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="li-tp">Tiempo de protrombina (día 0)</label><div class="in"><input id="li-tp" name="tp" type="number" inputmode="decimal" step="any" min="0"><span class="u">s</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">Louvet et al., Hepatology 2007. Se calcula tras 7 días de corticoides; creatinina &gt; 1,3 mg/dL cuenta como insuficiencia renal. Un valor &gt; 0,45 indica falta de respuesta; la guía ACG 2024 recomienda suspender los corticoides en ese caso y acepta también el cálculo al día 4.</p>
       </article>
 
       <!-- ALBI -->

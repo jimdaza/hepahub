@@ -86,7 +86,7 @@
   <div class="wrap">
     <h2>Rutas por condición</h2>
     <p class="lead">Los pasos clave de las guías, con la fuente de cada recomendación.</p>
-    <nav class="rtabs" aria-label="Condiciones"><a href="#ruta-masld" data-tab="ruta-masld">MASLD</a><a href="#ruta-hepatitis-c" data-tab="ruta-hepatitis-c">Hepatitis C</a><a href="#ruta-hepatitis-b" data-tab="ruta-hepatitis-b">Hepatitis B</a><a href="#ruta-cirrosis" data-tab="ruta-cirrosis">Cirrosis</a></nav>
+    <nav class="rtabs" aria-label="Condiciones"><a href="#ruta-masld" data-tab="ruta-masld">MASLD</a><a href="#ruta-alcohol" data-tab="ruta-alcohol">Alcohol</a><a href="#ruta-hepatitis-c" data-tab="ruta-hepatitis-c">Hepatitis C</a><a href="#ruta-hepatitis-b" data-tab="ruta-hepatitis-b">Hepatitis B</a><a href="#ruta-cirrosis" data-tab="ruta-cirrosis">Cirrosis</a></nav>
       <article class="rpanel" data-panel="ruta-masld">
         <ol class="rsteps">
           <li><span class="num">1</span><div><h3>A quién evaluar</h3><p>Personas con factores de riesgo cardiometabólico, enzimas hepáticas alteradas o esteatosis en imagen; en especial con diabetes tipo 2 u obesidad.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2024.04.031" target="_blank" rel="noopener">EASL 2024</a><a class="src" href="https://doi.org/10.1097/HEP.0000000000000323" target="_blank" rel="noopener">AASLD 2023</a></div></div></li>
@@ -116,6 +116,33 @@
         <div class="tools"><a href="guias.html#masld">Guías de MASLD</a></div>
         </aside>
       </article>
+      <article class="rpanel" data-panel="ruta-alcohol">
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>Preguntar por el consumo</h3><p>En toda consulta, con una herramienta breve como el AUDIT-C. Consumo de riesgo: 3 o más tragos al día (21 a la semana) en hombres y 2 o más (14 a la semana) en mujeres.</p><div class="srcs"><a class="src" href="https://doi.org/10.14309/ajg.0000000000002572" target="_blank" rel="noopener">ACG 2024</a></div></div></li>
+          <li><span class="num">2</span><div><h3>Evaluar la fibrosis</h3><p>FIB-4 y elastografía son las pruebas iniciales. El consumo activo puede bajar las plaquetas y alterar el FIB-4. Si hay daño hepático, remitir a hepatología.</p><div class="srcs"><a class="src" href="https://doi.org/10.14309/ajg.0000000000002572" target="_blank" rel="noopener">ACG 2024</a></div></div></li>
+          <li><span class="num">3</span><div><h3>Hepatitis alcohólica</h3><p>Sospecharla ante ictericia de inicio reciente con consumo intenso. Es grave si MELD &gt; 20 o Maddrey ≥ 32: hospitalizar y, sin contraindicaciones, prednisolona 40 mg/día por 4 semanas. Suspenderla si el Lille al día 7 (o al día 4) es &gt; 0,45.</p><div class="srcs"><a class="src" href="https://doi.org/10.14309/ajg.0000000000002572" target="_blank" rel="noopener">ACG 2024</a><a class="src" href="https://doi.org/10.1002/hep.21607" target="_blank" rel="noopener">Louvet 2007 (Lille)</a><a class="src" href="https://doi.org/10.1016/j.aohep.2019.04.005" target="_blank" rel="noopener">ALEH 2019</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Abstinencia y trasplante</h3><p>La abstinencia sostenida es la medida que más mejora la supervivencia. Tratar el trastorno por consumo en equipo multidisciplinario, con intervención motivacional y fármacos (baclofeno; acamprosato o naltrexona en enfermedad compensada; no disulfiram). Trasplante temprano solo en casos muy seleccionados sin respuesta al tratamiento.</p><div class="srcs"><a class="src" href="https://doi.org/10.14309/ajg.0000000000002572" target="_blank" rel="noopener">ACG 2024</a><a class="src" href="https://doi.org/10.1016/j.aohep.2019.04.005" target="_blank" rel="noopener">ALEH 2019</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>Maddrey</h3>
+          <form data-mini="mdf" autocomplete="off">
+            <div class="qf">
+              <label for="mdq-tp">TP paciente<span class="in"><input id="mdq-tp" name="tp" type="number" inputmode="decimal" min="0" step="any"><span class="u">s</span></span></label>
+              <label for="mdq-tpc">TP control<span class="in"><input id="mdq-tpc" name="tpc" type="number" inputmode="decimal" min="0" step="any"><span class="u">s</span></span></label>
+              <label for="mdq-bili">Bilirrubina<span class="in"><input id="mdq-bili" name="bili" type="number" inputmode="decimal" min="0" step="any"><span class="u">mg/dL</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="cpbar two" aria-hidden="true"><i data-c="lo">&lt; 32</i><i data-c="hi">≥ 32</i></div>
+            </div>
+          </form>
+        </div>
+
+        <div class="tools"><a href="calculadoras.html#maddrey">Maddrey</a><a href="calculadoras.html#lille">Lille</a><a href="calculadoras.html#meld-na">MELD-Na</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#alcohol">Guías de alcohol</a></div>
+        </aside>
+      </article>
+
       <article class="rpanel" data-panel="ruta-hepatitis-c">
         <ol class="rsteps">
           <li><span class="num">1</span><div><h3>Tamizaje</h3><p>Anti-VHC en personas con factores de riesgo (uso de drogas inyectadas, hemodiálisis, VIH o hepatitis B, entre otros) y en nacidos entre 1945 y 1965.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>

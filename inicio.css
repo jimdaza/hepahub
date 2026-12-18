@@ -134,6 +134,9 @@
 .cpbar i.on[data-c="A"] { background: #bfe9dc; color: #13643f; }
 .cpbar i.on[data-c="B"] { background: #8fd0c9; color: #0b4f4a; }
 .cpbar i.on[data-c="C"] { background: #2f8fa8; color: #fff; }
+.cpbar.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cpbar i.on[data-c="lo"] { background: #bfe9dc; color: #13643f; }
+.cpbar i.on[data-c="hi"] { background: #2f8fa8; color: #fff; }
 .ncards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 900px) { .ncards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .ncards { grid-template-columns: minmax(0, 1fr); } }

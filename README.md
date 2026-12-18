@@ -8,7 +8,7 @@ Sitio estático (HTML + CSS + JS, sin compilación) publicado con GitHub Pages.
 |---|---|
 | `index.html` + `inicio.css` | Portada: buscador, cifras, rutas por condición, novedades y proyecto |
 | `guias.html` | Guías por condición (una condición a la vez) |
-| `calculadoras.html` + `calculadoras.js` | FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, ALBI (una a la vez) |
+| `calculadoras.html` + `calculadoras.js` | FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, Maddrey, Lille, ALBI (una a la vez) |
 | `medicamentos.html` | INVIMA, PBS, MIPRES y principios activos por condición |
 | `acerca.html` | Proyecto, comité, contacto y eventos |
 | `aviso-legal.html` | Aviso legal y privacidad |

@@ -1,4 +1,4 @@
-// Mini calculadoras de las rutas (APRI y Child-Pugh). Usan apri(), childPugh() y fmt() de calculadoras.js.
+// Mini calculadoras de las rutas (APRI, Child-Pugh y Maddrey). Usan apri(), childPugh(), maddrey() y fmt() de calculadoras.js.
 {
   const num = (f, n) => { const v = f.elements[n].value; return v === '' ? NaN : parseFloat(String(v).replace(',', '.')); };
   const ok = (a) => a.every((x) => isFinite(x) && x > 0);
@@ -31,5 +31,17 @@
       segs.forEach((x) => x.classList.toggle('on', x.dataset.c === r.clase));
     };
     f.addEventListener('input', run); f.addEventListener('change', run); f.addEventListener('submit', (e) => e.preventDefault()); run();
+  });
+
+  document.querySelectorAll('form[data-mini="mdf"]').forEach((f) => {
+    const out = f.querySelector('.qn'), segs = f.querySelectorAll('.cpbar i');
+    const run = () => {
+      const t = num(f, 'tp'), c = num(f, 'tpc'), b = num(f, 'bili');
+      if (!ok([t, c, b])) { out.textContent = '—'; segs.forEach((x) => x.classList.remove('on')); return; }
+      const v = maddrey(t, c, b);
+      out.textContent = fmt(v, 1);
+      segs.forEach((x) => x.classList.toggle('on', x.dataset.c === (v >= 32 ? 'hi' : 'lo')));
+    };
+    f.addEventListener('input', run); f.addEventListener('submit', (e) => e.preventDefault()); run();
   });
 }
