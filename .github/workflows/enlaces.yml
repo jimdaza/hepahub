@@ -22,10 +22,12 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           # 403/429: varios sitios oficiales bloquean robots aunque el enlace sirva.
+          # INS y POS Pópuli no responden a servidores fuera de Colombia; los revisa la revisión mensual.
           # --insecure: el sitio de la UdeA usa un certificado que el revisor no reconoce.
           args: >-
             --no-progress --max-retries 3 --timeout 60 --max-redirects 10 --insecure
             --accept '200..=299,403,429'
+            --exclude 'ins\.gov\.co' --exclude 'pospopuli\.minsalud\.gov\.co'
             './**/*.html'
           output: ./enlaces.md
           fail: false
