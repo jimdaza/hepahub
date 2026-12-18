@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medicamentos · HepaHub Colombia</title>
+  <meta name="claude:search" content="Página de medicamentos de hepatología en Colombia de HepaHub: accesos al registro sanitario del INVIMA, al Plan de Beneficios en Salud 2026 y a MIPRES, y una tabla por condición con grupo terapéutico, principios activos y financiación (PBS, compra centralizada o MIPRES).">
+  <meta name="description" content="Medicamentos de hepatología en Colombia: registro INVIMA, Plan de Beneficios en Salud y MIPRES.">
+  <link rel="icon" href="assets/icono.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="index.html" aria-label="HepaHub, inicio"><img src="assets/logo-horizontal.png" alt="HepaHub"></a>
+    <nav class="main">
+      <a href="guias.html">Guías</a>
+      <a href="calculadoras.html">Calculadoras</a>
+      <a href="medicamentos.html" aria-current="page">Medicamentos</a>
+      <a href="https://higadocolombia.org/inicio/directorio/" target="_blank" rel="noopener">Hepatólogos ↗</a>
+      <a href="acerca.html">Acerca de</a>
+    </nav>
+  </div>
+</header>
+
+<div class="pagehead">
+  <div class="wrap">
+    <h1>Medicamentos</h1>
+    <p>Registro sanitario, cobertura en el Plan de Beneficios 2026 y prescripción por MIPRES.</p>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="cards four">
+    <a class="card" href="https://invima.gov.co/consulta-registros-sanitarios" target="_blank" rel="noopener">
+      <h3>Registro sanitario</h3>
+      <p>Validez y estado del registro por nombre, principio activo o número.</p>
+      <span class="go">INVIMA ↗</span>
+    </a>
+    <a class="card" href="https://pospopuli.minsalud.gov.co/PospopuliWeb/paginas/home.aspx" target="_blank" rel="noopener">
+      <h3>¿Lo cubre la UPC?</h3>
+      <p>Buscador oficial de cobertura por medicamento, con sus aclaraciones de uso.</p>
+      <span class="go">POS Pópuli ↗</span>
+    </a>
+    <a class="card" href="https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202765%20de%202025.pdf" target="_blank" rel="noopener">
+      <h3>Plan de Beneficios 2026</h3>
+      <p>Resolución 2765 de 2025 y su Anexo 1 de medicamentos. Exclusiones: Resolución 695 de 2026.</p>
+      <span class="go">MinSalud ↗</span>
+    </a>
+    <a class="card" href="https://minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VP/DOA/OAS/generalidades-mipres-2026.pdf" target="_blank" rel="noopener">
+      <h3>MIPRES</h3>
+      <p>Prescripción de lo no financiado con la UPC y de usos no incluidos en el registro sanitario.</p>
+      <span class="go">Generalidades 2026 ↗</span>
+    </a>
+  </div>
+
+  <section class="block">
+    <h2>Medicamentos por condición y su financiación</h2>
+    <div class="table-wrap">
+      <table class="meds">
+        <thead><tr><th>Grupo terapéutico</th><th>Principios activos</th><th>Financiación en Colombia</th></tr></thead>
+        <tbody>
+          <tr class="grp"><th colspan="3">Hepatitis C</th></tr>
+          <tr><td>Antivirales de acción directa</td><td>Sofosbuvir/velpatasvir, glecaprevir/pibrentasvir; rescate: sofosbuvir/velpatasvir/voxilaprevir</td><td><span class="tag c">Compra centralizada</span><small>MinSalud; fuera del Anexo 1</small></td></tr>
+
+          <tr class="grp"><th colspan="3">Hepatitis B</th></tr>
+          <tr><td>Análogos de nucleós(t)idos</td><td>Entecavir, tenofovir</td><td><span class="tag p">PBS</span><small>Anexo 1</small></td></tr>
+          <tr><td></td><td>Tenofovir alafenamida</td><td><span class="tag q">Por confirmar</span><small>No aparece nombrado en el Anexo 1</small></td></tr>
+
+          <tr class="grp"><th colspan="3">Cirrosis y complicaciones</th></tr>
+          <tr><td>Betabloqueadores no selectivos</td><td>Propranolol, carvedilol</td><td><span class="tag p">PBS</span><small>Por grupo ATC (C07AA, C07AG)</small></td></tr>
+          <tr><td>Diuréticos</td><td>Espironolactona, furosemida</td><td><span class="tag p">PBS</span><small>Grupo ATC C03DA; furosemida en Anexo 1</small></td></tr>
+          <tr><td>Encefalopatía hepática</td><td>Lactulosa, rifaximina</td><td><span class="tag p">PBS</span><small>Anexo 1</small></td></tr>
+          <tr><td>Vasoactivos y expansores</td><td>Terlipresina, albúmina humana</td><td><span class="tag p">PBS</span><small>Anexo 1</small></td></tr>
+
+          <tr class="grp"><th colspan="3">Colangitis biliar primaria</th></tr>
+          <tr><td>Primera línea</td><td>Ácido ursodesoxicólico</td><td><span class="tag p">PBS</span><small>Anexo 1</small></td></tr>
+          <tr><td>Segunda línea</td><td>Agonistas PPAR (elafibranor, seladelpar), fibratos</td><td><span class="tag m">MIPRES</span><small>Confirmar registro y cobertura</small></td></tr>
+
+          <tr class="grp"><th colspan="3">Hepatitis autoinmune</th></tr>
+          <tr><td>Corticoides</td><td>Prednisolona, budesonida</td><td><span class="tag p">PBS</span><small>Anexo 1</small></td></tr>
+          <tr><td>Inmunosupresores</td><td>Azatioprina, micofenolato</td><td><span class="tag p">PBS</span><small>Anexo 1</small></td></tr>
+
+          <tr class="grp"><th colspan="3">Carcinoma hepatocelular</th></tr>
+          <tr><td>Inmunoterapia combinada</td><td>Atezolizumab + bevacizumab</td><td><span class="tag p">PBS</span><small>Anexo 1</small></td></tr>
+          <tr><td>Inhibidores de tirosina cinasa</td><td>Sorafenib, lenvatinib</td><td><span class="tag p">PBS</span><small>Anexo 1</small></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Según el Anexo 1 de la Resolución 2765 de 2025 (vigencia 2026), revisado en diciembre de 2026. Algunas filas del Anexo 1 limitan la financiación a usos específicos (artículo 35); la aclaración de cada medicamento se consulta en POS Pópuli.</p>
+
+    <div class="callout">
+      <strong>Hepatitis C.</strong> Los antivirales de acción directa se adquieren por compra centralizada del MinSalud desde 2017. En 2026, la <a href="https://www.minsalud.gov.co/CC/Noticias/2026/Paginas/mas-personas-podran-acceder-a-tratamientos-para-la-hepatitis-c.aspx" target="_blank" rel="noopener">Resolución 453</a> declaró razones de interés público para licencias obligatorias de sofosbuvir/velpatasvir y sofosbuvir/velpatasvir/voxilaprevir.
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap row">
+    <span>HepaHub Colombia · Proyecto DHH · <a href="mailto:g.gastrohepatologia@udea.edu.co">g.gastrohepatologia@udea.edu.co</a></span>
+    <span>Sitio informativo · <a href="aviso-legal.html">Aviso legal</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

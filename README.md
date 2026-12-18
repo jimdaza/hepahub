@@ -1,0 +1,47 @@
+# HepaHub Colombia — hepahub.org
+
+Sitio estático (HTML + CSS + JS, sin compilación) publicado con GitHub Pages.
+
+## Estructura
+
+| Archivo | Contenido |
+|---|---|
+| `index.html` | Portada con accesos a cada sección |
+| `guias.html` | Guías por condición (una condición a la vez) |
+| `calculadoras.html` + `calculadoras.js` | MELD-Na, MELD 3.0, Child-Pugh, FIB-4, APRI, ALBI (una a la vez) |
+| `medicamentos.html` | INVIMA, PBS, MIPRES y principios activos por condición |
+| `acerca.html` | Proyecto, comité, contacto y eventos |
+| `aviso-legal.html` | Aviso legal y privacidad |
+| `tabs.js` | Muestra un panel a la vez en guías y calculadoras |
+| `styles.css` | Colores y estilos |
+| `assets/` | Logos e ícono |
+| `CNAME` | Dominio `hepahub.org` |
+
+Para agregar una guía: en `guias.html`, copiar una línea `<li>…</li>` de la condición y cambiar el enlace, el título (`class="t"`) y la fuente (`class="m"`).
+
+Para editar contenido: abrir el `.html` en GitHub, lápiz ✏️, cambiar el texto o el enlace, "Commit changes". El sitio se actualiza en 1–2 minutos.
+
+## Publicar (una sola vez)
+
+1. En GitHub (cuenta `jimdaza`) crear un repositorio público llamado `hepahub`.
+2. Subir todos los archivos de esta carpeta (Add file → Upload files), incluidos `CNAME` y `.nojekyll`.
+3. Settings → Pages → Source: **Deploy from a branch** → `main` / `(root)` → Save.
+4. En Settings → Pages → Custom domain escribir `hepahub.org` y guardar.
+
+## DNS en Porkbun (hepahub.org)
+
+Borrar los registros por defecto de Porkbun (ALIAS/CNAME de "parking") y crear:
+
+| Tipo | Host | Respuesta |
+|---|---|---|
+| A | *(vacío)* | 185.199.108.153 |
+| A | *(vacío)* | 185.199.109.153 |
+| A | *(vacío)* | 185.199.110.153 |
+| A | *(vacío)* | 185.199.111.153 |
+| AAAA | *(vacío)* | 2606:50c0:8000::153 |
+| AAAA | *(vacío)* | 2606:50c0:8001::153 |
+| AAAA | *(vacío)* | 2606:50c0:8002::153 |
+| AAAA | *(vacío)* | 2606:50c0:8003::153 |
+| CNAME | www | jimdaza.github.io |
+
+Cuando GitHub verifique el dominio (minutos a 24 h), activar **Enforce HTTPS** en Settings → Pages.

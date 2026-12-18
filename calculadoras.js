@@ -1,0 +1,112 @@
+// Calculadoras HepaHub. Todo se calcula en el navegador; no se envían datos.
+
+function allNum(arr) { return arr.every(function (x) { return typeof x === 'number' && isFinite(x) && x > 0; }); }
+function fmt(x, d) { return x.toFixed(d).replace('.', ','); }
+function clamp(x, lo, hi) { return Math.min(Math.max(x, lo), hi); }
+
+// ---- Funciones de cálculo (puras, para poder probarlas) ----
+function meldNa(bili, inr, cr, na, dial) {
+  bili = Math.max(bili, 1); inr = Math.max(inr, 1); cr = Math.max(cr, 1);
+  if (dial || cr > 4) cr = 4;
+  var meld = 0.957 * Math.log(cr) + 0.378 * Math.log(bili) + 1.120 * Math.log(inr) + 0.643;
+  meld = Math.round(meld * 10); // OPTN: MELD(i) redondeado a décimas y multiplicado por 10
+  if (meld > 11) {
+    var n = clamp(na, 125, 137);
+    meld = meld + 1.32 * (137 - n) - (0.033 * meld * (137 - n));
+  }
+  return Math.min(Math.round(meld), 40);
+}
+
+function meld3(female, bili, inr, cr, na, alb, dial) {
+  bili = Math.max(bili, 1); inr = Math.max(inr, 1); cr = Math.max(cr, 1);
+  if (dial || cr > 3) cr = 3;
+  na = clamp(na, 125, 137);
+  alb = clamp(alb, 1.5, 3.5);
+  var s = 1.33 * (female ? 1 : 0)
+    + 4.56 * Math.log(bili)
+    + 0.82 * (137 - na)
+    - 0.24 * (137 - na) * Math.log(bili)
+    + 9.09 * Math.log(inr)
+    + 11.14 * Math.log(cr)
+    + 1.85 * (3.5 - alb)
+    - 1.83 * (3.5 - alb) * Math.log(cr)
+    + 6;
+  return Math.min(Math.round(s), 40);
+}
+
+function childPugh(bili, alb, inr, asc, enc) {
+  var p = 0;
+  p += bili < 2 ? 1 : (bili <= 3 ? 2 : 3);
+  p += alb > 3.5 ? 1 : (alb >= 2.8 ? 2 : 3);
+  p += inr < 1.7 ? 1 : (inr <= 2.3 ? 2 : 3);
+  p += asc + enc;
+  var clase = p <= 6 ? 'A' : (p <= 9 ? 'B' : 'C');
+  return { puntos: p, clase: clase };
+}
+
+function fib4(edad, ast, alt, plt) { return (edad * ast) / (plt * Math.sqrt(alt)); }
+function apri(ast, uln, plt) { return ((ast / uln) / plt) * 100; }
+function albi(biliMgDl, albGdl) {
+  var biliUmol = biliMgDl * 17.1, albGl = albGdl * 10;
+  var s = Math.log10(biliUmol) * 0.66 + albGl * -0.085;
+  var g = s <= -2.60 ? 1 : (s <= -1.39 ? 2 : 3);
+  return { score: s, grado: g };
+}
+
+// ---- Conexión con los formularios ----
+function num(f, n) { var v = f.elements[n].value; return v === '' ? NaN : parseFloat(String(v).replace(',', '.')); }
+
+var CALCS = {
+  meldna: function (f) {
+    var b = num(f, 'bili'), i = num(f, 'inr'), c = num(f, 'cr'), n = num(f, 'na');
+    if (!allNum([b, i, c, n])) return null;
+    return { n: meldNa(b, i, c, n, f.elements.dial.checked), l: 'puntos' };
+  },
+  meld3: function (f) {
+    var b = num(f, 'bili'), i = num(f, 'inr'), c = num(f, 'cr'), n = num(f, 'na'), a = num(f, 'alb');
+    if (!allNum([b, i, c, n, a])) return null;
+    return { n: meld3(f.elements.sexo.value === 'f', b, i, c, n, a, f.elements.dial.checked), l: 'puntos' };
+  },
+  cp: function (f) {
+    var b = num(f, 'bili'), a = num(f, 'alb'), i = num(f, 'inr');
+    if (!allNum([b, a, i])) return null;
+    var r = childPugh(b, a, i, parseInt(f.elements.asc.value, 10), parseInt(f.elements.enc.value, 10));
+    return { n: r.puntos, l: 'puntos · <b>clase ' + r.clase + '</b>' };
+  },
+  fib4: function (f) {
+    var e = num(f, 'edad'), s = num(f, 'ast'), l = num(f, 'alt'), p = num(f, 'plt');
+    if (!allNum([e, s, l, p])) return null;
+    return { n: fmt(fib4(e, s, l, p), 2), l: '' };
+  },
+  apri: function (f) {
+    var s = num(f, 'ast'), u = num(f, 'uln'), p = num(f, 'plt');
+    if (!allNum([s, u, p])) return null;
+    return { n: fmt(apri(s, u, p), 2), l: '' };
+  },
+  albi: function (f) {
+    var b = num(f, 'bili'), a = num(f, 'alb');
+    if (!allNum([b, a])) return null;
+    var r = albi(b, a);
+    return { n: fmt(r.score, 2), l: '<b>grado ' + r.grado + '</b>' };
+  }
+};
+
+if (typeof document !== 'undefined') {
+  document.querySelectorAll('form[data-calc]').forEach(function (f) {
+    var box = f.querySelector('.out > div');
+    var run = function () {
+      var r = CALCS[f.dataset.calc](f);
+      box.innerHTML = r
+        ? '<span class="n">' + r.n + '</span>' + (r.l ? ' <span class="l">' + r.l + '</span>' : '')
+        : '<span class="n">—</span>';
+    };
+    f.addEventListener('input', run);
+    f.addEventListener('change', run);
+    f.addEventListener('reset', function () { setTimeout(run, 0); });
+    f.addEventListener('submit', function (e) { e.preventDefault(); });
+  });
+}
+
+if (typeof module !== 'undefined') {
+  module.exports = { meldNa: meldNa, meld3: meld3, childPugh: childPugh, fib4: fib4, apri: apri, albi: albi };
+}
