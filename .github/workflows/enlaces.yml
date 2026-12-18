@@ -22,8 +22,9 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           # 403/429: varios sitios oficiales bloquean robots aunque el enlace sirva.
+          # --insecure: el sitio de la UdeA usa un certificado que el revisor no reconoce.
           args: >-
-            --no-progress --max-retries 3 --timeout 30
+            --no-progress --max-retries 3 --timeout 60 --max-redirects 10 --insecure
             --accept '200..=299,403,429'
             './**/*.html'
           output: ./enlaces.md
