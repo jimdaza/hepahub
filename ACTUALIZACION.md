@@ -8,8 +8,8 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 ## Fuentes a revisar
 | Sección | Fuente | Qué buscar |
 |---|---|---|
-| Guías Colombia | MinSalud (gpc.minsalud.gov.co, minsalud.gov.co normativa), IETS, ACH (higadocolombia.org) | GPC o vías clínicas nuevas/actualizadas de hepatitis B y C, MASLD, cirrosis, CHC, autoinmunes |
-| Guías internacionales | EASL (Journal of Hepatology), AASLD (Hepatology/aasld.org), ALEH, OMS | Guías o actualizaciones publicadas desde la última revisión; enlazar por DOI |
+| Guías Colombia | MinSalud (gpc.minsalud.gov.co, minsalud.gov.co normativa), IETS, ACH (higadocolombia.org) | GPC o vías clínicas nuevas/actualizadas de hepatitis B y C, MASLD, enfermedad por alcohol, cirrosis, CHC, autoinmunes |
+| Guías internacionales | EASL (Journal of Hepatology), AASLD (Hepatology/aasld.org), ACG (Am J Gastroenterol), ALEH, OMS | Guías o actualizaciones publicadas desde la última revisión; enlazar por DOI |
 | Búsqueda | PubMed: `(guideline[pt] OR practice guideline[pt] OR "clinical practice guidelines"[ti]) AND (liver OR hepat* OR cirrhosis)` último mes | Guías de EASL/AASLD/ALEH/APASL/OMS nuevas |
 | Medicamentos | MinSalud resoluciones PBS (Anexos 1–4), POS Pópuli, INVIMA, MIPRES, compra centralizada hepatitis C | Cambios en financiación o registro de medicamentos de la tabla |
 | Cifras (portada) | GLOBOCAN, INS (BES, trasplantes), Rev Col Gastroenterol | Datos más recientes que reemplacen los actuales |
