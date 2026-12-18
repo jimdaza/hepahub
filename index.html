@@ -4,15 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HepaHub Colombia</title>
-  <meta name="claude:search" content="Portada de HepaHub Colombia, un sitio de hepatología con accesos a guías clínicas, calculadoras (MELD, Child-Pugh, FIB-4), medicamentos y directorio de especialistas. Banda azul marino con cuatro tarjetas blancas y logo HepaHub.">
+  <meta name="claude:search" content="Portada de HepaHub Colombia: buscador de guías y calculadoras de hepatología, cuatro accesos redondos, novedades, rutas por condición con sus fuentes, cifras de hepatología en Colombia con su fuente y fotos del proyecto DHH. Colores azul marino y verde azulado del logo.">
   <meta name="description" content="Hepatología en Colombia: guías de práctica clínica, calculadoras, medicamentos y especialistas, con enlace directo a las fuentes oficiales.">
   <link rel="icon" href="assets/icono.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="inicio.css">
 </head>
-<body>
+<body class="home">
 
 <header class="site">
   <div class="wrap bar">
@@ -27,62 +28,217 @@
   </div>
 </header>
 
-<div class="hero">
+<!-- Portada -->
+<section class="intro">
   <div class="wrap">
-    <h1>Hepatología en Colombia, en un solo lugar</h1>
-    <p>Guías, calculadoras, medicamentos y especialistas, con enlace directo a las fuentes oficiales.</p>
+    <img class="emblem" src="assets/icono-grande.png" alt="" width="128" height="128">
+    <h1>Hepatología al día</h1>
+    <p class="sub">Guías, calculadoras y recursos de hepatología en Colombia.</p>
 
-    <div class="tiles">
-      <a class="tile" href="guias.html">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 5.5c3-1.2 6-1 9 1v13c-3-2-6-2.2-9-1z"/><path d="M21 5.5c-3-1.2-6-1-9 1v13c3-2 6-2.2 9-1z"/></svg></div>
-        <b>Guías</b><span>Colombia, ALEH, AASLD y EASL por condición</span>
-      </a>
-      <a class="tile" href="calculadoras.html">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg></div>
-        <b>Calculadoras</b><span>MELD-Na, MELD 3.0, Child-Pugh, FIB-4, APRI, ALBI</span>
-      </a>
-      <a class="tile" href="medicamentos.html">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></svg></div>
-        <b>Medicamentos</b><span>Registro INVIMA, PBS y MIPRES</span>
-      </a>
-      <a class="tile" href="https://higadocolombia.org/inicio/directorio/" target="_blank" rel="noopener">
-        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></div>
-        <b>Hepatólogos ↗</b><span>Directorio de la Asociación Colombiana de Hepatología</span>
-      </a>
+    <div class="search" role="search">
+      <label for="q" class="sr">Buscar una guía o calculadora</label>
+      <svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="Buscar: FIB-4, cirrosis, MELD…" aria-controls="q-res" aria-expanded="false">
+      <ul id="q-res" class="results" role="listbox" hidden></ul>
+    </div>
+
+    <nav class="doors" aria-label="Secciones">
+      <a href="guias.html"><span class="ring"><svg viewBox="0 0 24 24"><path d="M3 5.5c3-1.2 6-1 9 1v13c-3-2-6-2.2-9-1z"/><path d="M21 5.5c-3-1.2-6-1-9 1v13c3-2 6-2.2 9-1z"/></svg></span>Guías</a>
+      <a href="calculadoras.html"><span class="ring"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg></span>Calculadoras</a>
+      <a href="medicamentos.html"><span class="ring"><svg viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></svg></span>Medicamentos</a>
+      <a href="https://higadocolombia.org/inicio/directorio/" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span>Hepatólogos ↗</a>
+    </nav>
+  </div>
+</section>
+
+<!-- Cifras -->
+<section class="figures">
+  <div class="wrap">
+    <h2>Hepatología en Colombia en cifras</h2>
+    <div class="nums">
+      <div>
+        <strong>2.454</strong>
+        <p>muertes estimadas por cáncer de hígado en un año, la séptima causa de muerte por cáncer</p>
+        <a href="https://gco.iarc.who.int/media/globocan/factsheets/populations/170-colombia-fact-sheet.pdf" target="_blank" rel="noopener">GLOBOCAN, IARC</a>
+      </div>
+      <div>
+        <strong>687.861</strong>
+        <p>años de vida saludable perdidos por enfermedad hepática entre 2009 y 2016</p>
+        <a href="https://doi.org/10.22516/25007440.1007" target="_blank" rel="noopener">Rev Col Gastroenterol, 2023</a>
+      </div>
+      <div>
+        <strong>296</strong>
+        <p>trasplantes de hígado realizados en 2025</p>
+        <a href="https://consultorsalud.com/ins-balance-trasplantes-lista-espera-donacion/" target="_blank" rel="noopener">INS, Red de Donación y Trasplantes</a>
+      </div>
+      <div>
+        <strong>+28,5 %</strong>
+        <p>casos de hepatitis C notificados en 2025 frente a 2024 (a la semana 28), con más tamizaje</p>
+        <a href="https://www.ins.gov.co/Noticias/Paginas/Estrategias-de-tamizaje-revelan-mayor-incidencia-de-hepatitis-en-Colombia.aspx" target="_blank" rel="noopener">Instituto Nacional de Salud</a>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
-<main class="wrap">
-  <section class="block">
-    <h2>Calculadoras</h2>
-    <div class="chips">
-      <a href="calculadoras.html#meld-na">MELD-Na</a>
-      <a href="calculadoras.html#meld-3">MELD 3.0</a>
-      <a href="calculadoras.html#child-pugh">Child-Pugh</a>
-      <a href="calculadoras.html#fib-4">FIB-4</a>
-      <a href="calculadoras.html#apri">APRI</a>
-      <a href="calculadoras.html#albi">ALBI</a>
-    </div>
-  </section>
 
-  <section class="block">
-    <div class="cards">
-      <a class="card" href="https://extension.medicinaudea.co/eventos/digital-hepatology-hub-summit-2025/" target="_blank" rel="noopener">
-        <p style="margin-bottom:4px">Evento · 24–26 nov. 2025 · Medellín</p>
-        <h3>HepaHub-DHH Summit 2025</h3>
-        <p>Hepatología clínica y quirúrgica, investigación e inteligencia artificial, en la Universidad de Antioquia.</p>
-        <span class="go">Ver el evento ↗</span>
-      </a>
-      <a class="card" href="acerca.html">
-        <p style="margin-bottom:4px">Proyecto DHH</p>
-        <h3>Sobre HepaHub</h3>
-        <p>Una iniciativa de la Universidad de Antioquia y la Facultad de Medicina de Mannheim (Universidad de Heidelberg).</p>
-        <span class="go">Conocer más</span>
-      </a>
+<!-- Rutas por condición -->
+<section class="band routes">
+  <div class="wrap">
+    <h2>Rutas por condición</h2>
+    <p class="lead">Los pasos clave de las guías, con la fuente de cada recomendación.</p>
+    <nav class="rtabs" aria-label="Condiciones"><a href="#ruta-masld" data-tab="ruta-masld">MASLD</a><a href="#ruta-hepatitis-c" data-tab="ruta-hepatitis-c">Hepatitis C</a><a href="#ruta-hepatitis-b" data-tab="ruta-hepatitis-b">Hepatitis B</a><a href="#ruta-cirrosis" data-tab="ruta-cirrosis">Cirrosis</a></nav>
+      <article class="rpanel" data-panel="ruta-masld">
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>A quién evaluar</h3><p>Personas con factores de riesgo cardiometabólico, enzimas hepáticas alteradas o esteatosis en imagen; en especial con diabetes tipo 2 u obesidad.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2024.04.031" target="_blank" rel="noopener">EASL 2024</a><a class="src" href="https://doi.org/10.1097/HEP.0000000000000323" target="_blank" rel="noopener">AASLD 2023</a></div></div></li>
+          <li><span class="num">2</span><div><h3>FIB-4 como primer paso</h3><p>Menor de 1,3: riesgo bajo de fibrosis avanzada; seguimiento en atención primaria y repetir cada 1 a 3 años. Desde los 65 años el corte es 2,0; poco preciso antes de los 35.</p><div class="srcs"><a class="src" href="https://doi.org/10.1097/HEP.0000000000000323" target="_blank" rel="noopener">AASLD 2023</a><a class="src" href="https://doi.org/10.1016/j.jhep.2024.04.031" target="_blank" rel="noopener">EASL 2024</a></div></div></li>
+          <li><span class="num">3</span><div><h3>Elastografía si FIB-4 ≥ 1,3</h3><p>Elastografía de transición: menos de 8 kPa descarta fibrosis avanzada; 12 kPa o más la hace probable.</p><div class="srcs"><a class="src" href="https://doi.org/10.1097/HEP.0000000000000323" target="_blank" rel="noopener">AASLD 2023</a><a class="src" href="https://doi.org/10.1016/j.jhep.2024.04.031" target="_blank" rel="noopener">EASL 2024</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Manejo y remisión</h3><p>Cambios en el estilo de vida y control de comorbilidades en todos. Remitir a hepatología si la fibrosis avanzada es probable, el FIB-4 supera 2,67 o las transaminasas siguen elevadas más de 6 meses.</p><div class="srcs"><a class="src" href="https://doi.org/10.1097/HEP.0000000000000323" target="_blank" rel="noopener">AASLD 2023</a><a class="src" href="https://doi.org/10.1016/j.jhep.2024.04.031" target="_blank" rel="noopener">EASL 2024</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>FIB-4</h3>
+          <form id="fib4q" autocomplete="off">
+            <div class="qf">
+              <label for="fq-edad">Edad<span class="in"><input id="fq-edad" type="number" inputmode="numeric" min="0" step="1"><span class="u">años</span></span></label>
+              <label for="fq-plt">Plaquetas<span class="in"><input id="fq-plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
+              <label for="fq-ast">AST<span class="in"><input id="fq-ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
+              <label for="fq-alt">ALT<span class="in"><input id="fq-alt" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn" id="fq-n">—</span>
+              <div class="scale" aria-hidden="true">
+                <div class="bar"><i class="z1"></i><i class="z2"></i><i class="z3"></i><b id="fq-mark" hidden></b></div>
+                <div class="ticks"><span id="fq-low" style="left:32.5%">1,3</span><span style="left:66.75%">2,67</span></div>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="tools"><a href="guias.html#masld">Guías de MASLD</a></div>
+        </aside>
+      </article>
+      <article class="rpanel" data-panel="ruta-hepatitis-c">
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>Tamizaje</h3><p>Anti-VHC en personas con factores de riesgo (uso de drogas inyectadas, hemodiálisis, VIH o hepatitis B, entre otros) y en nacidos entre 1945 y 1965.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>
+          <li><span class="num">2</span><div><h3>Confirmar viremia</h3><p>Si el anti-VHC es reactivo, ARN-VHC cuantitativo: un resultado positivo confirma la infección crónica.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>
+          <li><span class="num">3</span><div><h3>Evaluar fibrosis</h3><p>Elastografía o FibroTest; si no hay disponibilidad, APRI o FIB-4, para identificar cirrosis antes de tratar.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Tratar y confirmar curación</h3><p>Sin cirrosis ni tratamiento previo: sofosbuvir/velpatasvir 12 semanas o glecaprevir/pibrentasvir 8 semanas. Curación: ARN indetectable 12 semanas después de terminar. Con cirrosis, control cada 6 meses aun curado.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a><a class="src co" href="https://www.minsalud.gov.co/CC/Noticias/2026/Paginas/mas-personas-podran-acceder-a-tratamientos-para-la-hepatitis-c.aspx" target="_blank" rel="noopener">Resolución 453 de 2026</a><a class="src" href="https://doi.org/10.1016/j.jhep.2020.08.018" target="_blank" rel="noopener">EASL 2020</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>APRI</h3>
+          <form data-mini="apri" data-ticks='[]' autocomplete="off">
+            <div class="qf">
+              <label for="apc-ast">AST<span class="in"><input id="apc-ast" name="ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
+              <label for="apc-uln">LSN de AST<span class="in"><input id="apc-uln" name="uln" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="u">U/L</span></span></label>
+              <label for="apc-plt">Plaquetas<span class="in"><input id="apc-plt" name="plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="scale" aria-hidden="true"><div class="bar plain"><b hidden></b></div><div class="ticks"></div></div>
+            </div>
+            <p class="qnote">La vía clínica de MinSalud (2018) incluye APRI y FIB-4 cuando no hay elastografía, sin fijar puntos de corte. LSN: límite superior normal.</p>
+          </form>
+        </div>
+
+        <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-c">Guías de hepatitis C</a><a href="medicamentos.html">Medicamentos</a></div>
+        </aside>
+      </article>
+      <article class="rpanel" data-panel="ruta-hepatitis-b">
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>Evaluación inicial</h3><p>HBsAg positivo: HBeAg, ADN-VHB, ALT y plaquetas; además pruebas para VIH, hepatitis C y hepatitis delta.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a></div></div></li>
+          <li><span class="num">2</span><div><h3>Evaluar fibrosis</h3><p>Elastografía o FibroTest. Con recursos limitados: APRI mayor de 2 sugiere cirrosis en adultos (la OMS bajó el umbral a 1,0 en 2024); también FIB-4.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a><a class="src" href="https://discovery.ucl.ac.uk/10209620/1/Liguori%20WHO%20HBV%202024.pdf" target="_blank" rel="noopener">OMS 2024</a></div></div></li>
+          <li><span class="num">3</span><div><h3>¿A quién tratar?</h3><p>Colombia (2016): toda cirrosis, y sin cirrosis con ALT persistentemente elevada y ADN-VHB mayor de 20.000 UI/mL. EASL (2025) amplía: ADN mayor de 2.000 UI/mL con ALT elevada o fibrosis significativa, y cirrosis con ADN detectable.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a><a class="src" href="https://doi.org/10.1016/j.jhep.2025.03.018" target="_blank" rel="noopener">EASL 2025</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Tratamiento y vigilancia</h3><p>Entecavir o tenofovir de primera línea. Ecografía y alfafetoproteína cada 6 meses en cirrosis, antecedente familiar de CHC o mayores de 40 años con ADN mayor de 2.000 UI/mL.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>APRI</h3>
+          <form data-mini="apri" data-ticks='[{"v": 1, "l": "1,0"}, {"v": 2, "l": "2"}]' autocomplete="off">
+            <div class="qf">
+              <label for="apb-ast">AST<span class="in"><input id="apb-ast" name="ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
+              <label for="apb-uln">LSN de AST<span class="in"><input id="apb-uln" name="uln" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="u">U/L</span></span></label>
+              <label for="apb-plt">Plaquetas<span class="in"><input id="apb-plt" name="plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="scale" aria-hidden="true"><div class="bar plain"><b hidden></b></div><div class="ticks"></div></div>
+            </div>
+            <p class="qnote">Umbral de cirrosis en adultos: 2 según la guía colombiana (2016); 1,0 según la OMS (2024). LSN: límite superior normal.</p>
+          </form>
+        </div>
+
+        <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-b">Guías de hepatitis B</a><a href="medicamentos.html">Medicamentos</a></div>
+        </aside>
+      </article>
+      <article class="rpanel" data-panel="ruta-cirrosis">
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>Estadificar</h3><p>Child-Pugh y MELD son las escalas de gravedad más usadas.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2021.12.022" target="_blank" rel="noopener">Baveno VII 2022</a></div></div></li>
+          <li><span class="num">2</span><div><h3>Hipertensión portal</h3><p>Elastografía de 25 kPa o más confirma hipertensión portal clínicamente significativa en etiología viral, alcohólica o MASH sin obesidad. En ese caso, betabloqueador no selectivo para prevenir la descompensación; carvedilol es el preferido.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2021.12.022" target="_blank" rel="noopener">Baveno VII 2022</a></div></div></li>
+          <li><span class="num">3</span><div><h3>Vigilancia de CHC</h3><p>Ecografía cada 6 meses.</p><div class="srcs"><a class="src" href="https://doi.org/10.1097/HEP.0000000000000466" target="_blank" rel="noopener">AASLD 2023</a><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016 (hepatitis B)</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Descompensación y trasplante</h3><p>Ascitis, hemorragia variceal o encefalopatía requieren manejo especializado y valoración para trasplante hepático.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2018.03.024" target="_blank" rel="noopener">EASL 2018</a><a class="src" href="https://doi.org/10.1016/j.jhep.2024.07.032" target="_blank" rel="noopener">EASL 2024</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>Child-Pugh</h3>
+          <form data-mini="cp" autocomplete="off">
+            <div class="qf">
+              <label for="cpq-bili">Bilirrubina<span class="in"><input id="cpq-bili" name="bili" type="number" inputmode="decimal" min="0" step="any"><span class="u">mg/dL</span></span></label>
+              <label for="cpq-alb">Albúmina<span class="in"><input id="cpq-alb" name="alb" type="number" inputmode="decimal" min="0" step="any"><span class="u">g/dL</span></span></label>
+              <label for="cpq-inr">INR<span class="in"><input id="cpq-inr" name="inr" type="number" inputmode="decimal" min="0" step="any"></span></label>
+              <label for="cpq-asc">Ascitis<span class="in"><select id="cpq-asc" name="asc"><option value="1">Ausente</option><option value="2">Leve</option><option value="3">Moderada a grave</option></select></span></label>
+              <label for="cpq-enc">Encefalopatía<span class="in"><select id="cpq-enc" name="enc"><option value="1">Ausente</option><option value="2">Grado 1–2</option><option value="3">Grado 3–4</option></select></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="cpbar" aria-hidden="true"><i data-c="A">A · 5–6</i><i data-c="B">B · 7–9</i><i data-c="C">C · 10–15</i></div>
+            </div>
+          </form>
+        </div>
+
+        <div class="tools"><a href="calculadoras.html#child-pugh">Child-Pugh</a><a href="calculadoras.html#meld-na">MELD-Na</a><a href="calculadoras.html#meld-3">MELD 3.0</a><a href="guias.html#cirrosis">Guías de cirrosis</a></div>
+        </aside>
+      </article>
+    <p class="rnote">Resumen orientativo de las guías citadas, en revisión por el comité científico. No reemplaza el juicio clínico. Las fuentes colombianas están marcadas en verde.</p>
+  </div>
+</section>
+
+
+<!-- Novedades -->
+<section class="band news">
+  <div class="wrap">
+    <h2>Novedades</h2>
+    <div class="ncards">
+      <a href="https://www.minsalud.gov.co/CC/Noticias/2026/Paginas/mas-personas-podran-acceder-a-tratamientos-para-la-hepatitis-c.aspx" target="_blank" rel="noopener"><span class="who">MinSalud · 2026</span><b>Licencias obligatorias para antivirales de hepatitis C</b><span class="what">Resolución 453</span></a>
+      <a href="https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%202765%20de%202025.pdf" target="_blank" rel="noopener"><span class="who">MinSalud · 2026</span><b>Plan de Beneficios en Salud vigente</b><span class="what">Resolución 2765 de 2025</span></a>
+      <a href="https://doi.org/10.1016/j.jhep.2025.08.001" target="_blank" rel="noopener"><span class="who">EASL · 2026</span><b>Enfermedades vasculares del hígado</b><span class="what">Journal of Hepatology</span></a>
+      <a href="https://doi.org/10.1016/j.jhep.2025.03.018" target="_blank" rel="noopener"><span class="who">EASL · 2025</span><b>Manejo de la hepatitis B</b><span class="what">Journal of Hepatology</span></a>
+      <a href="https://doi.org/10.1016/j.jhep.2025.03.017" target="_blank" rel="noopener"><span class="who">EASL · 2025</span><b>Hepatitis autoinmune</b><span class="what">Journal of Hepatology</span></a>
+      <a href="https://doi.org/10.1016/j.jhep.2024.08.028" target="_blank" rel="noopener"><span class="who">EASL · 2025</span><b>Manejo del carcinoma hepatocelular</b><span class="what">Journal of Hepatology</span></a>
     </div>
-  </section>
-</main>
+    <p class="nmore"><a class="more" href="guias.html">Todas las guías →</a></p>
+  </div>
+</section>
+
+<!-- Proyecto DHH -->
+<section class="band project">
+  <div class="wrap">
+    <div class="project-head">
+      <h2>Desde el territorio</h2>
+      <p>HepaHub nace del proyecto DHH: brigadas de hepatología en Antioquia, formación en ecografía hepática y una red de investigadores entre Colombia y Alemania.</p>
+      <a class="more" href="acerca.html">Sobre el proyecto →</a>
+    </div>
+    <div class="photos">
+      <figure>
+        <img src="assets/fotos/ecografia-frontino.jpg" alt="Médica realizando una ecografía hepática con un equipo portátil durante una brigada de salud" loading="lazy" width="1050" height="1400">
+        <figcaption>Ecografía hepática portátil en una brigada de salud, Frontino (Antioquia), 2025.<span>© UMM · Juan Fernando Mesa</span></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/fotos/summit-2025.jpg" alt="Profesores e investigadores del HepaHub-DHH Summit 2025 reunidos alrededor de una mesa" loading="lazy" width="1400" height="1050">
+        <figcaption>Profesores del HepaHub-DHH Summit 2025, Universidad de Antioquia, Medellín.<span>© UMM · Jimmy Daza</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 
 <footer class="site">
   <div class="wrap row">
@@ -91,5 +247,10 @@
   </div>
 </footer>
 
+<script src="tabs.js"></script>
+<script src="buscador.js"></script>
+<script src="calculadoras.js"></script>
+<script src="fib4-rapido.js"></script>
+<script src="mini.js"></script>
 </body>
 </html>

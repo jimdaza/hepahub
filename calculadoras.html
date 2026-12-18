@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calculadoras · HepaHub Colombia</title>
-  <meta name="claude:search" content="Calculadoras de hepatología de HepaHub Colombia: MELD-Na, MELD 3.0, Child-Pugh, FIB-4, APRI y ALBI. Un menú a la izquierda elige una calculadora a la vez; el resultado aparece en grande en una franja verde azulada.">
-  <meta name="description" content="Calculadoras de hepatología: MELD-Na, MELD 3.0, Child-Pugh, FIB-4, APRI y ALBI.">
+  <meta name="claude:search" content="Calculadoras de hepatología de HepaHub Colombia: FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0 y ALBI. Un menú a la izquierda elige una calculadora a la vez; el resultado aparece en grande en una franja verde azulada.">
+  <meta name="description" content="Calculadoras de hepatología: FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0 y ALBI.">
   <link rel="icon" href="assets/icono.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,15 +37,60 @@
 <main class="wrap">
   <div class="split">
     <nav class="menu" aria-label="Calculadoras">
-      <a href="#meld-na" data-tab="meld-na">MELD-Na<small>Pronóstico en cirrosis</small></a>
-      <a href="#meld-3" data-tab="meld-3">MELD 3.0<small>Incluye sexo y albúmina</small></a>
-      <a href="#child-pugh" data-tab="child-pugh">Child-Pugh<small>Función hepática en cirrosis</small></a>
       <a href="#fib-4" data-tab="fib-4">FIB-4<small>Fibrosis avanzada</small></a>
       <a href="#apri" data-tab="apri">APRI<small>Fibrosis y cirrosis</small></a>
+      <a href="#child-pugh" data-tab="child-pugh">Child-Pugh<small>Función hepática en cirrosis</small></a>
+      <a href="#meld-na" data-tab="meld-na">MELD-Na<small>Pronóstico en cirrosis</small></a>
+      <a href="#meld-3" data-tab="meld-3">MELD 3.0<small>Incluye sexo y albúmina</small></a>
       <a href="#albi" data-tab="albi">ALBI<small>Función hepática en CHC</small></a>
     </nav>
 
     <div>
+      <!-- FIB-4 -->
+      <article class="panel" data-panel="fib-4">
+        <h2>FIB-4</h2>
+        <form data-calc="fib4" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="f4-edad">Edad</label><div class="in"><input id="f4-edad" name="edad" type="number" inputmode="numeric" step="1" min="0"><span class="u">años</span></div></div>
+            <div class="field"><label for="f4-ast">AST</label><div class="in"><input id="f4-ast" name="ast" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="f4-alt">ALT</label><div class="in"><input id="f4-alt" name="alt" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="f4-plt">Plaquetas</label><div class="in"><input id="f4-plt" name="plt" type="number" inputmode="decimal" step="any" min="0"><span class="u">×10³/µL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">Sterling RK et al., Hepatology 2006. Puntos de corte habituales para fibrosis avanzada: &lt;1,3 (&lt;2,0 desde los 65 años) y &gt;2,67. Menor rendimiento antes de los 35 años.</p>
+      </article>
+
+      <!-- APRI -->
+      <article class="panel" data-panel="apri">
+        <h2>APRI</h2>
+        <form data-calc="apri" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="ap-ast">AST</label><div class="in"><input id="ap-ast" name="ast" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="ap-uln">Límite superior normal de AST</label><div class="in"><input id="ap-uln" name="uln" type="number" inputmode="decimal" step="any" min="0" value="40"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="ap-plt">Plaquetas</label><div class="in"><input id="ap-plt" name="plt" type="number" inputmode="decimal" step="any" min="0"><span class="u">×10³/µL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">Wai CT et al., Hepatology 2003. La OMS (2015) usa APRI &gt;2 como indicador de cirrosis en hepatitis virales crónicas.</p>
+      </article>
+
+      <!-- Child-Pugh -->
+      <article class="panel" data-panel="child-pugh">
+        <h2>Child-Pugh</h2>
+        <form data-calc="cp" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="cp-bili">Bilirrubina total</label><div class="in"><input id="cp-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="cp-alb">Albúmina</label><div class="in"><input id="cp-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+            <div class="field"><label for="cp-inr">INR</label><div class="in"><input id="cp-inr" name="inr" type="number" inputmode="decimal" step="any" min="0"></div></div>
+            <div class="field"><label for="cp-asc">Ascitis</label><div class="in"><select id="cp-asc" name="asc"><option value="1">Ausente</option><option value="2">Leve</option><option value="3">Moderada a grave</option></select></div></div>
+            <div class="field"><label for="cp-enc">Encefalopatía</label><div class="in"><select id="cp-enc" name="enc"><option value="1">Ausente</option><option value="2">Grado 1–2</option><option value="3">Grado 3–4</option></select></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">Pugh RN et al., Br J Surg 1973. Clase A: 5–6 puntos; B: 7–9; C: 10–15.</p>
+      </article>
+
       <!-- MELD-Na -->
       <article class="panel" data-panel="meld-na">
         <h2>MELD-Na</h2>
@@ -78,51 +123,6 @@
           <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
         </form>
         <p class="note">Kim WR et al., Gastroenterology 2021. Valores &lt;1 se toman como 1; creatinina máxima 3,0; sodio 125–137; albúmina 1,5–3,5; máximo 40.</p>
-      </article>
-
-      <!-- Child-Pugh -->
-      <article class="panel" data-panel="child-pugh">
-        <h2>Child-Pugh</h2>
-        <form data-calc="cp" autocomplete="off">
-          <div class="fields">
-            <div class="field"><label for="cp-bili">Bilirrubina total</label><div class="in"><input id="cp-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
-            <div class="field"><label for="cp-alb">Albúmina</label><div class="in"><input id="cp-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
-            <div class="field"><label for="cp-inr">INR</label><div class="in"><input id="cp-inr" name="inr" type="number" inputmode="decimal" step="any" min="0"></div></div>
-            <div class="field"><label for="cp-asc">Ascitis</label><div class="in"><select id="cp-asc" name="asc"><option value="1">Ausente</option><option value="2">Leve</option><option value="3">Moderada a grave</option></select></div></div>
-            <div class="field"><label for="cp-enc">Encefalopatía</label><div class="in"><select id="cp-enc" name="enc"><option value="1">Ausente</option><option value="2">Grado 1–2</option><option value="3">Grado 3–4</option></select></div></div>
-          </div>
-          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
-        </form>
-        <p class="note">Pugh RN et al., Br J Surg 1973. Clase A: 5–6 puntos; B: 7–9; C: 10–15.</p>
-      </article>
-
-      <!-- FIB-4 -->
-      <article class="panel" data-panel="fib-4">
-        <h2>FIB-4</h2>
-        <form data-calc="fib4" autocomplete="off">
-          <div class="fields">
-            <div class="field"><label for="f4-edad">Edad</label><div class="in"><input id="f4-edad" name="edad" type="number" inputmode="numeric" step="1" min="0"><span class="u">años</span></div></div>
-            <div class="field"><label for="f4-ast">AST</label><div class="in"><input id="f4-ast" name="ast" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
-            <div class="field"><label for="f4-alt">ALT</label><div class="in"><input id="f4-alt" name="alt" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
-            <div class="field"><label for="f4-plt">Plaquetas</label><div class="in"><input id="f4-plt" name="plt" type="number" inputmode="decimal" step="any" min="0"><span class="u">×10³/µL</span></div></div>
-          </div>
-          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
-        </form>
-        <p class="note">Sterling RK et al., Hepatology 2006. Puntos de corte habituales para fibrosis avanzada: &lt;1,3 (&lt;2,0 desde los 65 años) y &gt;2,67. Menor rendimiento antes de los 35 años.</p>
-      </article>
-
-      <!-- APRI -->
-      <article class="panel" data-panel="apri">
-        <h2>APRI</h2>
-        <form data-calc="apri" autocomplete="off">
-          <div class="fields">
-            <div class="field"><label for="ap-ast">AST</label><div class="in"><input id="ap-ast" name="ast" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
-            <div class="field"><label for="ap-uln">Límite superior normal de AST</label><div class="in"><input id="ap-uln" name="uln" type="number" inputmode="decimal" step="any" min="0" value="40"><span class="u">U/L</span></div></div>
-            <div class="field"><label for="ap-plt">Plaquetas</label><div class="in"><input id="ap-plt" name="plt" type="number" inputmode="decimal" step="any" min="0"><span class="u">×10³/µL</span></div></div>
-          </div>
-          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
-        </form>
-        <p class="note">Wai CT et al., Hepatology 2003. La OMS (2015) usa APRI &gt;2 como indicador de cirrosis en hepatitis virales crónicas.</p>
       </article>
 
       <!-- ALBI -->

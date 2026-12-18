@@ -1,0 +1,35 @@
+// Mini calculadoras de las rutas (APRI y Child-Pugh). Usan apri(), childPugh() y fmt() de calculadoras.js.
+{
+  const num = (f, n) => { const v = f.elements[n].value; return v === '' ? NaN : parseFloat(String(v).replace(',', '.')); };
+  const ok = (a) => a.every((x) => isFinite(x) && x > 0);
+  const MAX = 3; // escala del APRI
+  const pos = (v) => Math.min(Math.max(v / MAX, 0), 1) * 100;
+
+  document.querySelectorAll('form[data-mini="apri"]').forEach((f) => {
+    const ticks = JSON.parse(f.dataset.ticks || '[]');
+    const tk = f.querySelector('.ticks'), bar = f.querySelector('.bar'), mark = bar.querySelector('b'), out = f.querySelector('.qn');
+    ticks.forEach((t) => {
+      const line = document.createElement('i'); line.className = 'tick'; line.style.left = pos(t.v) + '%'; bar.appendChild(line);
+      const lab = document.createElement('span'); lab.textContent = t.l; lab.style.left = pos(t.v) + '%'; tk.appendChild(lab);
+    });
+    const run = () => {
+      const s = num(f, 'ast'), u = num(f, 'uln'), p = num(f, 'plt');
+      if (!ok([s, u, p])) { out.textContent = '—'; mark.hidden = true; return; }
+      const v = apri(s, u, p);
+      out.textContent = fmt(v, 2); mark.hidden = false; mark.style.left = pos(v) + '%';
+    };
+    f.addEventListener('input', run); f.addEventListener('submit', (e) => e.preventDefault()); run();
+  });
+
+  document.querySelectorAll('form[data-mini="cp"]').forEach((f) => {
+    const out = f.querySelector('.qn'), segs = f.querySelectorAll('.cpbar i');
+    const run = () => {
+      const b = num(f, 'bili'), a = num(f, 'alb'), i = num(f, 'inr');
+      if (!ok([b, a, i])) { out.textContent = '—'; segs.forEach((x) => x.classList.remove('on')); return; }
+      const r = childPugh(b, a, i, parseInt(f.elements.asc.value, 10), parseInt(f.elements.enc.value, 10));
+      out.textContent = r.puntos;
+      segs.forEach((x) => x.classList.toggle('on', x.dataset.c === r.clase));
+    };
+    f.addEventListener('input', run); f.addEventListener('change', run); f.addEventListener('submit', (e) => e.preventDefault()); run();
+  });
+}

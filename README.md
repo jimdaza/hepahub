@@ -6,15 +6,16 @@ Sitio estático (HTML + CSS + JS, sin compilación) publicado con GitHub Pages.
 
 | Archivo | Contenido |
 |---|---|
-| `index.html` | Portada con accesos a cada sección |
+| `index.html` + `inicio.css` | Portada: buscador, cifras, rutas por condición, novedades y proyecto |
 | `guias.html` | Guías por condición (una condición a la vez) |
-| `calculadoras.html` + `calculadoras.js` | MELD-Na, MELD 3.0, Child-Pugh, FIB-4, APRI, ALBI (una a la vez) |
+| `calculadoras.html` + `calculadoras.js` | FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, ALBI (una a la vez) |
 | `medicamentos.html` | INVIMA, PBS, MIPRES y principios activos por condición |
 | `acerca.html` | Proyecto, comité, contacto y eventos |
 | `aviso-legal.html` | Aviso legal y privacidad |
-| `tabs.js` | Muestra un panel a la vez en guías y calculadoras |
+| `tabs.js` | Muestra un panel a la vez (guías, calculadoras, rutas) |
+| `buscador.js`, `fib4-rapido.js`, `mini.js` | Buscador y calculadoras de la portada |
 | `styles.css` | Colores y estilos |
-| `assets/` | Logos e ícono |
+| `assets/` | Logos, ícono y fotos del proyecto DHH (autorizadas) |
 | `CNAME` | Dominio `hepahub.org` |
 
 Para agregar una guía: en `guias.html`, copiar una línea `<li>…</li>` de la condición y cambiar el enlace, el título (`class="t"`) y la fuente (`class="m"`).
