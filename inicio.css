@@ -120,7 +120,8 @@
 .ncards .who { font-size: 13px; font-weight: 600; color: var(--teal); }
 .ncards b { font-family: Lexend, Inter, sans-serif; font-weight: 500; font-size: 17px; color: var(--navy); line-height: 1.3; }
 .ncards .what { font-size: 13.5px; color: var(--muted); }
-.nmore { text-align: center; margin: 22px 0 0; }
+.nsub { text-align: center; color: var(--muted); margin: 0; }
+.nmore { text-align: center; margin: 22px 0 0; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 28px; }
 
 /* Mini calculadoras de las rutas */
 .bar.plain { background: linear-gradient(90deg, #bfe9dc, #8fd0c9 45%, #2f8fa8); border-radius: 999px; }
