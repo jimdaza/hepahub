@@ -23,6 +23,11 @@ a { color: var(--blue); }
 header.site { background: #fff; border-bottom: 1px solid var(--line); }
 header.site .bar { display: flex; align-items: center; gap: 20px; min-height: 70px; }
 header.site img { height: 40px; width: auto; display: block; }
+/* Logo con modo noche forzado: el PNG trae su propia píldora blanca (Chrome y otros
+   navegadores oscurecen la página pero no las imágenes). Con Dark Reader se usa la versión de texto claro. */
+header.site .logo-dr { display: none; }
+html[data-darkreader-scheme="dark"] header.site .logo { display: none; }
+html[data-darkreader-scheme="dark"] header.site .logo-dr { display: block; }
 nav.main { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 nav.main a { flex: none; white-space: nowrap; text-decoration: none; color: var(--ink); font-weight: 500; font-size: 15px; padding: 8px 13px; border-radius: 999px; }
 nav.main a:hover { background: var(--bg); }
