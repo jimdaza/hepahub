@@ -1,0 +1,26 @@
+# Actualización mensual de HepaHub
+
+Guía para la revisión mensual (la usa la tarea programada de Claude; también sirve a mano).
+
+## Regla principal
+Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM` y una pull request hacia `main`, que aprueba Jimmy Daza (jimdaza). El sitio es informativo y no diagnóstico: solo enlaces y resúmenes cortos con su fuente; no copiar texto de las guías.
+
+## Fuentes a revisar
+| Sección | Fuente | Qué buscar |
+|---|---|---|
+| Guías Colombia | MinSalud (gpc.minsalud.gov.co, minsalud.gov.co normativa), IETS, ACH (higadocolombia.org) | GPC o vías clínicas nuevas/actualizadas de hepatitis B y C, MASLD, cirrosis, CHC, autoinmunes |
+| Guías internacionales | EASL (Journal of Hepatology), AASLD (Hepatology/aasld.org), ALEH, OMS | Guías o actualizaciones publicadas desde la última revisión; enlazar por DOI |
+| Búsqueda | PubMed: `(guideline[pt] OR practice guideline[pt] OR "clinical practice guidelines"[ti]) AND (liver OR hepat* OR cirrhosis)` último mes | Guías de EASL/AASLD/ALEH/APASL/OMS nuevas |
+| Medicamentos | MinSalud resoluciones PBS (Anexos 1–4), POS Pópuli, INVIMA, MIPRES, compra centralizada hepatitis C | Cambios en financiación o registro de medicamentos de la tabla |
+| Cifras (portada) | GLOBOCAN, INS (BES, trasplantes), Rev Col Gastroenterol | Datos más recientes que reemplacen los actuales |
+| Novedades (portada) | Las 6 tarjetas | Mantener las 6 más recientes y relevantes; sin repetir años de más |
+
+## Qué entregar en la pull request
+- Título: `Actualización AAAA-MM: <resumen>`.
+- Cuerpo: lista de cambios, cada uno con fuente (DOI o URL oficial) y fecha; apartado "Para revisión del comité" con lo que cambia una recomendación (rutas por condición, umbrales); lo revisado sin cambios.
+- Si no hay novedades: no abrir pull request; solo informar.
+
+## Comprobaciones antes de abrir la pull request
+- Cada DOI resuelve al artículo correcto (PubMed).
+- Las páginas cambiadas abren sin errores en escritorio y móvil.
+- Las calculadoras no cambian salvo nueva fórmula validada.

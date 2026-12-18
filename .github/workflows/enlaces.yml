@@ -1,0 +1,44 @@
+# Revisa cada lunes que los enlaces del sitio funcionen.
+# Si alguno falla, abre un aviso (issue) asignado a jimdaza, o comenta en el que ya esté abierto.
+name: Revisión de enlaces
+
+on:
+  schedule:
+    - cron: '17 11 * * 1'   # lunes, 6:17 a. m. hora de Colombia
+  workflow_dispatch:         # también se puede correr a mano desde la pestaña Actions
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Revisar enlaces
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # 403/429: varios sitios oficiales bloquean robots aunque el enlace sirva.
+          args: >-
+            --no-progress --max-retries 3 --timeout 30
+            --accept '200..=299,403,429'
+            './**/*.html'
+          output: ./enlaces.md
+          fail: false
+
+      - name: Avisar si hay enlaces rotos
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create enlaces --color D93F0B --description "Enlaces rotos" --force
+          n=$(gh issue list --label enlaces --state open --json number -q '.[0].number')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body-file enlaces.md
+          else
+            gh issue create --title "Enlaces rotos en hepahub.org" --label enlaces \
+              --assignee jimdaza --body-file enlaces.md
+          fi
