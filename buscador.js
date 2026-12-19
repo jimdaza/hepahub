@@ -6,6 +6,8 @@
     ['Hepatitis B', 'Guías', 'guias.html#hepatitis-b', 'vhb hbv delta vhd entecavir tenofovir'],
     ['MASLD (hígado graso)', 'Guías', 'guias.html#masld', 'higado graso esteatosis nafld masld masld metabolico pruebas no invasivas elastografia'],
     ['Enfermedad hepática por alcohol', 'Guías', 'guias.html#alcohol', 'alcohol alcoholica hepatitis alcoholica ald arld maddrey lille consumo abstinencia'],
+    ['Webinars HepaHub', 'Educación', 'educacion.html', 'webinars webinar hepahub educacion cursos videos youtube grabaciones formacion dhh'],
+    ['Cursos de hepatología', 'Educación', 'educacion.html', 'cursos easl campus aasld aleh liverlearning educacion formacion cme'],
     ['Cirrosis', 'Guías', 'guias.html#cirrosis', 'cirrosis ascitis varices encefalopatia aclf falla hepatica aguda sobre cronica tips hipertension portal sangrado trombosis vascular cirugia'],
     ['Carcinoma hepatocelular', 'Guías', 'guias.html#chc', 'chc hcc cancer higado tumor colangiocarcinoma vigilancia'],
     ['Autoinmunes y colestásicas', 'Guías', 'guias.html#autoinmunes', 'hepatitis autoinmune hai cbp pbc colangitis biliar primaria esclerosante cep psc colestasis'],

@@ -88,6 +88,9 @@ section.block > h2 { font-size: 24px; margin: 0 0 14px; }
 .links a::after { content: "↗"; color: var(--teal); font-weight: 600; flex: none; }
 .links .t { display: block; font-weight: 500; }
 .links .m { display: block; color: var(--muted); font-size: 13.5px; }
+.links.plain li { display: flex; gap: 16px; padding: 13px 16px; }
+.links .d { flex: none; width: 92px; color: var(--teal); font-weight: 600; font-size: 14px; padding-top: 1px; }
+@media (max-width: 560px) { .links.plain li { flex-direction: column; gap: 2px; } .links .d { width: auto; } }
 .empty { color: var(--muted); font-size: 14.5px; margin: 0; padding: 12px 16px; border: 1px dashed var(--line); border-radius: 12px; }
 .note { font-size: 13.5px; color: var(--muted); margin: 18px 0 0; }
 

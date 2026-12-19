@@ -12,6 +12,7 @@ Sitio estático (HTML + CSS + JS, sin compilación) publicado con GitHub Pages.
 | `medicamentos.html` | INVIMA, PBS, MIPRES y principios activos por condición |
 | `acerca.html` | Proyecto, comité, contacto y eventos |
 | `aviso-legal.html` | Aviso legal y privacidad |
+| `educacion.html`, `educacion.js` | Webinars HepaHub, cursos de sociedades y próximos eventos (se ocultan al pasar su fecha) |
 | `tabs.js` | Muestra un panel a la vez (guías, calculadoras, rutas) |
 | `buscador.js`, `fib4-rapido.js`, `mini.js` | Buscador y calculadoras de la portada |
 | `styles.css` | Colores y estilos |
