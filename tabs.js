@@ -9,7 +9,7 @@
     tabs.forEach((t) => t.setAttribute('aria-selected', t.dataset.tab === id));
     const on = tabs.find((t) => t.dataset.tab === id);
     const row = on && on.parentElement;
-    if (row && row.scrollWidth > row.clientWidth) row.scrollLeft = on.offsetLeft - row.offsetLeft - 20;
+    if (row && row.scrollWidth > row.clientWidth) row.scrollLeft = on.offsetLeft - row.offsetLeft - 56;
   };
   tabs.forEach((t) => t.addEventListener('click', (e) => {
     e.preventDefault();
@@ -18,4 +18,13 @@
   }));
   addEventListener('hashchange', () => show(location.hash.slice(1)));
   show(location.hash.slice(1));
+  // Desvanece el borde de una fila de pestañas que sigue a la izquierda o a la derecha.
+  const rows = [...new Set(tabs.map((t) => t.parentElement))];
+  const edge = (r) => {
+    const max = r.scrollWidth - r.clientWidth;
+    r.classList.toggle('fade-l', max > 2 && r.scrollLeft > 4);
+    r.classList.toggle('fade-r', max > 2 && r.scrollLeft < max - 4);
+  };
+  rows.forEach((r) => { r.addEventListener('scroll', () => edge(r), { passive: true }); edge(r); });
+  addEventListener('resize', () => rows.forEach(edge));
 }
