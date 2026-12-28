@@ -27,9 +27,17 @@
 </head>
 <body>
 
-<header class="site">
+<header class="site has-country">
   <div class="wrap bar">
     <a href="index.html" aria-label="HepaHub, inicio"><img class="logo" src="assets/logo-horizontal.png" alt="HepaHub"><img class="logo-dr" src="assets/logo-oscuro.png" alt="HepaHub"></a>
+    <details class="country-switch">
+      <summary aria-label="País: Colombia. Cambiar de país">Colombia<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="country-menu">
+        <p>País</p>
+        <a href="index.html" aria-current="true">Colombia</a>
+        <a href="pe/" hreflang="es-PE">Perú</a>
+      </div>
+    </details>
     <nav class="main">
       <a href="guias.html" aria-current="page">Guías</a>
       <a href="calculadoras.html">Calculadoras</a>
@@ -41,6 +49,7 @@
   </div>
 </header>
 <script src="menu.js"></script>
+<script src="pais.js"></script>
 
 <div class="pagehead">
   <div class="wrap">

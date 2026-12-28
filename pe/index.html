@@ -15,20 +15,28 @@
 </head>
 <body>
 
-<header class="site">
+<header class="site has-country">
   <div class="wrap bar">
-    <a class="brand" href="./" aria-label="HepaHub Perú, inicio"><img class="logo" src="../assets/logo-horizontal.png" alt="HepaHub"><img class="logo-dr" src="../assets/logo-oscuro.png" alt="HepaHub"><span class="country">Perú</span></a>
+    <a class="brand" href="./" aria-label="HepaHub Perú, inicio"><img class="logo" src="../assets/logo-horizontal.png" alt="HepaHub"><img class="logo-dr" src="../assets/logo-oscuro.png" alt="HepaHub"></a>
+    <details class="country-switch">
+      <summary aria-label="País: Perú. Cambiar de país">Perú<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="country-menu">
+        <p>País</p>
+        <a href="https://hepahub.org/" hreflang="es-CO">Colombia</a>
+        <a href="./" aria-current="true">Perú</a>
+      </div>
+    </details>
     <nav class="main">
       <a href="#guias">Guías</a>
       <a href="#medicamentos">Medicamentos</a>
       <a href="#educacion">Educación</a>
       <a href="https://hepahub.org/calculadoras.html" target="_blank" rel="noopener">Calculadoras ↗</a>
       <a href="https://apeh.com.pe/" target="_blank" rel="noopener">APEH ↗</a>
-      <a href="https://hepahub.org/" target="_blank" rel="noopener">Colombia ↗</a>
     </nav>
   </div>
 </header>
 <script src="../menu.js"></script>
+<script src="../pais.js"></script>
 
 <div class="pagehead">
   <div class="wrap">

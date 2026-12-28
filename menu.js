@@ -1,4 +1,4 @@
-// Menú compacto en celulares y tabletas (hasta 900 px): un botón "Menú" despliega la navegación.
+// Menú compacto en celulares y tabletas (hasta 1040 px): un botón "Menú" despliega la navegación.
 // Sin JavaScript la navegación se ve completa (fila desplazable).
 (function () {
   var h = document.querySelector('header.site');
