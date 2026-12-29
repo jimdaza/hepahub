@@ -4,7 +4,8 @@
   const ACH = 'https://higadocolombia.org/inicio/directorio/';
   const IDX = (window.BUSCADOR || [
     ['Hepatitis C', 'Guías', 'guias.html#hepatitis-c', 'vhc hcv antivirales accion directa sofosbuvir velpatasvir glecaprevir'],
-    ['Hepatitis B', 'Guías', 'guias.html#hepatitis-b', 'vhb hbv delta vhd entecavir tenofovir'],
+    ['Hepatitis B', 'Guías', 'guias.html#hepatitis-b', 'vhb hbv entecavir tenofovir'],
+    ['Hepatitis D (delta)', 'Guías', 'guias.html#hepatitis-d', 'vhd hdv delta bulevirtida anti-hdv'],
     ['MASLD (hígado graso)', 'Guías', 'guias.html#masld', 'higado graso esteatosis nafld masld masld metabolico pruebas no invasivas elastografia'],
     ['Enfermedad hepática por alcohol', 'Guías', 'guias.html#alcohol', 'alcohol alcoholica hepatitis alcoholica ald arld maddrey lille consumo abstinencia'],
     ['Webinars HepaHub', 'Educación', 'educacion.html', 'webinars webinar hepahub educacion cursos videos youtube grabaciones formacion dhh'],

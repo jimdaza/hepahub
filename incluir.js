@@ -1,7 +1,7 @@
 // Páginas por país: inserta partes de otra página del sitio (calculadoras, guías internacionales, webinars)
 // para no copiar contenido. Si algo cambia en la página original, cambia también aquí.
 //   <div data-incluir="../guias.html" data-sel='[data-panel="masld"] .group' data-sin="Colombia">enlace de respaldo</div>
-//   data-sin: omite los grupos cuyo título (h3) sea ese texto.
+//   data-sin: omite los grupos cuyo título (h3) sea ese texto (varios, separados por |).
 //   <template id="notas-pais"><p data-para="fib-4">…</p></template>: notas que se agregan al panel indicado.
 //   <body data-despues="../tabs.js ../calculadoras.js">: scripts que se cargan cuando el contenido ya está.
 (function () {
@@ -24,11 +24,11 @@
   var slots = [].slice.call(document.querySelectorAll('[data-incluir]'));
   Promise.all(slots.map(function (slot) {
     var url = slot.getAttribute('data-incluir'), base = new URL(url, location.href);
-    var sin = slot.getAttribute('data-sin');
+    var sin = (slot.getAttribute('data-sin') || '').split('|').filter(Boolean);
     return doc(url).then(function (d) {
       var nodes = [].slice.call(d.querySelectorAll(slot.getAttribute('data-sel'))).filter(function (n) {
         var h = n.querySelector('h3');
-        return !(sin && h && h.textContent.trim() === sin);
+        return !(h && sin.indexOf(h.textContent.trim()) >= 0);
       });
       if (!nodes.length) return;
       var frag = document.createDocumentFragment();
