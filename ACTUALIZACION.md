@@ -15,6 +15,9 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 | Cifras (portada) | GLOBOCAN, INS (BES, trasplantes), Rev Col Gastroenterol | Datos más recientes que reemplacen los actuales |
 | Educación | Canal youtube.com/@HepaHub, EASL Campus, AASLD LiverLearning (webinars AASLD–ALEH), ALEH, ACH | Sesiones nuevas de la serie HepaHub (fecha, tema, conferencista) en educacion.html; próximos eventos gratuitos o abiertos en la lista «Próximos eventos» con `data-hasta` (se ocultan solos al pasar la fecha) |
 | Novedades (portada) | Las 6 tarjetas | Mantener las 6 más recientes y relevantes. Ninguna se pierde al rotar: cada guía nueva debe estar también en guias.html y cada norma nueva en la tabla «Normas recientes» de medicamentos.html (más reciente primero) |
+| Perú: normas y guías (pe/) | MINSA normas legales (gob.pe/institucion/minsa/normas-legales), EsSalud–IETSI guías de práctica clínica, Rev Gastroenterol Perú | NTS o GPC nuevas/actualizadas de hepatitis B y C, CHC y otras condiciones; si aparece una guía nacional para MASLD, alcohol, cirrosis o autoinmunes, agregarla y ajustar el texto de «Otras condiciones» |
+| Perú: medicamentos (pe/) | DIGEMID (PNUME y listas complementarias), El Peruano (busquedas.elperuano.pe) | Resoluciones ministeriales que cambien el PNUME o sus listas para hepatitis |
+| Perú: educación y novedades (pe/) | APEH (apeh.com.pe): congresos, Curso Monotemático, charlas | Fechas del próximo Congreso Nacional y del Monotemático; mantener las 3 tarjetas de Novedades de Perú al día |
 
 ## Qué entregar en la pull request
 - Título: `Actualización AAAA-MM: <resumen>`.
