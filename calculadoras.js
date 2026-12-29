@@ -5,6 +5,14 @@ function fmt(x, d) { return x.toFixed(d).replace('.', ','); }
 function clamp(x, lo, hi) { return Math.min(Math.max(x, lo), hi); }
 
 // ---- Funciones de cálculo (puras, para poder probarlas) ----
+// MELD clásico (sin sodio), con las mismas reglas de la OPTN; es el MELD(i) de meldNa.
+function meld(bili, inr, cr, dial) {
+  bili = Math.max(bili, 1); inr = Math.max(inr, 1); cr = Math.max(cr, 1);
+  if (dial || cr > 4) cr = 4;
+  var m = 0.957 * Math.log(cr) + 0.378 * Math.log(bili) + 1.120 * Math.log(inr) + 0.643;
+  return Math.min(Math.round(m * 10), 40);
+}
+
 function meldNa(bili, inr, cr, na, dial) {
   bili = Math.max(bili, 1); inr = Math.max(inr, 1); cr = Math.max(cr, 1);
   if (dial || cr > 4) cr = 4;
@@ -70,7 +78,8 @@ var CALCS = {
   meldna: function (f) {
     var b = num(f, 'bili'), i = num(f, 'inr'), c = num(f, 'cr'), n = num(f, 'na');
     if (!allNum([b, i, c, n])) return null;
-    return { n: meldNa(b, i, c, n, f.elements.dial.checked), l: 'puntos' };
+    var d = f.elements.dial.checked;
+    return { n: meldNa(b, i, c, n, d), l: 'puntos · MELD clásico <b>' + meld(b, i, c, d) + '</b>' };
   },
   meld3: function (f) {
     var b = num(f, 'bili'), i = num(f, 'inr'), c = num(f, 'cr'), n = num(f, 'na'), a = num(f, 'alb');
@@ -130,5 +139,5 @@ if (typeof document !== 'undefined') {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { meldNa: meldNa, meld3: meld3, childPugh: childPugh, fib4: fib4, apri: apri, albi: albi, maddrey: maddrey, lille: lille };
+  module.exports = { meld: meld, meldNa: meldNa, meld3: meld3, childPugh: childPugh, fib4: fib4, apri: apri, albi: albi, maddrey: maddrey, lille: lille };
 }

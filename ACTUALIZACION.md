@@ -8,15 +8,17 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 ## Fuentes a revisar
 | Sección | Fuente | Qué buscar |
 |---|---|---|
-| Guías Colombia | MinSalud (gpc.minsalud.gov.co, minsalud.gov.co normativa), IETS, ACH (higadocolombia.org) | GPC o vías clínicas nuevas/actualizadas de hepatitis B y C, MASLD, enfermedad por alcohol, cirrosis, CHC, autoinmunes |
-| Guías internacionales | EASL (Journal of Hepatology), AASLD (Hepatology/aasld.org), ACG (Am J Gastroenterol), ALEH, OMS | Guías o actualizaciones publicadas desde la última revisión; enlazar por DOI |
+| Guías Colombia | MinSalud (gpc.minsalud.gov.co, minsalud.gov.co normativa), IETS, INS (protocolos e informes de evento «PE XII» de hepatitis A y B, C y B-Delta; Red de Donación y Trasplantes), ACH (higadocolombia.org) | GPC o vías clínicas nuevas/actualizadas de cualquiera de los 14 temas de guias.html; la Ley 2566 de 2026 exige actualizar las de hepatitis B y C cada dos años (la de hepatitis B está prevista para 2027); criterios de asignación del INS según la Ley 2620 de 2026 |
+| Guías latinoamericanas y de salud pública | ALEH (documentos en Annals of Hepatology), OPS (paho.org/es/documentos, IRIS) | Posiciones y consensos de la ALEH; documentos de eliminación de las hepatitis y ETMI-Plus |
+| Guías internacionales | EASL (Journal of Hepatology, JHEP Reports), AASLD (Hepatology, Liver Transplantation), ACG (Am J Gastroenterol), AGA (Gastroenterology, Clin Gastroenterol Hepatol), BSG (Gut), Baveno, BCLC, OMS | Guías o actualizaciones publicadas desde la última revisión; enlazar por DOI; si una guía reemplaza a otra del sitio, quitar la anterior |
 | Búsqueda | PubMed: `(guideline[pt] OR practice guideline[pt] OR "clinical practice guidelines"[ti]) AND (liver OR hepat* OR cirrhosis)` último mes | Guías de EASL/AASLD/ALEH/APASL/OMS nuevas |
 | Medicamentos | MinSalud resoluciones PBS (Anexos 1–4), POS Pópuli, INVIMA, MIPRES, compra centralizada hepatitis C | Cambios en financiación o registro de medicamentos de la tabla |
 | Cifras (portada) | GLOBOCAN, INS (BES, trasplantes), Rev Col Gastroenterol | Datos más recientes que reemplacen los actuales |
 | Educación | Canal youtube.com/@HepaHub, EASL Campus, AASLD LiverLearning (webinars AASLD–ALEH), ALEH, ACH | Sesiones nuevas de la serie HepaHub (fecha, tema, conferencista) en educacion.html; próximos eventos gratuitos o abiertos en la lista «Próximos eventos» con `data-hasta` (se ocultan solos al pasar la fecha) |
 | Novedades (portada) | Las 6 tarjetas | Mantener las 6 más recientes y relevantes. Ninguna se pierde al rotar: cada guía nueva debe estar también en guias.html y cada norma nueva en la tabla «Normas recientes» de medicamentos.html (más reciente primero) |
 | Perú: normas y guías (pe/) | MINSA normas legales (gob.pe/institucion/minsa/normas-legales), EsSalud–IETSI guías de práctica clínica, Rev Gastroenterol Perú | NTS o GPC nuevas/actualizadas de hepatitis B y C, CHC y otras condiciones; si aparece una guía nacional para MASLD, alcohol, cirrosis o autoinmunes, agregarla y ajustar el texto de «Otras condiciones» |
-| Perú: medicamentos (pe/) | DIGEMID (PNUME y listas complementarias), El Peruano (busquedas.elperuano.pe) | Resoluciones ministeriales que cambien el PNUME o sus listas para hepatitis |
+| Perú: medicamentos (pe/) | DIGEMID (PNUME y listas complementarias), El Peruano (busquedas.elperuano.pe), IETSI (ietsi.essalud.gob.pe/dictamenes-evaluacion-tecnologica) | Resoluciones ministeriales que cambien el PNUME o sus listas para hepatitis; dictámenes nuevos del IETSI sobre medicamentos para el hígado (sección «Evaluaciones de tecnologías», con su resultado) |
+| Perú: trasplante (pe/guias.html#trasplante) | El Peruano, DIGDOT (MINSA) | Normas nuevas de donación, asignación o acreditación de trasplante hepático |
 | Perú: educación y novedades (pe/) | APEH (apeh.com.pe): congresos, Curso Monotemático, charlas | Fechas del próximo Congreso Nacional y del Monotemático; mantener las 3 tarjetas de Novedades de Perú al día |
 | Perú: cifras, ruta y notas (pe/index.html, pe/calculadoras.html) | GLOBOCAN (ficha de Perú), INS, EsSalud–IETSI | Cifras más recientes; si EsSalud o el MINSA actualizan la guía de hepatitis C, revisar los 4 pasos de la ruta y las notas «En Perú» de las calculadoras (FIB-4, APRI, Child-Pugh, MELD-Na) |
 
@@ -31,4 +33,4 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 - Las calculadoras no cambian salvo nueva fórmula validada.
 
 ## Páginas de Perú
-Las guías latinoamericanas e internacionales, las calculadoras y la lista de webinars de `pe/` se cargan desde las páginas de Colombia con `incluir.js`. No se copian: basta actualizar la página de Colombia. Solo el contenido peruano (normas, guías de EsSalud, medicamentos, novedades, cifras, notas) vive en `pe/`.
+Las guías latinoamericanas e internacionales, las calculadoras, la lista de webinars, los cursos y los recursos de seguridad de medicamentos de `pe/` se cargan desde las páginas de Colombia con `incluir.js`. Cada tema o subpestaña nueva de `guias.html` necesita su espejo en `pe/guias.html` (ver README). No se copian: basta actualizar la página de Colombia. Solo el contenido peruano (normas, guías de EsSalud, medicamentos, novedades, cifras, notas) vive en `pe/`.

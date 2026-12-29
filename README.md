@@ -7,7 +7,7 @@ Sitio estático (HTML + CSS + JS, sin compilación) publicado con GitHub Pages.
 | Archivo | Contenido |
 |---|---|
 | `index.html` + `inicio.css` | Portada: buscador, cifras, rutas por condición, novedades y proyecto |
-| `guias.html` | Guías por condición (una condición a la vez) |
+| `guias.html` | Guías por tema (14 temas; Hepatitis virales, Cirrosis, Tumores, Autoinmunes y Embarazo y pediatría tienen subpestañas) |
 | `calculadoras.html` + `calculadoras.js` | FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, Maddrey, Lille, ALBI (una a la vez) |
 | `medicamentos.html` | INVIMA, PBS, MIPRES y principios activos por condición |
 | `acerca.html` | Proyecto, comité, contacto y eventos |
@@ -23,7 +23,7 @@ Sitio estático (HTML + CSS + JS, sin compilación) publicado con GitHub Pages.
 | `assets/` | Logos, ícono y fotos del proyecto DHH (autorizadas) |
 | `CNAME` | Dominio `hepahub.org` |
 
-Para agregar una guía: en `guias.html`, copiar una línea `<li>…</li>` de la condición y cambiar el enlace, el título (`class="t"`) y la fuente (`class="m"`).
+Para agregar una guía: en `guias.html`, copiar una línea `<li>…</li>` del tema y cambiar el enlace, el título (`class="t"`) y la fuente (`class="m"`). Dentro de cada tema, los grupos van en este orden: Colombia, Latinoamérica, Internacional y Salud pública (OPS/OMS). Para agregar un tema o una subpestaña: crear el `<article data-panel>` o la `<section class="sub" data-sub>` en `guias.html`, su entrada en el menú o en `nav.subtabs`, su espejo en `pe/guias.html` (con `data-incluir` y `data-sin="Colombia"`) y su línea en los buscadores (`buscador.js` y `pe/index.html`). `data-principal` marca la subpestaña que se abre por defecto.
 
 Para editar contenido: abrir el `.html` en GitHub, lápiz ✏️, cambiar el texto o el enlace, "Commit changes". El sitio se actualiza en 1–2 minutos.
 

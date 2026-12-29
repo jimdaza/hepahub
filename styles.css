@@ -203,6 +203,7 @@ td { overflow-wrap: anywhere; }
 .tag.m { background: #fdf0d9; color: #8a5a00; }
 .tag.q { background: #eef1f4; color: #4d5b69; }
 .cards.four { grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+@media (min-width: 700px) { .cards.pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) {
   .meds thead { display: none; }
   .meds tr { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
@@ -262,14 +263,14 @@ header.site .brand { display: inline-flex; align-items: center; gap: 10px; text-
 .pais-nota b { color: var(--navy); }
 .pais-nota a { color: var(--teal); font-weight: 600; text-decoration: none; white-space: nowrap; }
 .pais-nota a:hover { text-decoration: underline; }
-/* Subpestañas dentro de un panel (Hepatitis virales: B, C, D) */
-.subtabs { display: inline-flex; gap: 4px; margin: 4px 0 14px; padding: 4px; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; }
-.subtabs a { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 14.5px; padding: 7px 16px; border-radius: 999px; white-space: nowrap; }
+/* Subpestañas dentro de un panel (Hepatitis virales A–E, Cirrosis, Tumores, Autoinmunes, Embarazo y pediatría) */
+.subtabs { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; gap: 4px; margin: 4px 0 14px; padding: 4px; background: var(--bg); border: 1px solid var(--line); border-radius: 18px; }
+.subtabs a { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 14.5px; padding: 7px 16px; border-radius: 14px; white-space: nowrap; }
 .subtabs a:hover { color: var(--navy); }
 .subtabs a[aria-selected="true"] { background: #fff; color: var(--navy); box-shadow: 0 1px 4px rgba(9, 56, 94, .14); }
 .subh { font-size: 17px; color: var(--navy); margin: 22px 0 8px; }
 .panel.has-subs .subh { display: none; }
 @media (max-width: 560px) {
-  .subtabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-radius: 14px; }
-  .subtabs a { text-align: center; padding: 8px 4px; border-radius: 10px; font-size: 13.5px; }
+  .subtabs { display: grid; width: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); border-radius: 14px; }
+  .subtabs a { display: flex; align-items: center; justify-content: center; text-align: center; white-space: normal; line-height: 1.2; min-height: 38px; padding: 6px 4px; border-radius: 10px; font-size: 13.5px; }
 }

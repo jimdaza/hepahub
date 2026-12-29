@@ -2,6 +2,7 @@
 // Los paneles se identifican con data-panel (no con id) para que #enlace no haga saltar la página.
 // Un panel puede tener subpestañas (data-subtab / data-sub), como «Hepatitis virales»: B, C y D.
 // Un enlace a una subpestaña (p. ej. guias.html#hepatitis-b) abre su panel y la muestra.
+// Al abrir el panel sin subpestaña se muestra la marcada con data-principal (o la primera).
 {
   const tabs = [...document.querySelectorAll('[data-tab]')];
   const panels = [...document.querySelectorAll('[data-panel]')];
@@ -11,7 +12,7 @@
   const showSub = (panel, id) => {
     const own = subs.filter((s) => panel.contains(s));
     if (!own.length) return;
-    if (!own.some((s) => s.dataset.sub === id)) id = own[0].dataset.sub;
+    if (!own.some((s) => s.dataset.sub === id)) id = (own.find((s) => s.hasAttribute('data-principal')) || own[0]).dataset.sub;
     own.forEach((s) => { s.hidden = s.dataset.sub !== id; });
     subtabs.filter((t) => panel.contains(t)).forEach((t) => t.setAttribute('aria-selected', t.dataset.subtab === id));
   };
