@@ -3,7 +3,7 @@
 //   <div data-incluir="../guias.html" data-sel='[data-panel="masld"] .group' data-sin="Colombia">enlace de respaldo</div>
 //   data-sin: omite los grupos cuyo título (h3) sea ese texto (varios, separados por |).
 //   data-quitar: selector de lo que se quita de lo insertado (p. ej. ".src.co", las fuentes colombianas).
-//   data-local: los enlaces a guias, calculadoras, medicamentos y educación de la raíz llevan a la página del país.
+//   data-local: los enlaces a guias, calculadoras, medicamentos, educación, acerca y aviso legal de la raíz llevan a la página del país.
 //   data-reemplazar: lo insertado reemplaza al contenedor (para rutas y otros elementos de una grilla).
 //   <template id="notas-pais"><p data-para="fib-4">…</p></template>: notas que se agregan al panel indicado.
 //   <body data-despues="../tabs.js ../calculadoras.js">: scripts que se cargan cuando el contenido ya está.
@@ -42,7 +42,7 @@
         absolutos(c, base);
         if (local) [].slice.call(c.querySelectorAll('a[href]')).forEach(function (a) {
           var u = new URL(a.href);
-          if (u.origin === location.origin && /^\/(guias|calculadoras|medicamentos|educacion)\.html$/.test(u.pathname)) a.setAttribute('href', u.pathname.slice(1) + u.hash);
+          if (u.origin === location.origin && /^\/(guias|calculadoras|medicamentos|educacion|acerca|aviso-legal)\.html$/.test(u.pathname)) a.setAttribute('href', u.pathname.slice(1) + u.hash);
         });
         frag.appendChild(c);
       });

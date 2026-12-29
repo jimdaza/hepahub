@@ -44,6 +44,7 @@
       <a href="medicamentos.html">Medicamentos</a>
       <a href="educacion.html" aria-current="page">Educación</a>
       <a href="https://apeh.com.pe/" target="_blank" rel="noopener">APEH ↗</a>
+      <a href="acerca.html">Acerca de</a>
     </nav>
   </div>
 </header>
@@ -53,13 +54,36 @@
 <div class="pagehead">
   <div class="wrap">
     <h1>Educación</h1>
-    <p>Congresos y cursos de la APEH y webinars de hepatología, grabados y de acceso libre.</p>
+    <p>Webinars y cursos de hepatología, grabados y de acceso libre, recursos de la APEH y material para pacientes.</p>
   </div>
 </div>
 
 <main class="wrap">
-    <div class="panel">
-      <h3 class="ptitle">En Perú</h3>
+  <section class="block" id="proximos" hidden>
+    <h2>Próximos eventos</h2>
+    <ul class="links" data-eventos>
+      <!-- La revisión mensual agrega aquí los eventos de el Perú. Cada uno se oculta solo al pasar su fecha (data-hasta, AAAA-MM-DD):
+      <li data-hasta="AAAA-MM-DD"><a href="URL" target="_blank" rel="noopener"><span><span class="t">Título</span><span class="m">Fecha · Organizador · En línea o lugar</span></span></a></li> -->
+    </ul>
+  </section>
+
+  <section class="block" id="webinars">
+    <div data-incluir="../educacion.html" data-sel="#webinars > *" data-reemplazar>
+      <h2>Webinars HepaHub</h2>
+      <p class="scope">Todas las sesiones están en <a href="https://www.youtube.com/@HepaHub" target="_blank" rel="noopener">youtube.com/@HepaHub ↗</a></p>
+    </div>
+  </section>
+
+  <section class="block" id="cursos">
+    <div data-incluir="../educacion.html" data-sel="#cursos > *" data-reemplazar>
+      <h2>Cursos y webinars de sociedades y universidades</h2>
+      <p class="scope"><a href="../educacion.html#cursos">EASL Campus, webinars AASLD–ALEH y cursos de la Universidad de Washington</a></p>
+    </div>
+  </section>
+
+  <section class="block" id="sociedad">
+    <h2>Asociación Peruana para el Estudio del Hígado (APEH)</h2>
+    <div class="group">
       <ul class="links">
           <li><a href="https://apeh.com.pe/" target="_blank" rel="noopener"><span><span class="t">Asociación Peruana para el Estudio del Hígado (APEH)</span><span class="m">Sociedad científica · apeh.com.pe</span></span></a></li>
           <li><a href="https://apeh.com.pe/x-congreso-nacional-de-hepatologia/" target="_blank" rel="noopener"><span><span class="t">Congreso Nacional de Hepatología</span><span class="m">APEH · X edición</span></span></a></li>
@@ -68,32 +92,22 @@
           <li><a href="https://apeh.com.pe/algoritmos-en-gastroenterologia-y-hepatologia/" target="_blank" rel="noopener"><span><span class="t">Algoritmos en Gastroenterología y Hepatología</span><span class="m">APEH · biblioteca virtual</span></span></a></li>
       </ul>
     </div>
-    <div class="panel" style="margin-top:16px">
-      <h3 class="ptitle">Webinars HepaHub</h3>
-      <p class="scope">Serie latinoamericana, en español, con hepatólogos de la región. Todas las sesiones están en <a href="https://www.youtube.com/@HepaHub" target="_blank" rel="noopener">youtube.com/@HepaHub ↗</a></p>
-      <div data-incluir="../educacion.html" data-sel="ul.links.vids"></div>
+  </section>
+  <section class="block" id="pacientes">
+    <div data-incluir="../educacion.html" data-sel="#pacientes > *" data-reemplazar>
+      <h2>Para pacientes</h2>
+      <p class="scope"><a href="../educacion.html#pacientes">Material para pacientes</a></p>
     </div>
-    <div class="panel" style="margin-top:16px" id="cursos">
-      <h3 class="ptitle">Cursos de sociedades y universidades</h3>
-      <div data-incluir="../educacion.html" data-sel="#cursos .cards">
-        <p class="scope"><a href="../educacion.html#cursos">EASL Campus, webinars AASLD–ALEH y cursos de la Universidad de Washington</a></p>
-      </div>
-    </div>
-    <div class="panel" style="margin-top:16px" id="pacientes">
-      <h3 class="ptitle">Para pacientes</h3>
-      <p class="scope">Material en español de instituciones de salud. Casi todo viene de Estados Unidos: los tratamientos disponibles y la forma de acceder a ellos cambian en cada país, así que conviene revisarlos con el médico tratante.</p>
-      <div data-incluir="../educacion.html" data-sel="#pacientes .group">
-        <p class="scope"><a href="../educacion.html#pacientes">Material para pacientes</a></p>
-      </div>
-    </div>
+  </section>
 </main>
 
 <footer class="site">
   <div class="wrap row">
-    <span>HepaHub Perú · <a href="mailto:hepahub@gmail.com">hepahub@gmail.com</a></span>
-    <span>Coordinación: <a href="https://hepahub.org/acerca.html#coordinacion">Jimmy Daza</a> · Sitio informativo, no diagnóstico</span>
+    <span>HepaHub Perú · Proyecto Digital Hepatology Hub (DHH) · <a href="mailto:g.gastrohepatologia@udea.edu.co">g.gastrohepatologia@udea.edu.co</a> · <a href="mailto:hepahub@gmail.com">hepahub@gmail.com</a></span>
+    <span>Coordinación: <a href="acerca.html#coordinacion">Jimmy Daza</a> · Sitio informativo, no diagnóstico · <a href="aviso-legal.html">Aviso legal</a></span>
   </div>
 </footer>
+<script src="../educacion.js"></script>
 <script src="../incluir.js"></script>
 </body>
 </html>

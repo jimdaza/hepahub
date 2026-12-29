@@ -38,11 +38,11 @@ El generador escribe entre las marcas `<!-- GUIAS:INICIO … -->` y `<!-- GUIAS:
 | `educacion.html`, `educacion.js` | Webinars HepaHub, cursos de sociedades, material para pacientes y próximos eventos (se ocultan al pasar su fecha) |
 | `menu.js` | Botón «Menú» en celulares y tabletas (hasta 1040 px) |
 | `pais.js` | Selector de país junto al logo (Colombia / Perú / Paraguay); funciona sin JavaScript y esto solo lo cierra al tocar fuera |
-| `pe/*.html` | HepaHub Perú: portada (cifras, ruta de hepatitis C, novedades), normas y guías (MINSA, EsSalud–IETSI), calculadoras con notas de las guías peruanas, medicamentos (PNUME, tabla por condición, evaluaciones del IETSI y normas recientes) y educación (APEH). Usan los estilos y scripts de la raíz |
-| `py/*.html` | HepaHub Paraguay, versión de referencia: portada (cifras, hepatitis B según la OMS y el MSPBS, novedades), guías (MSPBS, INAT), calculadoras, medicamentos (acceso por condición y normas recientes) y educación |
+| `pe/*.html` | HepaHub Perú: portada (cifras, ruta de hepatitis C, novedades), normas y guías (MINSA, EsSalud–IETSI), calculadoras con notas de las guías peruanas, medicamentos (PNUME, tabla por condición, evaluaciones del IETSI y normas recientes), educación (APEH), acerca de y aviso legal. Usan los estilos y scripts de la raíz |
+| `py/*.html` | HepaHub Paraguay, versión de referencia: portada (cifras, hepatitis B según la OMS y el MSPBS, novedades), guías (MSPBS, INAT), calculadoras, medicamentos (Lista de Tecnologías Sanitarias, tabla por condición y normas recientes), educación (SPGE), acerca de y aviso legal |
 | `datos/guias/*.json`, `herramientas/generar_guias.py` | Base de guías (común y por país) y su generador |
 | `indice-guias.js` (uno por país), `indice-comun.js` | Índices del buscador: guías del país y entradas comunes |
-| `incluir.js` | Inserta en las páginas de Perú y Paraguay partes de las páginas de Colombia (calculadoras, webinars, cursos, pacientes, seguridad de medicamentos) para no copiar contenido |
+| `incluir.js` | Inserta en las páginas de Perú y Paraguay partes de las páginas de Colombia (calculadoras, rutas comunes, novedades internacionales, franja del proyecto, webinars, cursos, pacientes, seguridad de medicamentos, «Cómo se elabora» y eventos) para no copiar contenido |
 | `tabs.js` | Muestra un panel a la vez (guías, calculadoras, rutas) |
 | `buscador.js`, `fib4-rapido.js`, `mini.js` | Buscador y calculadoras de la portada |
 | `styles.css` | Colores y estilos |
