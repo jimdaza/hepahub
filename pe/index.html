@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HepaHub Perú · Hepatología al día</title>
   <meta name="robots" content="noindex">
-  <meta name="description" content="Normas, guías y medicamentos de hepatología vigentes en el Perú, con la fuente de cada uno.">
+  <meta name="description" content="Normas, guías, calculadoras y recursos de hepatología en el Perú, con la fuente de cada uno.">
   <meta name="author" content="Jimmy Daza">
   <link rel="icon" href="../assets/icono.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../inicio.css">
 </head>
 <body>
 
@@ -22,15 +23,15 @@
       <summary aria-label="País: Perú. Cambiar de país">Perú<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
       <div class="country-menu">
         <p>País</p>
-        <a href="https://hepahub.org/" hreflang="es-CO">Colombia</a>
+        <a href="../" hreflang="es-CO">Colombia</a>
         <a href="./" aria-current="true">Perú</a>
       </div>
     </details>
     <nav class="main">
-      <a href="#guias">Guías</a>
-      <a href="#medicamentos">Medicamentos</a>
-      <a href="#educacion">Educación</a>
-      <a href="https://hepahub.org/calculadoras.html" target="_blank" rel="noopener">Calculadoras ↗</a>
+      <a href="guias.html">Guías</a>
+      <a href="calculadoras.html">Calculadoras</a>
+      <a href="medicamentos.html">Medicamentos</a>
+      <a href="educacion.html">Educación</a>
       <a href="https://apeh.com.pe/" target="_blank" rel="noopener">APEH ↗</a>
     </nav>
   </div>
@@ -38,160 +39,117 @@
 <script src="../menu.js"></script>
 <script src="../pais.js"></script>
 
-<div class="pagehead">
+<!-- Portada -->
+<section class="intro">
   <div class="wrap">
-    <h1>HepaHub Perú</h1>
-    <p>Normas, guías y medicamentos de hepatología vigentes en el Perú, con la fuente de cada uno. Sitio informativo, no diagnóstico.</p>
+    <img class="emblem" src="../assets/icono-grande.png" alt="" width="128" height="128">
+    <h1>Hepatología al día</h1>
+    <p class="sub">Normas, guías, calculadoras y recursos de hepatología en el Perú.</p>
+
+    <div class="search" role="search">
+      <label for="q" class="sr">Buscar una guía o calculadora</label>
+      <svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="Buscar: hepatitis C, APRI…" aria-controls="q-res" aria-expanded="false">
+      <ul id="q-res" class="results" role="listbox" hidden></ul>
+    </div>
+
+    <nav class="doors" aria-label="Secciones">
+      <a href="guias.html"><span class="ring"><svg viewBox="0 0 24 24"><path d="M3 5.5c3-1.2 6-1 9 1v13c-3-2-6-2.2-9-1z"/><path d="M21 5.5c-3-1.2-6-1-9 1v13c3-2 6-2.2 9-1z"/></svg></span>Guías</a>
+      <a href="calculadoras.html"><span class="ring"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg></span>Calculadoras</a>
+      <a href="medicamentos.html"><span class="ring"><svg viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></svg></span>Medicamentos</a>
+      <a href="educacion.html"><span class="ring"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.6 1.6 3.4 2.4 5.5 2.4s3.9-.8 5.5-2.4V11"/></svg></span>Educación</a>
+    </nav>
+    <p class="beta">Versión inicial: las fuentes se revisarán con hepatólogos de Perú.</p>
   </div>
-</div>
+</section>
 
-<main class="wrap">
-  <p class="callout draft-note"><strong>Versión inicial.</strong> Las fuentes se revisarán con hepatólogos de Perú. Faltan el directorio de especialistas y las cifras nacionales.</p>
-
-  <section class="block" id="guias">
-    <h2>Normas y guías</h2>
-    <div class="split">
-      <nav class="menu" aria-label="Condiciones">
-        <a href="#hepatitis-c" data-tab="hepatitis-c">Hepatitis C</a>
-        <a href="#hepatitis-b" data-tab="hepatitis-b">Hepatitis B</a>
-        <a href="#chc" data-tab="chc">Carcinoma hepatocelular</a>
-        <a href="#otras" data-tab="otras">Otras condiciones</a>
-      </nav>
+<!-- Cifras -->
+<section class="figures">
+  <div class="wrap">
+    <h2>Hepatología en el Perú en cifras</h2>
+    <div class="nums">
       <div>
-        <article class="panel" data-panel="hepatitis-c">
-          <h2>Hepatitis C</h2>
-          <div class="group">
-            <h3>Perú</h3>
-            <ul class="links">
-            <li><a href="https://www.gob.pe/institucion/minsa/normas-legales/235205-1317-2018-minsa" target="_blank" rel="noopener"><span><span class="t">Norma técnica para la prevención, diagnóstico y tratamiento de la hepatitis viral C (NTS 145)</span><span class="m">MINSA · RM 1317-2018-MINSA · dic. 2018</span></span></a></li>
-            <li><a href="https://revistagastroperu.com/index.php/rgp/article/view/1262" target="_blank" rel="noopener"><span><span class="t">GPC para el diagnóstico y tratamiento de la infección crónica por el VHC</span><span class="m">EsSalud–IETSI · resumen en Rev Gastroenterol Perú 2021</span></span></a></li>
-            </ul>
-          </div>
-          <div class="group">
-            <h3>Internacional</h3>
-            <ul class="links">
-            <li><a href="https://www.aasld.org/publications/practice-guidelines" target="_blank" rel="noopener"><span><span class="t">Guías de práctica de la AASLD</span><span class="m">AASLD · aasld.org</span></span></a></li>
-            <li><a href="https://doi.org/10.1016/j.jhep.2020.08.018" target="_blank" rel="noopener"><span><span class="t">Recomendaciones EASL sobre el tratamiento de la hepatitis C: actualización final</span><span class="m">EASL · J Hepatol 2020</span></span></a></li>
-          </ul>
-          </div>
-        </article>
-
-        <article class="panel" data-panel="hepatitis-b">
-          <h2>Hepatitis B</h2>
-          <div class="group">
-            <h3>Perú</h3>
-            <ul class="links">
-            <li><a href="https://www.gob.pe/institucion/minsa/normas-legales/235349-1330-2018-minsa" target="_blank" rel="noopener"><span><span class="t">Norma técnica para la prevención, diagnóstico y tratamiento de la hepatitis viral B (NTS 146)</span><span class="m">MINSA · RM 1330-2018-MINSA · dic. 2018</span></span></a></li>
-            </ul>
-          </div>
-          <div class="group">
-            <h3>Internacional</h3>
-            <ul class="links">
-            <li><a href="https://doi.org/10.1016/j.jhep.2025.03.018" target="_blank" rel="noopener"><span><span class="t">Manejo de la infección por el virus de la hepatitis B</span><span class="m">EASL · J Hepatol 2025</span></span></a></li>
-            <li><a href="https://doi.org/10.1016/j.jhep.2023.05.001" target="_blank" rel="noopener"><span><span class="t">Hepatitis delta</span><span class="m">EASL · J Hepatol 2023</span></span></a></li>
-            <li><a href="https://www.aasld.org/publications/practice-guidelines" target="_blank" rel="noopener"><span><span class="t">Guías de práctica de la AASLD</span><span class="m">AASLD · aasld.org</span></span></a></li>
-          </ul>
-          </div>
-        </article>
-
-        <article class="panel" data-panel="chc">
-          <h2>Carcinoma hepatocelular</h2>
-          <div class="group">
-            <h3>Perú</h3>
-            <ul class="links">
-            <li><a href="https://revistagastroperu.com/index.php/rgp/article/view/1867" target="_blank" rel="noopener"><span><span class="t">GPC para el manejo de pacientes con carcinoma hepatocelular</span><span class="m">EsSalud–IETSI · Res. 53-IETSI-ESSALUD-2024 · resumen en Rev Gastroenterol Perú 2025</span></span></a></li>
-            </ul>
-          </div>
-          <div class="group">
-            <h3>Internacional</h3>
-            <ul class="links">
-            <li><a href="https://www.aasld.org/publications/practice-guidelines" target="_blank" rel="noopener"><span><span class="t">Prevención, diagnóstico y tratamiento del CHC</span><span class="m">AASLD · aasld.org</span></span></a></li>
-            <li><a href="https://doi.org/10.1016/j.jhep.2024.08.028" target="_blank" rel="noopener"><span><span class="t">Manejo del carcinoma hepatocelular</span><span class="m">EASL · J Hepatol 2025</span></span></a></li>
-            <li><a href="https://doi.org/10.1016/j.jhep.2023.03.010" target="_blank" rel="noopener"><span><span class="t">Colangiocarcinoma intrahepático (EASL–ILCA)</span><span class="m">EASL · J Hepatol 2023</span></span></a></li>
-          </ul>
-          </div>
-        </article>
-
-        <article class="panel" data-panel="otras">
-          <h2>Otras condiciones</h2>
-          <p class="scope">Para MASLD, enfermedad hepática por alcohol, cirrosis y enfermedades autoinmunes no encontramos guías nacionales. Mientras el comité lo confirma, se enlazan las guías internacionales de HepaHub.</p>
-          <div class="group">
-            <h3>Guías internacionales en HepaHub</h3>
-            <ul class="links">
-            <li><a href="https://hepahub.org/guias.html#masld" target="_blank" rel="noopener"><span><span class="t">MASLD</span><span class="m">ALEH, EASL–EASD–EASO y AASLD</span></span></a></li>
-            <li><a href="https://hepahub.org/guias.html#alcohol" target="_blank" rel="noopener"><span><span class="t">Enfermedad hepática por alcohol</span><span class="m">ALEH, ACG, AASLD, AEEH y EASL</span></span></a></li>
-            <li><a href="https://hepahub.org/guias.html#cirrosis" target="_blank" rel="noopener"><span><span class="t">Cirrosis y sus complicaciones</span><span class="m">EASL y AASLD</span></span></a></li>
-            <li><a href="https://hepahub.org/guias.html#autoinmunes" target="_blank" rel="noopener"><span><span class="t">Autoinmunes y colestásicas</span><span class="m">EASL y AASLD</span></span></a></li>
-            </ul>
-          </div>
-          <div class="group">
-            <h3>Perú</h3>
-            <ul class="links">
-            <li><a href="https://www.gob.pe/64852-seguro-social-de-salud-direccion-de-guias-de-practica-clinica-farmacovigilancia-y-tecnovigilancia" target="_blank" rel="noopener"><span><span class="t">Guías de práctica clínica de EsSalud</span><span class="m">IETSI · gob.pe</span></span></a></li>
-            </ul>
-          </div>
-        </article>
+        <strong>2.370</strong>
+        <p>muertes estimadas por cáncer de hígado en un año, la sexta causa de muerte por cáncer</p>
+        <a href="https://gco.iarc.who.int/media/globocan/factsheets/populations/604-peru-fact-sheet.pdf" target="_blank" rel="noopener">GLOBOCAN 2024, IARC</a>
+      </div>
+      <div>
+        <strong>10,1 %</strong>
+        <p>de las personas de 15 a 69 años ha tenido contacto con el virus de la hepatitis B (anti-HBc)</p>
+        <a href="https://doi.org/10.1371/journal.pone.0234273" target="_blank" rel="noopener">INS, PLoS One 2020</a>
+      </div>
+      <div>
+        <strong>0,4 %</strong>
+        <p>tiene infección activa por hepatitis B (HBsAg positivo), en un estudio en las 25 regiones</p>
+        <a href="https://doi.org/10.1371/journal.pone.0234273" target="_blank" rel="noopener">INS, PLoS One 2020</a>
+      </div>
+      <div>
+        <strong>+300</strong>
+        <p>personas con hepatitis C recibirán sofosbuvir/daclatasvir con la lista complementaria de 2026</p>
+        <a href="https://busquedas.elperuano.pe/dispositivo/NL/2565753-1" target="_blank" rel="noopener">MINSA, RM 929-2026</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="block" id="medicamentos">
-    <h2>Medicamentos y cobertura</h2>
-    <div class="panel">
-      <ul class="links">
-            <li><a href="https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2023/RM_633-2023-MINSA.pdf" target="_blank" rel="noopener"><span><span class="t">Petitorio Nacional Único de Medicamentos Esenciales (PNUME)</span><span class="m">MINSA–DIGEMID · RM 633-2023/MINSA · PDF</span></span></a></li>
-            <li><a href="https://busquedas.elperuano.pe/dispositivo/NL/2565753-1" target="_blank" rel="noopener"><span><span class="t">Lista complementaria al PNUME para VIH/SIDA y hepatitis</span><span class="m">MINSA · RM 929-2026/MINSA · oct. 2026</span></span></a></li>
-      </ul>
-      <p class="scope" style="margin:14px 0 0">La lista de 2026 incorporó tenofovir alafenamida para hepatitis B y sofosbuvir/daclatasvir para hepatitis C. Se pueden prescribir en establecimientos del primer nivel que cumplan la normativa vigente.</p>
-    </div>
-  </section>
+<!-- Ruta -->
+<section class="band routes">
+  <div class="wrap">
+    <h2>Hepatitis C en el Perú</h2>
+    <p class="lead">Los pasos clave de la guía de EsSalud y de la cobertura del MINSA, con la fuente de cada uno.</p>
+    <article class="rpanel">
+      <ol class="rsteps">
+        <li><span class="num">1</span><div><h3>APRI o FIB-4 primero</h3><p>Para estadificar la fibrosis, APRI o FIB-4 son las pruebas de primera elección (recomendación fuerte, certeza baja).</p><div class="srcs"><a class="src pe" href="https://ietsi.essalud.gob.pe/wp-content/uploads/2019/12/GPC-HVC-Version-corta.pdf" target="_blank" rel="noopener">EsSalud 2021</a></div></div></li>
+        <li><span class="num">2</span><div><h3>Elastografía si hay dudas</h3><p>Si el resultado es dudoso o una condición clínica puede alterarlo, se sugiere elastografía hepática.</p><div class="srcs"><a class="src pe" href="https://ietsi.essalud.gob.pe/wp-content/uploads/2019/12/GPC-HVC-Version-corta.pdf" target="_blank" rel="noopener">EsSalud 2021</a></div></div></li>
+        <li><span class="num">3</span><div><h3>Cirrosis descompensada</h3><p>Con Child-Pugh B o C: velpatasvir/sofosbuvir por 24 semanas, o con ribavirina por 12. Sin inhibidores de proteasa. Con indicación de trasplante y MELD ≥ 18, trasplantar primero y tratar después.</p><div class="srcs"><a class="src pe" href="https://ietsi.essalud.gob.pe/wp-content/uploads/2019/12/GPC-HVC-Version-corta.pdf" target="_blank" rel="noopener">EsSalud 2021</a></div></div></li>
+        <li><span class="num">4</span><div><h3>Acceso a los antivirales</h3><p>Desde octubre de 2026, la lista complementaria del PNUME incluye sofosbuvir/daclatasvir para hepatitis C.</p><div class="srcs"><a class="src pe" href="https://busquedas.elperuano.pe/dispositivo/NL/2565753-1" target="_blank" rel="noopener">MINSA, RM 929-2026</a></div></div></li>
+      </ol>
+      <aside>
+        <div class="quick">
+          <h3>APRI</h3>
+          <form data-mini="apri" data-ticks='[{"v": 1, "l": "1,0"}, {"v": 2, "l": "2"}]' autocomplete="off">
+            <div class="qf">
+              <label for="pe-ast">AST<span class="in"><input id="pe-ast" name="ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
+              <label for="pe-uln">LSN de AST<span class="in"><input id="pe-uln" name="uln" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="u">U/L</span></span></label>
+              <label for="pe-plt">Plaquetas<span class="in"><input id="pe-plt" name="plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="scale" aria-hidden="true"><div class="bar plain"><b hidden></b></div><div class="ticks"></div></div>
+            </div>
+            <p class="qnote">Puntos de corte de cirrosis (METAVIR F4) en la guía de EsSalud: 1 y 2. LSN: límite superior normal.</p>
+          </form>
+        </div>
+        <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-c">Guías de hepatitis C</a><a href="medicamentos.html">Medicamentos</a></div>
+      </aside>
+    </article>
+  </div>
+</section>
 
-  <section class="block" id="novedades">
+<!-- Novedades -->
+<section class="band news">
+  <div class="wrap">
     <h2>Novedades</h2>
-    <div class="cards">
-      <a class="card" href="https://busquedas.elperuano.pe/dispositivo/NL/2565753-1" target="_blank" rel="noopener">
-        <p class="when-s">Octubre 2026 · MINSA</p>
-        <h3>Nuevos medicamentos para hepatitis B y C en el PNUME</h3>
-        <p>La RM 929-2026 actualiza la lista complementaria de VIH/SIDA y hepatitis.</p>
-        <span class="go">El Peruano ↗</span>
-      </a>
-      <a class="card" href="https://revistagastroperu.com/index.php/rgp/article/view/1867" target="_blank" rel="noopener">
-        <p class="when-s">2025 · EsSalud–IETSI</p>
-        <h3>Guía de carcinoma hepatocelular</h3>
-        <p>Recomendaciones GRADE para el manejo del CHC en el Seguro Social.</p>
-        <span class="go">Rev Gastroenterol Perú ↗</span>
-      </a>
-      <a class="card" href="https://busquedas.elperuano.pe/dispositivo/NL/2441204-1" target="_blank" rel="noopener">
-        <p class="when-s">Setiembre 2025 · Congreso</p>
-        <h3>Día Nacional de la Hepatología</h3>
-        <p>La Ley 32447 fija el 15 de setiembre de cada año.</p>
-        <span class="go">El Peruano ↗</span>
-      </a>
+    <p class="nsub">Guías clínicas y normas recientes</p>
+    <div class="ncards">
+      <a href="https://busquedas.elperuano.pe/dispositivo/NL/2565753-1" target="_blank" rel="noopener"><span class="who">MINSA · 2026</span><b>Medicamentos para hepatitis B y C en el PNUME</b><span class="what">RM 929-2026</span></a>
+      <a href="https://revistagastroperu.com/index.php/rgp/article/view/1867" target="_blank" rel="noopener"><span class="who">EsSalud · 2025</span><b>Guía de carcinoma hepatocelular</b><span class="what">Rev Gastroenterol Perú</span></a>
+      <a href="https://busquedas.elperuano.pe/dispositivo/NL/2441204-1" target="_blank" rel="noopener"><span class="who">Congreso · 2025</span><b>Día Nacional de la Hepatología</b><span class="what">Ley 32447</span></a>
     </div>
-  </section>
+    <p class="nmore"><a class="more" href="guias.html">Todas las guías →</a><a class="more" href="medicamentos.html">Medicamentos →</a></p>
+  </div>
+</section>
 
-  <section class="block" id="educacion">
-    <h2>Educación en Perú</h2>
-    <div class="panel">
-      <ul class="links">
-          <li><a href="https://apeh.com.pe/" target="_blank" rel="noopener"><span><span class="t">Asociación Peruana para el Estudio del Hígado (APEH)</span><span class="m">Sociedad científica · apeh.com.pe</span></span></a></li>
-          <li><a href="https://apeh.com.pe/x-congreso-nacional-de-hepatologia/" target="_blank" rel="noopener"><span><span class="t">Congreso Nacional de Hepatología</span><span class="m">APEH · X edición</span></span></a></li>
-          <li><a href="https://apeh.com.pe/monotematico-2026/" target="_blank" rel="noopener"><span><span class="t">Curso Monotemático: lo mejor de EASL y AASLD</span><span class="m">APEH · curso anual, virtual</span></span></a></li>
-          <li><a href="https://apeh.com.pe/category/evento/" target="_blank" rel="noopener"><span><span class="t">Charlas y eventos</span><span class="m">APEH · transmisión por Facebook y YouTube</span></span></a></li>
-          <li><a href="https://apeh.com.pe/algoritmos-en-gastroenterologia-y-hepatologia/" target="_blank" rel="noopener"><span><span class="t">Algoritmos en Gastroenterología y Hepatología</span><span class="m">APEH · biblioteca virtual</span></span></a></li>
-      </ul>
+<!-- Educación -->
+<section class="band project">
+  <div class="wrap">
+    <div class="project-head">
+      <h2>Educación</h2>
+      <p>La APEH organiza el Congreso Nacional de Hepatología, el Curso Monotemático y charlas abiertas. HepaHub suma su serie latinoamericana de webinars.</p>
+      <p class="morelinks"><a class="more" href="educacion.html">Educación →</a><a class="more" href="https://apeh.com.pe/" target="_blank" rel="noopener">APEH ↗</a><a class="more" href="https://www.youtube.com/@HepaHub" target="_blank" rel="noopener">Webinars HepaHub ↗</a></p>
     </div>
-  </section>
-
-  <section class="block">
-    <h2>Herramientas de HepaHub</h2>
-    <div class="chips">
-      <a href="https://hepahub.org/calculadoras.html" target="_blank" rel="noopener">Calculadoras: FIB-4, APRI, Child-Pugh, MELD ↗</a>
-      <a href="https://hepahub.org/guias.html" target="_blank" rel="noopener">Guías internacionales ↗</a>
-      <a href="https://hepahub.org/educacion.html" target="_blank" rel="noopener">Webinars HepaHub ↗</a>
-    </div>
-  </section>
-</main>
+  </div>
+</section>
 
 <footer class="site">
   <div class="wrap row">
@@ -199,7 +157,9 @@
     <span>Coordinación: <a href="https://hepahub.org/acerca.html#coordinacion">Jimmy Daza</a> · Sitio informativo, no diagnóstico</span>
   </div>
 </footer>
-
-<script src="../tabs.js"></script>
+<script>window.BUSCADOR = [["Hepatitis C", "Guías", "guias.html#hepatitis-c", "vhc hcv antivirales sofosbuvir velpatasvir daclatasvir essalud nts 145 minsa"], ["Hepatitis B", "Guías", "guias.html#hepatitis-b", "vhb hbv delta vhd tenofovir entecavir nts 146 minsa"], ["Carcinoma hepatocelular", "Guías", "guias.html#chc", "chc hcc cancer higado tumor essalud ietsi bclc"], ["MASLD (hígado graso)", "Guías", "guias.html#masld", "higado graso esteatosis nafld masld metabolico"], ["Enfermedad hepática por alcohol", "Guías", "guias.html#alcohol", "alcohol alcoholica hepatitis alcoholica consumo abstinencia"], ["Cirrosis", "Guías", "guias.html#cirrosis", "cirrosis ascitis varices encefalopatia hipertension portal"], ["Autoinmunes y colestásicas", "Guías", "guias.html#autoinmunes", "hepatitis autoinmune cbp pbc colangitis biliar esclerosante colestasis"], ["Medicamentos y PNUME", "Medicamentos", "medicamentos.html", "pnume petitorio digemid lista complementaria rm 929 tenofovir sofosbuvir daclatasvir"], ["FIB-4", "Calculadora", "calculadoras.html#fib-4", "fib4 fib 4 fibrosis"], ["APRI", "Calculadora", "calculadoras.html#apri", "apri fibrosis cirrosis ast plaquetas"], ["Child-Pugh", "Calculadora", "calculadoras.html#child-pugh", "child pugh turcotte cirrosis funcion hepatica"], ["MELD-Na", "Calculadora", "calculadoras.html#meld-na", "meld sodio pronostico trasplante"], ["MELD 3.0", "Calculadora", "calculadoras.html#meld-3", "meld 3 albumina sexo pronostico trasplante"], ["Maddrey", "Calculadora", "calculadoras.html#maddrey", "maddrey funcion discriminante hepatitis alcoholica"], ["Lille", "Calculadora", "calculadoras.html#lille", "lille hepatitis alcoholica corticoides"], ["ALBI", "Calculadora", "calculadoras.html#albi", "albi albumina bilirrubina chc"], ["Webinars HepaHub", "Educación", "educacion.html", "webinars webinar youtube grabaciones formacion"], ["Congreso Nacional de Hepatología", "APEH ↗", "https://apeh.com.pe/x-congreso-nacional-de-hepatologia/", "congreso apeh eventos curso monotematico"], ["APEH", "Sociedad científica ↗", "https://apeh.com.pe/", "asociacion peruana estudio higado sociedad hepatologos"]];</script>
+<script src="../buscador.js"></script>
+<script src="../calculadoras.js"></script>
+<script src="../mini.js"></script>
 </body>
 </html>

@@ -15,7 +15,8 @@ Sitio estático (HTML + CSS + JS, sin compilación) publicado con GitHub Pages.
 | `educacion.html`, `educacion.js` | Webinars HepaHub, cursos de sociedades y próximos eventos (se ocultan al pasar su fecha) |
 | `menu.js` | Botón «Menú» en celulares y tabletas (hasta 1040 px) |
 | `pais.js` | Selector de país junto al logo (Colombia / Perú); funciona sin JavaScript y esto solo lo cierra al tocar fuera |
-| `pe/index.html` | HepaHub Perú: normas y guías nacionales (MINSA, EsSalud–IETSI), medicamentos (PNUME), novedades y educación (APEH). Usa los estilos y scripts de la raíz; calculadoras y guías internacionales enlazan a las páginas de Colombia |
+| `pe/*.html` | HepaHub Perú: portada (cifras, ruta de hepatitis C, novedades), normas y guías (MINSA, EsSalud–IETSI), calculadoras con notas de las guías peruanas, medicamentos (PNUME) y educación (APEH). Usan los estilos y scripts de la raíz |
+| `incluir.js` | Inserta en las páginas de Perú partes de las páginas de Colombia (calculadoras, guías latinoamericanas e internacionales, lista de webinars) para no copiar contenido: si cambian allá, cambian aquí |
 | `tabs.js` | Muestra un panel a la vez (guías, calculadoras, rutas) |
 | `buscador.js`, `fib4-rapido.js`, `mini.js` | Buscador y calculadoras de la portada |
 | `styles.css` | Colores y estilos |

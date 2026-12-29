@@ -18,6 +18,7 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 | Perú: normas y guías (pe/) | MINSA normas legales (gob.pe/institucion/minsa/normas-legales), EsSalud–IETSI guías de práctica clínica, Rev Gastroenterol Perú | NTS o GPC nuevas/actualizadas de hepatitis B y C, CHC y otras condiciones; si aparece una guía nacional para MASLD, alcohol, cirrosis o autoinmunes, agregarla y ajustar el texto de «Otras condiciones» |
 | Perú: medicamentos (pe/) | DIGEMID (PNUME y listas complementarias), El Peruano (busquedas.elperuano.pe) | Resoluciones ministeriales que cambien el PNUME o sus listas para hepatitis |
 | Perú: educación y novedades (pe/) | APEH (apeh.com.pe): congresos, Curso Monotemático, charlas | Fechas del próximo Congreso Nacional y del Monotemático; mantener las 3 tarjetas de Novedades de Perú al día |
+| Perú: cifras, ruta y notas (pe/index.html, pe/calculadoras.html) | GLOBOCAN (ficha de Perú), INS, EsSalud–IETSI | Cifras más recientes; si EsSalud o el MINSA actualizan la guía de hepatitis C, revisar los 4 pasos de la ruta y las notas «En Perú» de las calculadoras (FIB-4, APRI, Child-Pugh, MELD-Na) |
 
 ## Qué entregar en la pull request
 - Título: `Actualización AAAA-MM: <resumen>`.
@@ -28,3 +29,6 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 - Cada DOI resuelve al artículo correcto (PubMed).
 - Las páginas cambiadas abren sin errores en escritorio y móvil.
 - Las calculadoras no cambian salvo nueva fórmula validada.
+
+## Páginas de Perú
+Las guías latinoamericanas e internacionales, las calculadoras y la lista de webinars de `pe/` se cargan desde las páginas de Colombia con `incluir.js`. No se copian: basta actualizar la página de Colombia. Solo el contenido peruano (normas, guías de EsSalud, medicamentos, novedades, cifras, notas) vive en `pe/`.

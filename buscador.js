@@ -1,7 +1,8 @@
 // Buscador de la portada: guías por condición y calculadoras.
+// Una portada de país puede definir window.BUSCADOR con su propio índice antes de cargar este archivo.
 {
   const ACH = 'https://higadocolombia.org/inicio/directorio/';
-  const IDX = [
+  const IDX = (window.BUSCADOR || [
     ['Hepatitis C', 'Guías', 'guias.html#hepatitis-c', 'vhc hcv antivirales accion directa sofosbuvir velpatasvir glecaprevir'],
     ['Hepatitis B', 'Guías', 'guias.html#hepatitis-b', 'vhb hbv delta vhd entecavir tenofovir'],
     ['MASLD (hígado graso)', 'Guías', 'guias.html#masld', 'higado graso esteatosis nafld masld masld metabolico pruebas no invasivas elastografia'],
@@ -21,7 +22,7 @@
     ['Lille', 'Calculadora', 'calculadoras.html#lille', 'lille hepatitis alcoholica alcohol respuesta corticoides prednisolona'],
     ['ALBI', 'Calculadora', 'calculadoras.html#albi', 'albi albumina bilirrubina chc'],
     ['Encuentra un hepatólogo', 'Directorio ACH ↗', ACH, 'hepatologo especialista directorio medico ach asociacion'],
-  ].map(([t, d, u, k]) => ({ t, d, u, k: norm(t + ' ' + k) }));
+  ]).map(([t, d, u, k]) => ({ t, d, u, k: norm(t + ' ' + k) }));
 
   function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' '); }
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
