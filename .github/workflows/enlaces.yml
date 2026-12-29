@@ -1,5 +1,6 @@
 # Revisa cada lunes que los enlaces del sitio funcionen.
-# Si alguno falla, abre un aviso (issue) asignado a jimdaza, o comenta en el que ya esté abierto.
+# Si alguno falla, lo vuelve a revisar 10 minutos después (las caídas pasajeras de un sitio no cuentan).
+# Si sigue fallando, abre un aviso (issue) asignado a jimdaza, o comenta en el que ya esté abierto.
 name: Revisión de enlaces
 
 on:
@@ -34,16 +35,37 @@ jobs:
           output: ./enlaces.md
           fail: false
 
-      - name: Avisar si hay enlaces rotos
+      - name: Esperar y apartar los enlaces que fallaron
         if: steps.lychee.outputs.exit_code != 0
+        run: |
+          grep -oE '<https?://[^>]+>' enlaces.md | tr -d '<>' | sort -u > fallidos.txt
+          cat fallidos.txt
+          sleep 600
+
+      - name: Revisar de nuevo los que fallaron
+        id: repaso
+        if: steps.lychee.outputs.exit_code != 0
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-retries 3 --timeout 60 --max-redirects 10 --insecure
+            --accept '200..=299,403,429'
+            fallidos.txt
+          output: ./repaso.md
+          fail: false
+
+      - name: Avisar si siguen rotos
+        if: steps.lychee.outputs.exit_code != 0 && steps.repaso.outputs.exit_code != 0
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh label create enlaces --color D93F0B --description "Enlaces rotos" --force
+          { echo "Fallaron dos veces, con 10 minutos de diferencia:"; echo; cat repaso.md; echo
+            echo "<details><summary>En qué página aparece cada enlace (primera revisión)</summary>"; echo; cat enlaces.md; echo; echo "</details>"; } > aviso.md
           n=$(gh issue list --label enlaces --state open --json number -q '.[0].number')
           if [ -n "$n" ]; then
-            gh issue comment "$n" --body-file enlaces.md
+            gh issue comment "$n" --body-file aviso.md
           else
             gh issue create --title "Enlaces rotos en hepahub.org" --label enlaces \
-              --assignee jimdaza --body-file enlaces.md
+              --assignee jimdaza --body-file aviso.md
           fi
