@@ -33,7 +33,7 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 - Las páginas cambiadas abren sin errores en escritorio y móvil.
 - Las calculadoras no cambian salvo nueva fórmula validada.
 - `python3 herramientas/generar_guias.py --revisar` dice «Sin cambios.».
-- Abrir a mano los enlaces que la revisión automática no puede comprobar: ins.gov.co, pospopuli.minsalud.gov.co, bacn.gov.py y hepatitis.va.gov.
+- Abrir a mano los enlaces que la revisión automática no puede comprobar: ins.gov.co, pospopuli.minsalud.gov.co, bacn.gov.py, hepatitis.va.gov y uk-pbc.com.
 
 ## Dónde se edita
 - Guías: nunca en los `.html`. Las comunes (latinoamericanas, internacionales, salud pública) en `datos/guias/comun.json`; las nacionales en `co.json`, `pe.json` o `py.json`. Después correr `python3 herramientas/generar_guias.py` e incluir en la pull request los `.html` e `indice-guias.js` que cambie. Un cambio en `comun.json` llega a los tres países a la vez.

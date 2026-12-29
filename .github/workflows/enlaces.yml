@@ -25,11 +25,11 @@ jobs:
           # INS y POS Pópuli no responden a servidores fuera de Colombia; los revisa la revisión mensual.
           # --insecure: el sitio de la UdeA usa un certificado que el revisor no reconoce.
           # linkedin.com responde 999 a cualquier revisor automático aunque el perfil exista.
-          # bacn.gov.py (leyes de Paraguay) y hepatitis.va.gov no responden a servidores de GitHub; se revisan a mano en la revisión mensual.
+          # bacn.gov.py (leyes de Paraguay), hepatitis.va.gov y uk-pbc.com no responden a servidores de GitHub; se revisan a mano en la revisión mensual.
           args: >-
             --no-progress --max-retries 3 --timeout 60 --max-redirects 10 --insecure
             --accept '200..=299,403,429'
-            --exclude 'ins\.gov\.co' --exclude 'pospopuli\.minsalud\.gov\.co' --exclude 'linkedin\.com' --exclude 'doi\.org/10\.1007/' --exclude 'link\.springer\.com' --exclude 'bacn\.gov\.py' --exclude 'hepatitis\.va\.gov'
+            --exclude 'ins\.gov\.co' --exclude 'pospopuli\.minsalud\.gov\.co' --exclude 'linkedin\.com' --exclude 'doi\.org/10\.1007/' --exclude 'link\.springer\.com' --exclude 'bacn\.gov\.py' --exclude 'hepatitis\.va\.gov' --exclude 'uk-pbc\.com'
             './**/*.html'
           output: ./enlaces.md
           fail: false
