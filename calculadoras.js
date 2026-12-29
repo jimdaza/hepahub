@@ -77,6 +77,45 @@ function lille(edad, albGdl, bili0, bili7, cr, tp) {
   return Math.exp(-r) / (1 + Math.exp(-r));
 }
 
+// ---- Unidades: valores imposibles (no se calcula) o sospechosos (se calcula con aviso) ----
+// Cada campo: alto/bajo = [límite, mensaje] que bloquea; aviso = [límite, mensaje] que solo advierte.
+var BILI_MAL = 'La bilirrubina va en mg/dL; si está en µmol/L, divídala entre 17,1.';
+var BILI_ALTA = 'Bilirrubina muy alta: confirme que esté en mg/dL y no en µmol/L (1 mg/dL = 17,1 µmol/L).';
+var TP_MAL = 'Aquí va el tiempo de protrombina en segundos, no el INR.';
+var LIMITES = {
+  alb: { alto: [7, 'La albúmina va en g/dL; si su laboratorio la da en g/L (por ejemplo, 32), divídala entre 10.'] },
+  plt: { alto: [1500, 'Las plaquetas van en miles por µL: 150, no 150.000.'] },
+  bili: { alto: [80, BILI_MAL], aviso: [30, BILI_ALTA] },
+  b0: { alto: [80, BILI_MAL], aviso: [30, BILI_ALTA] },
+  b7: { alto: [80, BILI_MAL], aviso: [30, BILI_ALTA] },
+  cr: { alto: [25, 'La creatinina va en mg/dL; si está en µmol/L, divídala entre 88,4.'], aviso: [15, 'Creatinina muy alta: confirme que esté en mg/dL y no en µmol/L (1 mg/dL = 88,4 µmol/L).'] },
+  inr: { alto: [20, 'Aquí va el INR, no el tiempo de protrombina en segundos.'], aviso: [8, 'INR muy alto: confirme que sea el INR y no el tiempo de protrombina en segundos.'] },
+  na: { alto: [180, 'El sodio va en mEq/L (normal: 135–145).'], bajo: [100, 'El sodio va en mEq/L (normal: 135–145).'] },
+  tp: { bajo: [5, TP_MAL], alto: [150, 'Revise el tiempo de protrombina (en segundos).'] },
+  tpc: { bajo: [5, TP_MAL], alto: [150, 'Revise el tiempo de protrombina (en segundos).'] },
+  edad: { alto: [120, 'Revise la edad (en años).'] },
+  uln: { alto: [150, 'El límite superior normal de AST suele estar entre 30 y 50 U/L.'] }
+};
+// Revisa los campos de un formulario y muestra los avisos debajo del resultado. Devuelve false si no se debe calcular.
+function revisarUnidades(f) {
+  var msgs = [], ok = true;
+  [].forEach.call(f.querySelectorAll('input[name]'), function (el) {
+    var r = LIMITES[el.name], v = parseFloat(String(el.value).replace(',', '.'));
+    if (!r || el.value === '' || !isFinite(v)) return;
+    if (r.alto && v > r.alto[0]) { ok = false; msgs.push(r.alto[1]); }
+    else if (r.bajo && v < r.bajo[0]) { ok = false; msgs.push(r.bajo[1]); }
+    else if (r.aviso && v > r.aviso[0]) msgs.push(r.aviso[1]);
+  });
+  msgs = msgs.filter(function (m, i) { return msgs.indexOf(m) === i; });
+  var p = f.querySelector('.aviso');
+  if (!p && msgs.length) {
+    p = document.createElement('p'); p.className = 'aviso'; p.setAttribute('role', 'status');
+    var o = f.querySelector('.out, .qout'); o.parentNode.insertBefore(p, o.nextSibling);
+  }
+  if (p) { p.textContent = msgs.join(' '); p.hidden = !msgs.length; }
+  return ok;
+}
+
 // ---- Conexión con los formularios ----
 function num(f, n) { var v = f.elements[n].value; return v === '' ? NaN : parseFloat(String(v).replace(',', '.')); }
 
@@ -133,7 +172,7 @@ if (typeof document !== 'undefined') {
     var box = f.querySelector('.out > div');
     box.setAttribute('aria-live', 'polite');
     var run = function () {
-      var r = CALCS[f.dataset.calc](f);
+      var r = revisarUnidades(f) ? CALCS[f.dataset.calc](f) : null;
       box.innerHTML = r
         ? '<span class="n">' + r.n + '</span>' + (r.l ? ' <span class="l">' + r.l + '</span>' : '')
         : '<span class="n">—</span>';

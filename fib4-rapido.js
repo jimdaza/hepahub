@@ -1,4 +1,4 @@
-// FIB-4 rápido de la portada (usa fib4() y fmt() de calculadoras.js). Escala hasta 4,0.
+// FIB-4 rápido de la portada (usa fib4(), fmt() y revisarUnidades() de calculadoras.js). Escala hasta 4,0.
 {
   const $ = (id) => document.getElementById(id);
   const ids = ['fq-edad', 'fq-ast', 'fq-alt', 'fq-plt'];
@@ -12,7 +12,7 @@
     document.querySelector('.bar .z1').style.width = pos(low) + '%';
     document.querySelector('.bar .z2').style.width = (pos(2.67) - pos(low)) + '%';
     const mark = $('fq-mark');
-    if (![e, s, l, p].every((x) => isFinite(x) && x > 0)) { $('fq-n').textContent = '—'; mark.hidden = true; return; }
+    if (!revisarUnidades($('fib4q')) || ![e, s, l, p].every((x) => isFinite(x) && x > 0)) { $('fq-n').textContent = '—'; mark.hidden = true; return; }
     const v = fib4(e, s, l, p);
     $('fq-n').textContent = fmt(v, 2);
     mark.hidden = false; mark.style.left = pos(v) + '%';

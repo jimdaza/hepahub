@@ -1,4 +1,4 @@
-// Mini calculadoras de las rutas (APRI, Child-Pugh y Maddrey). Usan apri(), childPugh(), maddrey(), fmt() y fmtCut() de calculadoras.js.
+// Mini calculadoras de las rutas (APRI, Child-Pugh y Maddrey). Usan apri(), childPugh(), maddrey(), fmt(), fmtCut() y revisarUnidades() de calculadoras.js.
 {
   const num = (f, n) => { const v = f.elements[n].value; return v === '' ? NaN : parseFloat(String(v).replace(',', '.')); };
   const ok = (a) => a.every((x) => isFinite(x) && x > 0);
@@ -14,7 +14,7 @@
     });
     const run = () => {
       const s = num(f, 'ast'), u = num(f, 'uln'), p = num(f, 'plt');
-      if (!ok([s, u, p])) { out.textContent = '—'; mark.hidden = true; return; }
+      if (!revisarUnidades(f) || !ok([s, u, p])) { out.textContent = '—'; mark.hidden = true; return; }
       const v = apri(s, u, p);
       out.textContent = fmt(v, 2); mark.hidden = false; mark.style.left = pos(v) + '%';
     };
@@ -25,7 +25,7 @@
     const out = f.querySelector('.qn'), segs = f.querySelectorAll('.cpbar i');
     const run = () => {
       const b = num(f, 'bili'), a = num(f, 'alb'), i = num(f, 'inr');
-      if (!ok([b, a, i])) { out.textContent = '—'; segs.forEach((x) => x.classList.remove('on')); return; }
+      if (!revisarUnidades(f) || !ok([b, a, i])) { out.textContent = '—'; segs.forEach((x) => x.classList.remove('on')); return; }
       const r = childPugh(b, a, i, parseInt(f.elements.asc.value, 10), parseInt(f.elements.enc.value, 10));
       out.textContent = r.puntos;
       segs.forEach((x) => x.classList.toggle('on', x.dataset.c === r.clase));
@@ -37,7 +37,7 @@
     const out = f.querySelector('.qn'), segs = f.querySelectorAll('.cpbar i');
     const run = () => {
       const t = num(f, 'tp'), c = num(f, 'tpc'), b = num(f, 'bili');
-      if (!ok([t, c, b])) { out.textContent = '—'; segs.forEach((x) => x.classList.remove('on')); return; }
+      if (!revisarUnidades(f) || !ok([t, c, b])) { out.textContent = '—'; segs.forEach((x) => x.classList.remove('on')); return; }
       const v = maddrey(t, c, b);
       out.textContent = fmtCut(v, 1, [32]);
       segs.forEach((x) => x.classList.toggle('on', x.dataset.c === (v >= 32 ? 'hi' : 'lo')));
