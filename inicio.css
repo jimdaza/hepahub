@@ -86,7 +86,7 @@
 .rsteps p { margin: 0 0 8px; color: #3c4b5a; font-size: 15px; line-height: 1.5; }
 .srcs { display: flex; flex-wrap: wrap; gap: 6px; }
 .src { font-size: 12.5px; font-weight: 500; text-decoration: none; color: #3d5368; background: #eef2f6; border-radius: 6px; padding: 2px 8px; }
-.src.co, .src.pe { color: #13643f; background: #e3f5ea; }
+.src.co, .src.pe, .src.py { color: #13643f; background: #e3f5ea; }
 .src:hover { text-decoration: underline; }
 .rpanel aside { display: grid; gap: 16px; }
 .tools { display: flex; flex-wrap: wrap; gap: 8px; }

@@ -8,7 +8,7 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 ## Fuentes a revisar
 | Sección | Fuente | Qué buscar |
 |---|---|---|
-| Guías Colombia | MinSalud (gpc.minsalud.gov.co, minsalud.gov.co normativa), IETS, INS (protocolos e informes de evento «PE XII» de hepatitis A y B, C y B-Delta; Red de Donación y Trasplantes), ACH (higadocolombia.org) | GPC o vías clínicas nuevas/actualizadas de cualquiera de los 14 temas de guias.html; la Ley 2566 de 2026 exige actualizar las de hepatitis B y C cada dos años (la de hepatitis B está prevista para 2027); criterios de asignación del INS según la Ley 2620 de 2026 |
+| Guías Colombia | MinSalud (gpc.minsalud.gov.co, minsalud.gov.co normativa), IETS, INS (protocolos e informes de evento «PE XII» de hepatitis A y B, C y B-Delta; Red de Donación y Trasplantes), ACH (higadocolombia.org) | GPC o vías clínicas nuevas/actualizadas de cualquiera de los 14 temas de la base de guías; la Ley 2566 de 2026 exige actualizar las de hepatitis B y C cada dos años (la de hepatitis B está prevista para 2027); criterios de asignación del INS según la Ley 2620 de 2026 |
 | Guías latinoamericanas y de salud pública | ALEH (documentos en Annals of Hepatology), OPS (paho.org/es/documentos, IRIS) | Posiciones y consensos de la ALEH; documentos de eliminación de las hepatitis y ETMI-Plus |
 | Guías internacionales | EASL (Journal of Hepatology, JHEP Reports), AASLD (Hepatology, Liver Transplantation), ACG (Am J Gastroenterol), AGA (Gastroenterology, Clin Gastroenterol Hepatol), BSG (Gut), Baveno, BCLC, OMS | Guías o actualizaciones publicadas desde la última revisión; enlazar por DOI; si una guía reemplaza a otra del sitio, quitar la anterior |
 | Búsqueda | PubMed: `(guideline[pt] OR practice guideline[pt] OR "clinical practice guidelines"[ti]) AND (liver OR hepat* OR cirrhosis)` último mes | Guías de EASL/AASLD/ALEH/APASL/OMS nuevas |
@@ -20,6 +20,7 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 | Perú: medicamentos (pe/) | DIGEMID (PNUME y listas complementarias), El Peruano (busquedas.elperuano.pe), IETSI (ietsi.essalud.gob.pe/dictamenes-evaluacion-tecnologica) | Resoluciones ministeriales que cambien el PNUME o sus listas para hepatitis; dictámenes nuevos del IETSI sobre medicamentos para el hígado (sección «Evaluaciones de tecnologías», con su resultado) |
 | Perú: trasplante (pe/guias.html#trasplante) | El Peruano, DIGDOT (MINSA) | Normas nuevas de donación, asignación o acreditación de trasplante hepático |
 | Perú: educación y novedades (pe/) | APEH (apeh.com.pe): congresos, Curso Monotemático, charlas | Fechas del próximo Congreso Nacional y del Monotemático; mantener las 3 tarjetas de Novedades de Perú al día |
+| Paraguay (py/) | MSPBS (mspbs.gov.py, dgvs.mspbs.gov.py), PRONASIDA, INAT, DINAVISA, BACN (leyes) | Guías o protocolos nuevos de hepatitis y trasplante en `datos/guias/py.json`; cifras de la portada; las 3 tarjetas de Novedades |
 | Perú: cifras, ruta y notas (pe/index.html, pe/calculadoras.html) | GLOBOCAN (ficha de Perú), INS, EsSalud–IETSI | Cifras más recientes; si EsSalud o el MINSA actualizan la guía de hepatitis C, revisar los 4 pasos de la ruta y las notas «En Perú» de las calculadoras (FIB-4, APRI, Child-Pugh, MELD-Na) |
 
 ## Qué entregar en la pull request
@@ -31,6 +32,10 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 - Cada DOI resuelve al artículo correcto (PubMed).
 - Las páginas cambiadas abren sin errores en escritorio y móvil.
 - Las calculadoras no cambian salvo nueva fórmula validada.
+- `python3 herramientas/generar_guias.py --revisar` dice «Sin cambios.».
 
-## Páginas de Perú
-Las guías latinoamericanas e internacionales, las calculadoras, la lista de webinars, los cursos y los recursos de seguridad de medicamentos de `pe/` se cargan desde las páginas de Colombia con `incluir.js`. Cada tema o subpestaña nueva de `guias.html` necesita su espejo en `pe/guias.html` (ver README). No se copian: basta actualizar la página de Colombia. Solo el contenido peruano (normas, guías de EsSalud, medicamentos, novedades, cifras, notas) vive en `pe/`.
+## Dónde se edita
+- Guías: nunca en los `.html`. Las comunes (latinoamericanas, internacionales, salud pública) en `datos/guias/comun.json`; las nacionales en `co.json`, `pe.json` o `py.json`. Después correr `python3 herramientas/generar_guias.py` e incluir en la pull request los `.html` e `indice-guias.js` que cambie. Un cambio en `comun.json` llega a los tres países a la vez.
+- Calculadoras, webinars, cursos, material para pacientes y seguridad de medicamentos: en las páginas de Colombia; Perú y Paraguay las cargan con `incluir.js`.
+- Entradas del buscador que no son guías: las comunes en `indice-comun.js`; las propias de cada país en `window.BUSCADOR_LOCAL` de su portada.
+- Portadas, medicamentos y novedades: en la carpeta de cada país.

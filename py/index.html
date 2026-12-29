@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HepaHub Paraguay · Hepatología al día</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Guías, calculadoras y recursos de hepatología en Paraguay, con la fuente de cada uno.">
+  <meta name="author" content="Jimmy Daza">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HepaHub Paraguay">
+  <meta property="og:locale" content="es_PY">
+  <meta property="og:url" content="https://hepahub.org/py/">
+  <meta property="og:title" content="HepaHub Paraguay · Hepatología al día">
+  <meta property="og:description" content="Guías, calculadoras y recursos de hepatología en Paraguay, con la fuente de cada uno.">
+  <meta property="og:image" content="https://hepahub.org/assets/og-hepahub-py.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="HepaHub: Hepatología al día. Guías, calculadoras y recursos de hepatología en Paraguay.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/icono.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../inicio.css">
+</head>
+<body>
+
+<header class="site has-country">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="HepaHub Paraguay, inicio"><img class="logo" src="../assets/logo-horizontal.png" alt="HepaHub"><img class="logo-dr" src="../assets/logo-oscuro.png" alt="HepaHub"></a>
+    <details class="country-switch">
+      <summary aria-label="País: Paraguay. Cambiar de país">Paraguay<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <div class="country-menu">
+        <p>País</p>
+        <a href="../" hreflang="es-CO">Colombia</a>
+        <a href="../pe/" hreflang="es-PE">Perú</a>
+        <a href="./" aria-current="true">Paraguay</a>
+      </div>
+    </details>
+    <nav class="main">
+      <a href="guias.html">Guías</a>
+      <a href="calculadoras.html">Calculadoras</a>
+      <a href="medicamentos.html">Medicamentos</a>
+      <a href="educacion.html">Educación</a>
+    </nav>
+  </div>
+</header>
+<script src="../menu.js"></script>
+<script src="../pais.js"></script>
+
+<!-- Portada -->
+<section class="intro">
+  <div class="wrap">
+    <img class="emblem" src="../assets/icono-grande.png" alt="" width="128" height="128">
+    <h1>Hepatología al día</h1>
+    <p class="sub">Guías, calculadoras y recursos de hepatología en Paraguay.</p>
+
+    <div class="search" role="search">
+      <label for="q" class="sr">Buscar una guía o calculadora</label>
+      <svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="Buscar: hepatitis C, APRI…" aria-controls="q-res" aria-expanded="false">
+      <ul id="q-res" class="results" role="listbox" hidden></ul>
+    </div>
+
+    <nav class="doors" aria-label="Secciones">
+      <a href="guias.html"><span class="ring"><svg viewBox="0 0 24 24"><path d="M3 5.5c3-1.2 6-1 9 1v13c-3-2-6-2.2-9-1z"/><path d="M21 5.5c-3-1.2-6-1-9 1v13c3-2 6-2.2 9-1z"/></svg></span>Guías</a>
+      <a href="calculadoras.html"><span class="ring"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg></span>Calculadoras</a>
+      <a href="medicamentos.html"><span class="ring"><svg viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></svg></span>Medicamentos</a>
+      <a href="educacion.html"><span class="ring"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.6 1.6 3.4 2.4 5.5 2.4s3.9-.8 5.5-2.4V11"/></svg></span>Educación</a>
+    </nav>
+    <p class="beta">Versión inicial de referencia: las fuentes se revisarán con hepatólogos de Paraguay.</p>
+  </div>
+</section>
+
+<!-- Cifras -->
+<section class="figures">
+  <div class="wrap">
+    <h2>Hepatología en Paraguay en cifras</h2>
+    <div class="nums">
+      <div>
+        <strong>202</strong>
+        <p>muertes estimadas por cáncer de hígado en un año, la novena causa de muerte por cáncer</p>
+        <a href="https://gco.iarc.who.int/media/globocan/factsheets/populations/600-paraguay-fact-sheet.pdf" target="_blank" rel="noopener">GLOBOCAN 2024, IARC</a>
+      </div>
+      <div>
+        <strong>+860</strong>
+        <p>personas con hepatitis B o C confirmadas en el país; más de 850 tienen hepatitis B</p>
+        <a href="https://dgvs.mspbs.gov.py/se-confirman-mas-de-860-afectados-por-hepatitis-b-y-c-en-el-pais/" target="_blank" rel="noopener">MSPBS, 2025</a>
+      </div>
+      <div>
+        <strong>287</strong>
+        <p>pacientes en lista de espera para trasplante de órganos (todos los órganos), en febrero de 2026</p>
+        <a href="https://www.abc.com.py/nacionales/2026/02/27/dia-del-trasplante-cuantos-pacientes-esperan-organos-en-paraguay/" target="_blank" rel="noopener">INAT, vía ABC Color</a>
+      </div>
+      <div>
+        <strong>2022</strong>
+        <p>año desde el que el MSPBS entrega sin costo sofosbuvir con daclatasvir para la hepatitis C</p>
+        <a href="https://www.lanacion.com.py/pais/2022/12/28/salud-cuenta-con-tratamiento-dual-para-curar-la-hepatitis-c/" target="_blank" rel="noopener">PRONASIDA, vía La Nación</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ruta -->
+<section class="band routes">
+  <div class="wrap">
+    <h2>Hepatitis B: a quién tratar</h2>
+    <p class="lead">Los criterios de la OMS (2024), con la guía nacional del MSPBS (2026) como referencia en Paraguay.</p>
+    <article class="rpanel">
+      <ol class="rsteps">
+        <li><span class="num">1</span><div><h3>Evaluar la fibrosis</h3><p>APRI o elastografía. APRI mayor de 0,5 o más de 7 kPa indican fibrosis significativa; APRI mayor de 1,0 o más de 12,5 kPa, cirrosis.</p><div class="srcs"><a class="src" href="https://www.who.int/publications/i/item/9789240090903" target="_blank" rel="noopener">OMS 2024</a></div></div></li>
+        <li><span class="num">2</span><div><h3>Fibrosis o cirrosis: tratar</h3><p>Con fibrosis significativa o cirrosis, tratar sin importar el ADN-VHB ni la ALT.</p><div class="srcs"><a class="src" href="https://www.who.int/publications/i/item/9789240090903" target="_blank" rel="noopener">OMS 2024</a></div></div></li>
+        <li><span class="num">3</span><div><h3>Replicación y ALT elevada</h3><p>Tratar también con ADN-VHB mayor de 2.000 UI/mL y ALT por encima del límite normal.</p><div class="srcs"><a class="src" href="https://www.who.int/publications/i/item/9789240090903" target="_blank" rel="noopener">OMS 2024</a></div></div></li>
+        <li><span class="num">4</span><div><h3>Guía nacional</h3><p>La guía del MSPBS para el manejo clínico de la hepatitis B unifica los criterios de prevención, diagnóstico, tratamiento y seguimiento en todos los niveles de atención.</p><div class="srcs"><a class="src py" href="https://dgvs.mspbs.gov.py/wp-content/uploads/2026/09/Guia-hepatitis-B-Julio-2026-comprimido.pdf" target="_blank" rel="noopener">MSPBS 2026</a></div></div></li>
+      </ol>
+      <aside>
+        <div class="quick">
+          <h3>APRI</h3>
+          <form data-mini="apri" data-max="2" data-ticks='[{"v": 0.5, "l": "0,5"}, {"v": 1, "l": "1,0"}]' autocomplete="off">
+            <div class="qf">
+              <label for="py-ast">AST<span class="in"><input id="py-ast" name="ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
+              <label for="py-uln">LSN de AST<span class="in"><input id="py-uln" name="uln" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="u">U/L</span></span></label>
+              <label for="py-plt">Plaquetas<span class="in"><input id="py-plt" name="plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="scale" aria-hidden="true"><div class="bar plain"><b hidden></b></div><div class="ticks"></div></div>
+            </div>
+            <p class="qnote">Umbrales de la OMS (2024) en adultos con hepatitis B: 0,5 para fibrosis significativa y 1,0 para cirrosis. LSN: límite superior normal.</p>
+          </form>
+        </div>
+        <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-b">Guías de hepatitis B</a><a href="medicamentos.html">Medicamentos</a></div>
+      </aside>
+    </article>
+    <p class="rnote">Resumen orientativo de las fuentes citadas. No reemplaza el juicio clínico. Las fuentes paraguayas están marcadas en verde.</p>
+  </div>
+</section>
+
+<!-- Novedades -->
+<section class="band news">
+  <div class="wrap">
+    <h2>Novedades</h2>
+    <p class="nsub">Guías clínicas y normas recientes</p>
+    <div class="ncards">
+      <a href="https://dgvs.mspbs.gov.py/wp-content/uploads/2026/09/Guia-hepatitis-B-Julio-2026-comprimido.pdf" target="_blank" rel="noopener"><span class="who">MSPBS · 2026</span><b>Guía para el manejo clínico de la hepatitis B</b><span class="what">Resolución S.G. N.º 412/2026</span></a>
+      <a href="https://www.paho.org/es/noticias/11-9-2026-extende-vida-inat-impulsa-campana-para-promover-conversacion-familiar-sobre" target="_blank" rel="noopener"><span class="who">INAT · 2026</span><b>Campaña «Extendé la vida» sobre donación de órganos</b><span class="what">OPS/OMS Paraguay</span></a>
+      <a href="https://doi.org/10.1016/j.aohep.2026.102192" target="_blank" rel="noopener"><span class="who">ALEH · 2026</span><b>Manejo de la infección por el virus de la hepatitis B</b><span class="what">Annals of Hepatology</span></a>
+    </div>
+    <p class="nmore"><a class="more" href="guias.html">Todas las guías →</a><a class="more" href="medicamentos.html">Medicamentos →</a></p>
+  </div>
+</section>
+
+<!-- Educación -->
+<section class="band project">
+  <div class="wrap">
+    <div class="project-head">
+      <h2>Educación</h2>
+      <p>Webinars latinoamericanos de HepaHub, con una sesión desde Paraguay, cursos gratuitos de sociedades y universidades y material para pacientes.</p>
+      <p class="morelinks"><a class="more" href="educacion.html">Educación →</a><a class="more" href="https://www.youtube.com/@HepaHub" target="_blank" rel="noopener">Webinars HepaHub ↗</a></p>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap row">
+    <span>HepaHub Paraguay · <a href="mailto:hepahub@gmail.com">hepahub@gmail.com</a></span>
+    <span>Coordinación: <a href="https://hepahub.org/acerca.html#coordinacion">Jimmy Daza</a> · Sitio informativo, no diagnóstico</span>
+  </div>
+</footer>
+<script src="indice-guias.js"></script>
+<script src="../indice-comun.js"></script>
+<script>window.BUSCADOR_LOCAL = [["Medicamentos en Paraguay", "Medicamentos", "medicamentos.html", "listado medicamentos esenciales dinavisa registro sanitario pronasida sofosbuvir daclatasvir tenofovir"]];</script>
+<script src="../buscador.js"></script>
+<script src="../calculadoras.js"></script>
+<script src="../mini.js"></script>
+</body>
+</html>

@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calculadoras · HepaHub Colombia</title>
-  <meta name="claude:search" content="Calculadoras de hepatología de HepaHub Colombia: FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, Maddrey, Lille y ALBI. Un menú a la izquierda elige una calculadora a la vez; el resultado aparece en grande en una franja verde azulada.">
-  <meta name="description" content="Calculadoras de hepatología: FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, Maddrey, Lille y ALBI.">
+  <meta name="claude:search" content="Calculadoras de hepatología de HepaHub Colombia: FIB-4, APRI, NFS, Child-Pugh, MELD-Na, MELD 3.0, ALBI, AUDIT-C, Maddrey, Lille y factor R. Un menú a la izquierda elige una calculadora a la vez; el resultado aparece en grande en una franja verde azulada.">
+  <meta name="description" content="Calculadoras de hepatología: FIB-4, APRI, NFS, Child-Pugh, MELD-Na, MELD 3.0, ALBI, AUDIT-C, Maddrey, Lille y factor R.">
   <meta name="author" content="Jimmy Daza">
   <link rel="canonical" href="https://hepahub.org/calculadoras.html">
   <meta property="og:type" content="website">
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="es_CO">
   <meta property="og:url" content="https://hepahub.org/calculadoras.html">
   <meta property="og:title" content="Calculadoras · HepaHub">
-  <meta property="og:description" content="Calculadoras de hepatología: FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, Maddrey, Lille y ALBI.">
+  <meta property="og:description" content="Calculadoras de hepatología: FIB-4, APRI, NFS, Child-Pugh, MELD-Na, MELD 3.0, ALBI, AUDIT-C, Maddrey, Lille y factor R.">
   <meta property="og:image" content="https://hepahub.org/assets/og-hepahub.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -36,6 +36,7 @@
         <p>País</p>
         <a href="index.html" aria-current="true">Colombia</a>
         <a href="pe/calculadoras.html" hreflang="es-PE">Perú</a>
+        <a href="py/calculadoras.html" hreflang="es-PY">Paraguay</a>
       </div>
     </details>
     <nav class="main">
@@ -63,12 +64,16 @@
     <nav class="menu" aria-label="Calculadoras">
       <a href="#fib-4" data-tab="fib-4">FIB-4<small>Fibrosis avanzada</small></a>
       <a href="#apri" data-tab="apri">APRI<small>Fibrosis y cirrosis</small></a>
+      <a href="#nfs" data-tab="nfs">NFS<small>Fibrosis en hígado graso</small></a>
       <a href="#child-pugh" data-tab="child-pugh">Child-Pugh<small>Función hepática en cirrosis</small></a>
       <a href="#meld-na" data-tab="meld-na">MELD-Na<small>Pronóstico en cirrosis</small></a>
       <a href="#meld-3" data-tab="meld-3">MELD 3.0<small>Incluye sexo y albúmina</small></a>
+      <a href="#albi" data-tab="albi">ALBI<small>Función hepática en CHC</small></a>
+      <a href="#audit-c" data-tab="audit-c">AUDIT-C<small>Consumo de alcohol</small></a>
       <a href="#maddrey" data-tab="maddrey">Maddrey<small>Gravedad de la hepatitis alcohólica</small></a>
       <a href="#lille" data-tab="lille">Lille<small>Respuesta a corticoides</small></a>
-      <a href="#albi" data-tab="albi">ALBI<small>Función hepática en CHC</small></a>
+      <a href="#factor-r" data-tab="factor-r">Factor R<small>Patrón de daño por medicamentos</small></a>
+      <a href="#otras-calc" data-tab="otras-calc">Otras<small>Calculadoras oficiales externas</small></a>
     </nav>
 
     <div>
@@ -99,6 +104,24 @@
           <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
         </form>
         <p class="note"><a href="https://doi.org/10.1053/jhep.2003.50346" target="_blank" rel="noopener">Wai et al., 2003</a>. En hepatitis B, la <a href="https://www.who.int/publications/i/item/9789240090903" target="_blank" rel="noopener">OMS (2024)</a> usa en adultos APRI &gt; 0,5 como indicio de fibrosis significativa y &gt; 1,0 de cirrosis; en 2015 el umbral de cirrosis era &gt; 2.</p>
+      </article>
+
+      <!-- NAFLD fibrosis score (NFS) -->
+      <article class="panel" data-panel="nfs">
+        <h2>NAFLD fibrosis score (NFS)</h2>
+        <form data-calc="nfs" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="nf-edad">Edad</label><div class="in"><input id="nf-edad" name="edad" type="number" inputmode="decimal" step="any" min="0"><span class="u">años</span></div></div>
+            <div class="field"><label for="nf-imc">Índice de masa corporal</label><div class="in"><input id="nf-imc" name="imc" type="number" inputmode="decimal" step="any" min="0"><span class="u">kg/m²</span></div></div>
+            <div class="field"><label for="nf-dm">Glucemia alterada en ayunas o diabetes</label><div class="in"><select id="nf-dm" name="dm"><option value="0">No</option><option value="1">Sí</option></select></div></div>
+            <div class="field"><label for="nf-ast">AST</label><div class="in"><input id="nf-ast" name="ast" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="nf-alt">ALT</label><div class="in"><input id="nf-alt" name="alt" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="nf-plt">Plaquetas</label><div class="in"><input id="nf-plt" name="plt" type="number" inputmode="decimal" step="any" min="0"><span class="u">×10³/µL</span></div></div>
+            <div class="field"><label for="nf-alb">Albúmina</label><div class="in"><input id="nf-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">−1,675 + 0,037 × edad + 0,094 × IMC + 1,13 × (glucemia alterada en ayunas o diabetes) + 0,99 × AST/ALT − 0,013 × plaquetas − 0,66 × albúmina (<a href="https://doi.org/10.1002/hep.21496" target="_blank" rel="noopener">Angulo et al., 2007</a>). Menos de −1,455 hace poco probable la fibrosis avanzada y más de 0,676 la hace probable; desde los 65 años el corte bajo es 0,12 (<a href="https://doi.org/10.1038/ajg.2016.453" target="_blank" rel="noopener">McPherson et al., 2017</a>). Poco fiable antes de los 35 años.</p>
       </article>
 
       <!-- Child-Pugh -->
@@ -151,6 +174,34 @@
         <p class="note">Kim WR et al., Gastroenterology 2021. Valores &lt;1 se toman como 1; creatinina máxima 3,0; sodio 125–137; albúmina 1,5–3,5; máximo 40.</p>
       </article>
 
+      <!-- ALBI -->
+      <article class="panel" data-panel="albi">
+        <h2>ALBI</h2>
+        <form data-calc="albi" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="al-bili">Bilirrubina total</label><div class="in"><input id="al-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="al-alb">Albúmina</label><div class="in"><input id="al-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">Johnson PJ et al., J Clin Oncol 2015. Grado 1: ≤ −2,60; grado 2: &gt; −2,60 a ≤ −1,39; grado 3: &gt; −1,39.</p>
+      </article>
+
+      <!-- AUDIT-C -->
+      <article class="panel" data-panel="audit-c">
+        <h2>AUDIT-C</h2>
+        <form data-calc="auditc" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="au-q1">¿Con qué frecuencia consume alguna bebida alcohólica?</label><div class="in"><select id="au-q1" name="q1"><option value="">Elegir</option><option value="0">Nunca</option><option value="1">Una o menos veces al mes</option><option value="2">De 2 a 4 veces al mes</option><option value="3">De 2 a 3 veces a la semana</option><option value="4">4 o más veces a la semana</option></select></div></div>
+            <div class="field"><label for="au-q2">¿Cuántas bebidas alcohólicas suele tomar en un día de consumo normal?</label><div class="in"><select id="au-q2" name="q2"><option value="">Elegir</option><option value="0">1 o 2</option><option value="1">3 o 4</option><option value="2">5 o 6</option><option value="3">De 7 a 9</option><option value="4">10 o más</option></select></div></div>
+            <div class="field"><label for="au-q3">¿Con qué frecuencia toma 6 o más bebidas alcohólicas en un solo día?</label><div class="in"><select id="au-q3" name="q3"><option value="">Elegir</option><option value="0">Nunca</option><option value="1">Menos de una vez al mes</option><option value="2">Mensualmente</option><option value="3">Semanalmente</option><option value="4">A diario o casi a diario</option></select></div></div>
+            <div class="field"><label for="au-sexo">Sexo</label><div class="in"><select id="au-sexo" name="sexo"><option value="m">Hombre</option><option value="f">Mujer</option></select></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">Tres primeras preguntas del AUDIT de la OMS, de 0 a 4 puntos cada una (<a href="https://doi.org/10.1001/archinte.158.16.1789" target="_blank" rel="noopener">Bush et al., 1998</a>). Es positivo con 4 o más puntos en hombres y 3 o más en mujeres (<a href="https://doi.org/10.1111/j.1530-0277.2007.00403.x" target="_blank" rel="noopener">Bradley et al., 2007</a>). Una bebida es un trago estándar; su tamaño cambia entre países.</p>
+      </article>
+
       <!-- Maddrey -->
       <article class="panel" data-panel="maddrey">
         <h2>Función discriminante de Maddrey</h2>
@@ -182,17 +233,32 @@
         <p class="note">Louvet et al., Hepatology 2007. Se calcula tras 7 días de corticoides; creatinina &gt; 1,3 mg/dL cuenta como insuficiencia renal. Un valor &gt; 0,45 indica falta de respuesta; la guía ACG 2024 recomienda suspender los corticoides en ese caso y acepta también el cálculo al día 4.</p>
       </article>
 
-      <!-- ALBI -->
-      <article class="panel" data-panel="albi">
-        <h2>ALBI</h2>
-        <form data-calc="albi" autocomplete="off">
+      <!-- Factor R (lesión hepática por medicamentos) -->
+      <article class="panel" data-panel="factor-r">
+        <h2>Factor R (lesión hepática por medicamentos)</h2>
+        <form data-calc="factorr" autocomplete="off">
           <div class="fields">
-            <div class="field"><label for="al-bili">Bilirrubina total</label><div class="in"><input id="al-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
-            <div class="field"><label for="al-alb">Albúmina</label><div class="in"><input id="al-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+            <div class="field"><label for="fr-alt">ALT</label><div class="in"><input id="fr-alt" name="alt" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="fr-ulnalt">Límite superior normal de ALT</label><div class="in"><input id="fr-ulnalt" name="ulnalt" type="number" inputmode="decimal" step="any" min="0" value="40"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="fr-fa">Fosfatasa alcalina</label><div class="in"><input id="fr-fa" name="fa" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="fr-ulnfa">Límite superior normal de fosfatasa alcalina</label><div class="in"><input id="fr-ulnfa" name="ulnfa" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
           </div>
           <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
         </form>
-        <p class="note">Johnson PJ et al., J Clin Oncol 2015. Grado 1: ≤ −2,60; grado 2: &gt; −2,60 a ≤ −1,39; grado 3: &gt; −1,39.</p>
+        <p class="note">(ALT ÷ su límite superior normal) ÷ (fosfatasa alcalina ÷ su límite superior normal), con los valores del inicio del daño. Patrón hepatocelular si es mayor de 5, colestásico si es menor de 2 y mixto entre ambos (<a href="https://www.ncbi.nlm.nih.gov/books/NBK548272/" target="_blank" rel="noopener">LiverTox, RUCAM</a>); la guía de la <a href="https://doi.org/10.1016/j.jhep.2019.02.014" target="_blank" rel="noopener">EASL (2019)</a> usa ≥ 5 y ≤ 2. El patrón orienta la evaluación de causalidad con RUCAM.</p>
+      </article>
+
+      <!-- Otras calculadoras -->
+      <article class="panel" data-panel="otras-calc">
+        <h2>Otras calculadoras</h2>
+        <p class="scope">Calculadoras oficiales de los grupos que publicaron cada escala. Se abren en su sitio, en inglés.</p>
+        <ul class="links">
+          <li><a href="https://efclif.com/research-infrastructure/score-calculators/" target="_blank" rel="noopener"><span><span class="t">CLIF-C ACLF, CLIF-C AD y CLIF-C OF</span><span class="m">Falla hepática aguda sobre crónica y cirrosis descompensada · EF-CLIF</span></span></a></li>
+          <li><a href="https://www.uk-pbc.com/resources/tools/riskcalculator/" target="_blank" rel="noopener"><span><span class="t">Riesgo UK-PBC</span><span class="m">Colangitis biliar primaria · UK-PBC</span></span></a></li>
+          <li><a href="https://www.vocalpennscore.com/" target="_blank" rel="noopener"><span><span class="t">VOCAL-Penn</span><span class="m">Riesgo quirúrgico en cirrosis · Universidad de Pensilvania</span></span></a></li>
+          <li><a href="https://www.mdcalc.com/calc/10654/metroticket-calculator-hepatocellular-carcinoma-hcc-survival-2" target="_blank" rel="noopener"><span><span class="t">Metroticket 2.0</span><span class="m">Supervivencia tras trasplante por carcinoma hepatocelular · MDCalc</span></span></a></li>
+          <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK548272/" target="_blank" rel="noopener"><span><span class="t">RUCAM</span><span class="m">Causalidad de la lesión hepática por medicamentos · LiverTox</span></span></a></li>
+        </ul>
       </article>
     </div>
   </div>

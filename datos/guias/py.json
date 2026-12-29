@@ -1,0 +1,79 @@
+{
+ "pais": "Paraguay",
+ "gentilicio": "paraguaya",
+ "temas": {
+  "hepatitis-a": {
+   "nota": "No encontramos una norma paraguaya específica de hepatitis A."
+  },
+  "hepatitis-b": {
+   "documentos": [
+    {
+     "titulo": "Guía para el manejo clínico de la hepatitis B",
+     "fuente": "MSPBS–PRONASIDA · Resolución S.G. N.º 412/2026 · PDF",
+     "url": "https://dgvs.mspbs.gov.py/wp-content/uploads/2026/09/Guia-hepatitis-B-Julio-2026-comprimido.pdf"
+    },
+    {
+     "titulo": "Protocolo sobre manejo de la hepatitis B en hemodiálisis",
+     "fuente": "MSPBS · Resolución S.G. N.º 339 · noticia oficial",
+     "url": "https://www.mspbs.gov.py/portal/27841/aprueban-protocolo-sobre-manejo-de-hepatitis-b-en-hemodialisis.html"
+    },
+    {
+     "titulo": "Plan estratégico nacional de respuesta a las hepatitis virales 2018–2022",
+     "fuente": "MSPBS–PRONASIDA · PDF en el repositorio de la OMS · vigencia cumplida",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/PRY_Paraguay_National-Strategic-Plan-Hepatitis_2018-2022.pdf"
+    }
+   ],
+   "buscar": "pronasida mspbs guia 2026 hemodialisis"
+  },
+  "hepatitis-c": {
+   "documentos": [
+    {
+     "titulo": "Plan estratégico nacional de respuesta a las hepatitis virales 2018–2022",
+     "fuente": "MSPBS–PRONASIDA · PDF en el repositorio de la OMS · vigencia cumplida",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/PRY_Paraguay_National-Strategic-Plan-Hepatitis_2018-2022.pdf"
+    }
+   ],
+   "nota": "No encontramos una guía nacional paraguaya de hepatitis C. Desde 2022, el MSPBS entrega sin costo sofosbuvir con daclatasvir a través del PRONASIDA (<a href=\"https://www.lanacion.com.py/pais/2022/12/28/salud-cuenta-con-tratamiento-dual-para-curar-la-hepatitis-c/\" target=\"_blank\" rel=\"noopener\">La Nación, 2022 ↗</a>).",
+   "buscar": "pronasida daclatasvir"
+  },
+  "hepatitis-d": {
+   "nota": "No encontramos una norma paraguaya específica de hepatitis D."
+  },
+  "hepatitis-e": {
+   "nota": "No encontramos una norma paraguaya de hepatitis E."
+  },
+  "trasplante": {
+   "documentos": [
+    {
+     "titulo": "Ley 6170 de 2018 (Ley Anita), que modifica la ley de trasplantes",
+     "fuente": "Congreso · Biblioteca y Archivo del Congreso",
+     "url": "https://www.bacn.gov.py/leyes-paraguayas/8709/x"
+    },
+    {
+     "titulo": "Ley 1246 de 1998 de trasplantes de órganos y tejidos",
+     "fuente": "Congreso · Biblioteca y Archivo del Congreso",
+     "url": "https://www.bacn.gov.py/leyes-paraguayas/819/ley-n-1246--trasplantes-de-organos-y-tejidos-anatomicos-humanos"
+    }
+   ],
+   "nota": "El Instituto Nacional de Ablación y Trasplante (INAT) coordina la donación y el trasplante. Desde la Ley 6170 de 2018 (Ley Anita), toda persona mayor de 18 años se considera donante, salvo que haya expresado lo contrario.",
+   "buscar": "inat ley anita 6170"
+  },
+  "embarazo": {
+   "documentos": [
+    {
+     "titulo": "Manual nacional de normas de atención de las principales patologías obstétricas (incluye colestasis del embarazo)",
+     "fuente": "MSPBS · PDF",
+     "url": "https://www.mspbs.gov.py/dependencias/progsalud/adjunto/717658-ManualNacionaldeNormasdeAtenciondelasPrincipalesPatologiasObstetricas.pdf"
+    }
+   ],
+   "nota": "El manual obstétrico del MSPBS incluye el manejo de la colestasis del embarazo; no encontramos otras normas paraguayas.",
+   "buscar": "manual obstetrico"
+  },
+  "otras": {
+   "nota": "Revistas y catálogos completos de guías internacionales."
+  },
+  "pediatria": {
+   "nota": "No encontramos una guía nacional paraguaya; se muestran las latinoamericanas e internacionales."
+  }
+ }
+}

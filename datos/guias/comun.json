@@ -1,0 +1,1288 @@
+{
+ "_nota": "Base común de HepaHub: guías latinoamericanas, internacionales y de salud pública, compartidas por todos los países. Cada documento lleva doi o url, título en español y fuente. El generador ordena cada grupo: primero EASL, AASLD, ACG, OMS, Baveno, BCLC, ALEH y OPS; luego el resto; en cada nivel, de la más reciente a la más antigua. El orden de los temas en este archivo es el orden del menú: primero las causas más frecuentes y sus consecuencias (cirrosis, tumores), luego las menos frecuentes, las situaciones agudas y el trasplante, las poblaciones especiales y las herramientas.",
+ "temas": [
+  {
+   "id": "hepatitis-virales",
+   "menu": "Hepatitis virales",
+   "titulo": "Hepatitis virales",
+   "subtemas": [
+    {
+     "id": "hepatitis-a",
+     "etiqueta": "Hepatitis A",
+     "titulo": "Hepatitis A",
+     "descripcion": "Ni la EASL ni la AASLD, el ACG o la ALEH tienen guía de hepatitis A; la referencia es la posición de la OMS sobre la vacuna.",
+     "busqueda": "Hepatitis A",
+     "buscar": "vha hav vacuna",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Vacunas contra la hepatitis A: documento de posición",
+        "fuente": "OMS · Weekly Epidemiological Record 2022",
+        "url": "https://www.who.int/publications/i/item/who-wer9740-493-512"
+       },
+       {
+        "titulo": "Prevención de la hepatitis A mediante vacunación, incluidas las personas con enfermedad hepática crónica",
+        "fuente": "ACIP–CDC · MMWR 2020",
+        "doi": "10.15585/mmwr.rr6905a1"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hepatitis-b",
+     "etiqueta": "Hepatitis B",
+     "titulo": "Hepatitis B",
+     "principal": true,
+     "busqueda": "Hepatitis B",
+     "buscar": "vhb hbv entecavir tenofovir reactivacion vacuna",
+     "grupos": {
+      "Latinoamérica": [
+       {
+        "titulo": "Posición de la ALEH sobre el manejo de la infección por el virus de la hepatitis B",
+        "fuente": "ALEH · Ann Hepatol 2026",
+        "doi": "10.1016/j.aohep.2026.102192"
+       }
+      ],
+      "Internacional": [
+       {
+        "titulo": "Manejo de la infección por el virus de la hepatitis B",
+        "fuente": "EASL · J Hepatol 2025",
+        "doi": "10.1016/j.jhep.2025.03.018"
+       },
+       {
+        "titulo": "Tratamiento de la hepatitis B crónica",
+        "fuente": "AASLD–IDSA · Hepatology 2026 (en línea 2025)",
+        "doi": "10.1097/HEP.0000000000001549"
+       },
+       {
+        "titulo": "Prevención, diagnóstico y tratamiento de la hepatitis B crónica",
+        "fuente": "OMS · 2024",
+        "url": "https://www.who.int/publications/i/item/9789240090903"
+       },
+       {
+        "titulo": "Manual consolidado de hepatitis B y C, incluida la hepatitis D",
+        "fuente": "OMS · 2026",
+        "url": "https://www.who.int/publications/i/item/9789240119529"
+       },
+       {
+        "titulo": "Prevención y tratamiento de la reactivación de la hepatitis B",
+        "fuente": "AGA · Gastroenterology 2025",
+        "doi": "10.1053/j.gastro.2024.11.008"
+       },
+       {
+        "titulo": "Prevención de la hepatitis B: recomendaciones de vacunación",
+        "fuente": "ACIP–CDC · MMWR 2018",
+        "doi": "10.15585/mmwr.rr6701a1"
+       },
+       {
+        "titulo": "Guía de hepatitis B: actualización 2026",
+        "fuente": "APASL · Hepatol Int 2026",
+        "doi": "10.1007/s12072-026-11108-1"
+       }
+      ],
+      "Salud pública (OPS/OMS)": [
+       {
+        "titulo": "ETMI Plus: marco para la eliminación de la transmisión materno-infantil del VIH, la sífilis, la hepatitis B y la enfermedad de Chagas",
+        "fuente": "OPS · 2017",
+        "url": "https://www.paho.org/es/documentos/etmi-plus-marco-para-eliminacion-transmision-maternoinfantil-vih-sifilis-hepatitis"
+       },
+       {
+        "titulo": "Mejores inversiones para acelerar la eliminación de las hepatitis B y C en las Américas",
+        "fuente": "OPS · 2025",
+        "url": "https://www.paho.org/es/documentos/mejores-inversiones-para-acelerar-eliminacion-enfermedades-americas-hepatitis-b-c"
+       },
+       {
+        "titulo": "Iniciativa de la OPS para la eliminación de enfermedades (30+)",
+        "fuente": "OPS · 2025",
+        "url": "https://www.paho.org/es/documentos/iniciativa-para-eliminacion-enfermedades-30-acelerar-eliminacion-enfermedades"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hepatitis-c",
+     "etiqueta": "Hepatitis C",
+     "titulo": "Hepatitis C",
+     "busqueda": "Hepatitis C",
+     "buscar": "vhc hcv antivirales accion directa sofosbuvir velpatasvir glecaprevir",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Pruebas, manejo y tratamiento de la hepatitis C (actualización 2023)",
+        "fuente": "AASLD–IDSA · Clin Infect Dis 2023",
+        "doi": "10.1093/cid/ciad319"
+       },
+       {
+        "titulo": "Guía de hepatitis C en línea, con actualización continua",
+        "fuente": "AASLD–IDSA · hcvguidelines.org",
+        "url": "https://www.hcvguidelines.org/guidance/introduction/"
+       },
+       {
+        "titulo": "Recomendaciones EASL sobre el tratamiento de la hepatitis C: actualización final",
+        "fuente": "EASL · J Hepatol 2020",
+        "doi": "10.1016/j.jhep.2020.08.018"
+       },
+       {
+        "titulo": "Seguimiento de las personas después de la curación de la hepatitis C",
+        "fuente": "EASL · J Hepatol 2024",
+        "doi": "10.1016/j.jhep.2024.04.007"
+       },
+       {
+        "titulo": "Prestación simplificada de servicios y diagnóstico de la hepatitis C",
+        "fuente": "OMS · 2022",
+        "url": "https://www.who.int/publications/i/item/9789240052697"
+       },
+       {
+        "titulo": "Manual consolidado de hepatitis B y C, incluida la hepatitis D",
+        "fuente": "OMS · 2026",
+        "url": "https://www.who.int/publications/i/item/9789240119529"
+       }
+      ],
+      "Salud pública (OPS/OMS)": [
+       {
+        "titulo": "Mejores inversiones para acelerar la eliminación de las hepatitis B y C en las Américas",
+        "fuente": "OPS · 2025",
+        "url": "https://www.paho.org/es/documentos/mejores-inversiones-para-acelerar-eliminacion-enfermedades-americas-hepatitis-b-c"
+       },
+       {
+        "titulo": "Iniciativa de la OPS para la eliminación de enfermedades (30+)",
+        "fuente": "OPS · 2025",
+        "url": "https://www.paho.org/es/documentos/iniciativa-para-eliminacion-enfermedades-30-acelerar-eliminacion-enfermedades"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hepatitis-d",
+     "etiqueta": "Hepatitis D",
+     "titulo": "Hepatitis D (delta)",
+     "descripcion": "Solo afecta a personas con hepatitis B (HBsAg positivo). La OMS (2024) y la AASLD (2026) recomiendan buscar anticuerpos contra el virus delta al menos una vez en toda persona con HBsAg positivo.",
+     "busqueda": "Hepatitis D (delta)",
+     "buscar": "vhd hdv delta bulevirtida anti-hdv",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Diagnóstico y manejo de la hepatitis delta",
+        "fuente": "AASLD · EXPO, Hepatology 2026",
+        "doi": "10.1097/HEP.0000000000001909"
+       },
+       {
+        "titulo": "Manejo de la hepatitis delta",
+        "fuente": "AGA · Gastroenterology 2025",
+        "doi": "10.1053/j.gastro.2025.07.037"
+       },
+       {
+        "titulo": "Hepatitis delta",
+        "fuente": "EASL · J Hepatol 2023",
+        "doi": "10.1016/j.jhep.2023.05.001"
+       },
+       {
+        "titulo": "A quién y cómo hacer la prueba de hepatitis D (capítulos 12–14)",
+        "fuente": "OMS · 2024",
+        "url": "https://www.who.int/publications/i/item/9789240090903"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hepatitis-e",
+     "etiqueta": "Hepatitis E",
+     "titulo": "Hepatitis E",
+     "descripcion": "La guía de la EASL (2018) sigue siendo la única de una gran sociedad de hepatología sobre hepatitis E.",
+     "busqueda": "Hepatitis E",
+     "buscar": "vhe hev",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Infección por el virus de la hepatitis E",
+        "fuente": "EASL · J Hepatol 2018",
+        "doi": "10.1016/j.jhep.2018.03.005"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "masld",
+   "menu": "MASLD",
+   "titulo": "MASLD",
+   "descripcion": "Enfermedad hepática esteatósica asociada a disfunción metabólica.",
+   "busqueda": "MASLD (hígado graso)",
+   "buscar": "higado graso esteatosis nafld masld mash metabolico resmetirom semaglutida",
+   "grupos": {
+    "Latinoamérica": [
+     {
+      "titulo": "Recomendaciones actualizadas para el manejo de MASLD",
+      "fuente": "ALEH, grupo de trabajo latinoamericano · Ann Hepatol 2025",
+      "doi": "10.1016/j.aohep.2025.101903"
+     },
+     {
+      "titulo": "Nueva nomenclatura de la enfermedad hepática esteatósica: consenso Delphi",
+      "fuente": "AASLD, EASL y ALEH · Ann Hepatol 2024",
+      "doi": "10.1016/j.aohep.2023.101133"
+     }
+    ],
+    "Internacional": [
+     {
+      "titulo": "Manejo de la MASLD (EASL–EASD–EASO)",
+      "fuente": "EASL · J Hepatol 2024",
+      "doi": "10.1016/j.jhep.2024.04.031"
+     },
+     {
+      "titulo": "Resmetirom y semaglutida como tratamiento dirigido de la MASH (EASL–EASD–EASO)",
+      "fuente": "EASL · J Hepatol 2026",
+      "doi": "10.1016/j.jhep.2026.08.028"
+     },
+     {
+      "titulo": "Evaluación clínica y manejo de la enfermedad hepática grasa",
+      "fuente": "AASLD · Hepatology 2023",
+      "doi": "10.1097/HEP.0000000000000323"
+     },
+     {
+      "titulo": "Actualización sobre resmetirom",
+      "fuente": "AASLD · Hepatology 2025",
+      "doi": "10.1097/HEP.0000000000001112"
+     },
+     {
+      "titulo": "Actualización sobre semaglutida",
+      "fuente": "AASLD · Hepatology 2026",
+      "doi": "10.1097/HEP.0000000000001608"
+     },
+     {
+      "titulo": "Resmetirom y semaglutida: panel internacional de expertos",
+      "fuente": "Gut 2027",
+      "doi": "10.1136/gutjnl-2026-340031"
+     },
+     {
+      "titulo": "Trayectoria de la enfermedad hepática esteatósica: tamizaje y atención multidisciplinaria",
+      "fuente": "EASL · JHEP Rep 2026",
+      "doi": "10.1016/j.jhepr.2026.101798"
+     },
+     {
+      "titulo": "Ruta clínica multisociedad para el hígado graso",
+      "fuente": "AGA · Gastroenterology 2021",
+      "doi": "10.1053/j.gastro.2021.07.049"
+     },
+     {
+      "titulo": "Hígado graso en atención primaria y endocrinología",
+      "fuente": "AACE · Endocr Pract 2022",
+      "doi": "10.1016/j.eprac.2022.03.010"
+     },
+     {
+      "titulo": "MAFLD",
+      "fuente": "APASL · Hepatol Int 2025",
+      "doi": "10.1007/s12072-024-10774-3"
+     },
+     {
+      "titulo": "MASLD en niños",
+      "fuente": "AASLD · Hepatology 2025",
+      "doi": "10.1097/HEP.0000000000001368"
+     },
+     {
+      "titulo": "Pruebas no invasivas para evaluar la gravedad y el pronóstico",
+      "fuente": "EASL · J Hepatol 2021",
+      "doi": "10.1016/j.jhep.2021.05.025"
+     }
+    ]
+   }
+  },
+  {
+   "id": "alcohol",
+   "menu": "Alcohol",
+   "titulo": "Enfermedad hepática por alcohol",
+   "descripcion": "Esteatosis, hepatitis alcohólica, cirrosis por alcohol y trasplante.",
+   "busqueda": "Enfermedad hepática por alcohol",
+   "buscar": "alcohol alcoholica hepatitis alcoholica ald arld metald maddrey lille consumo abstinencia",
+   "grupos": {
+    "Latinoamérica": [
+     {
+      "titulo": "Enfermedad hepática relacionada con el alcohol (ALEH)",
+      "fuente": "ALEH · Ann Hepatol 2019",
+      "doi": "10.1016/j.aohep.2019.04.005"
+     },
+     {
+      "titulo": "Manejo de la MetALD: consenso Delphi internacional",
+      "fuente": "Ann Hepatol 2027",
+      "doi": "10.1016/j.aohep.2026.102485"
+     }
+    ],
+    "Internacional": [
+     {
+      "titulo": "Enfermedad hepática asociada al alcohol",
+      "fuente": "ACG · Am J Gastroenterol 2024",
+      "doi": "10.14309/ajg.0000000000002572"
+     },
+     {
+      "titulo": "Enfermedad hepática asociada a disfunción metabólica y alcohol (MetALD)",
+      "fuente": "AGA · Clin Gastroenterol Hepatol 2026",
+      "doi": "10.1016/j.cgh.2026.07.027"
+     },
+     {
+      "titulo": "Diagnóstico y tratamiento de la enfermedad hepática asociada al alcohol",
+      "fuente": "AASLD · Hepatology 2020",
+      "doi": "10.1002/hep.30866"
+     },
+     {
+      "titulo": "Manejo de la enfermedad hepática relacionada con el alcohol",
+      "fuente": "EASL · J Hepatol 2018",
+      "doi": "10.1016/j.jhep.2018.03.018"
+     },
+     {
+      "titulo": "Enfermedad hepática por alcohol: documento de consenso (en español)",
+      "fuente": "AEEH · Gastroenterol Hepatol 2019",
+      "doi": "10.1016/j.gastrohep.2019.09.006"
+     },
+     {
+      "titulo": "Trasplante hepático en la hepatitis asociada al alcohol: conferencia de consenso de Dallas",
+      "fuente": "Liver Transpl 2020",
+      "doi": "10.1002/lt.25681"
+     },
+     {
+      "titulo": "Manejo del trastorno por consumo de alcohol de alto riesgo",
+      "fuente": "Guía canadiense · CMAJ 2023",
+      "doi": "10.1503/cmaj.230715"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cirrosis",
+   "menu": "Cirrosis",
+   "titulo": "Cirrosis",
+   "busqueda": "Cirrosis",
+   "buscar": "cirrosis descompensada",
+   "subtemas": [
+    {
+     "id": "hipertension-portal",
+     "etiqueta": "Hipertensión portal",
+     "titulo": "Hipertensión portal y várices",
+     "busqueda": "Hipertensión portal y várices",
+     "buscar": "hipertension portal varices baveno carvedilol betabloqueador tips elastografia hemorragia variceal",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Baveno VIII: consenso sobre hipertensión portal",
+        "fuente": "Baveno · J Hepatol 2026",
+        "doi": "10.1016/j.jhep.2026.07.030"
+       },
+       {
+        "titulo": "Estratificación del riesgo y manejo de la hipertensión portal y las várices",
+        "fuente": "AASLD · Hepatology 2024",
+        "doi": "10.1097/HEP.0000000000000647"
+       },
+       {
+        "titulo": "Pruebas no invasivas para la hipertensión portal",
+        "fuente": "AASLD · Hepatology 2025",
+        "doi": "10.1097/HEP.0000000000000844"
+       },
+       {
+        "titulo": "TIPS",
+        "fuente": "EASL · J Hepatol 2025",
+        "doi": "10.1016/j.jhep.2025.01.029"
+       },
+       {
+        "titulo": "Hemorragia variceal aguda",
+        "fuente": "APASL · Hepatol Int 2025",
+        "doi": "10.1007/s12072-025-10894-4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ascitis",
+     "etiqueta": "Ascitis y riñón",
+     "titulo": "Ascitis, hiponatremia y lesión renal",
+     "busqueda": "Ascitis y síndrome hepatorrenal",
+     "buscar": "ascitis pbe peritonitis hepatorrenal lesion renal aguda albumina terlipresina hiponatremia",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Manejo de la cirrosis descompensada",
+        "fuente": "EASL · J Hepatol 2018",
+        "doi": "10.1016/j.jhep.2018.03.024"
+       },
+       {
+        "titulo": "Ascitis, peritonitis bacteriana espontánea y síndrome hepatorrenal",
+        "fuente": "AASLD · Hepatology 2021",
+        "doi": "10.1002/hep.31884"
+       },
+       {
+        "titulo": "Lesión renal aguda en cirrosis: consenso ICA–ADQI",
+        "fuente": "ICA y ADQI · J Hepatol 2024",
+        "doi": "10.1016/j.jhep.2024.03.031"
+       },
+       {
+        "titulo": "Ascitis, sobrecarga de volumen e hiponatremia",
+        "fuente": "AGA · Gastroenterology 2025",
+        "doi": "10.1053/j.gastro.2025.08.029"
+       },
+       {
+        "titulo": "Vasoactivos y albúmina intravenosa en cirrosis",
+        "fuente": "AGA · Gastroenterology 2024",
+        "doi": "10.1053/j.gastro.2023.10.016"
+       },
+       {
+        "titulo": "Manejo de la ascitis en cirrosis",
+        "fuente": "BSG · Gut 2021",
+        "doi": "10.1136/gutjnl-2020-321790"
+       }
+      ]
+     }
+    },
+    {
+     "id": "encefalopatia",
+     "etiqueta": "Encefalopatía",
+     "titulo": "Encefalopatía hepática",
+     "busqueda": "Encefalopatía hepática",
+     "buscar": "encefalopatia lactulosa rifaximina",
+     "grupos": {
+      "Latinoamérica": [
+       {
+        "titulo": "Primer consenso latinoamericano sobre tratamiento y profilaxis de la encefalopatía hepática",
+        "fuente": "ALEH · Ann Hepatol 2026 · declara financiamiento de Merz",
+        "doi": "10.1016/j.aohep.2025.102142"
+       }
+      ],
+      "Internacional": [
+       {
+        "titulo": "Encefalopatía hepática",
+        "fuente": "EASL · J Hepatol 2022",
+        "doi": "10.1016/j.jhep.2022.06.001"
+       },
+       {
+        "titulo": "Encefalopatía hepática",
+        "fuente": "ACG · Am J Gastroenterol 2026",
+        "doi": "10.14309/ajg.0000000000003899"
+       }
+      ]
+     }
+    },
+    {
+     "id": "aclf",
+     "etiqueta": "ACLF y UCI",
+     "titulo": "Falla hepática aguda sobre crónica (ACLF) y paciente crítico",
+     "busqueda": "Falla hepática aguda sobre crónica (ACLF)",
+     "buscar": "aclf falla aguda sobre cronica uci critico",
+     "grupos": {
+      "Latinoamérica": [
+       {
+        "titulo": "Definición mundial de la falla hepática aguda sobre crónica (ACLF)",
+        "fuente": "EASL, AASLD, APASL, ALEH y SOLDA · Ann Hepatol 2026",
+        "doi": "10.1016/j.aohep.2026.102453"
+       }
+      ],
+      "Internacional": [
+       {
+        "titulo": "Falla hepática aguda sobre crónica (ACLF)",
+        "fuente": "EASL · J Hepatol 2023",
+        "doi": "10.1016/j.jhep.2023.04.021"
+       },
+       {
+        "titulo": "ACLF y manejo del paciente crítico con cirrosis",
+        "fuente": "AASLD · Hepatology 2024",
+        "doi": "10.1097/HEP.0000000000000671"
+       },
+       {
+        "titulo": "Falla hepática aguda sobre crónica",
+        "fuente": "ACG · Am J Gastroenterol 2022",
+        "doi": "10.14309/ajg.0000000000001595"
+       },
+       {
+        "titulo": "ACLF: consenso actualizado",
+        "fuente": "APASL · Hepatol Int 2019",
+        "doi": "10.1007/s12072-019-09946-3"
+       },
+       {
+        "titulo": "Falla hepática aguda y ACLF en la UCI, parte 2",
+        "fuente": "SCCM · Crit Care Med 2023",
+        "doi": "10.1097/CCM.0000000000005824"
+       }
+      ]
+     }
+    },
+    {
+     "id": "nutricion",
+     "etiqueta": "Nutrición y paliativos",
+     "titulo": "Nutrición, fragilidad y cuidado paliativo",
+     "busqueda": "Nutrición y cuidado paliativo en cirrosis",
+     "buscar": "nutricion malnutricion sarcopenia fragilidad paliativo",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Nutrición en la enfermedad hepática crónica",
+        "fuente": "EASL · J Hepatol 2019",
+        "doi": "10.1016/j.jhep.2018.06.024"
+       },
+       {
+        "titulo": "Malnutrición, fragilidad y sarcopenia en cirrosis",
+        "fuente": "AASLD · Hepatology 2021",
+        "doi": "10.1002/hep.32049"
+       },
+       {
+        "titulo": "Malnutrición y nutrición en la enfermedad hepática",
+        "fuente": "ACG · Am J Gastroenterol 2025",
+        "doi": "10.14309/ajg.0000000000003379"
+       },
+       {
+        "titulo": "Guía práctica de nutrición clínica en la enfermedad hepática (en español)",
+        "fuente": "ESPEN · Nutr Hosp 2022",
+        "doi": "10.20960/nh.03856"
+       },
+       {
+        "titulo": "Nutrición clínica en la enfermedad hepática",
+        "fuente": "ESPEN · Clin Nutr 2019",
+        "doi": "10.1016/j.clnu.2018.12.022"
+       },
+       {
+        "titulo": "Cuidado paliativo y manejo de síntomas en cirrosis descompensada",
+        "fuente": "AASLD · Hepatology 2022",
+        "doi": "10.1002/hep.32378"
+       },
+       {
+        "titulo": "Cuidado paliativo en la enfermedad hepática crónica avanzada",
+        "fuente": "EASL · JHEP Rep 2026",
+        "doi": "10.1016/j.jhepr.2025.101686"
+       }
+      ]
+     }
+    },
+    {
+     "id": "prevencion",
+     "etiqueta": "Prevención y cirugía",
+     "titulo": "Prevención, coagulación y cirugía",
+     "busqueda": "Cirrosis: prevención, coagulación y cirugía",
+     "buscar": "prevencion vacunacion coagulacion trombosis sangrado cirugia perioperatorio",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Cuidado preventivo en cirrosis, incluida la vacunación",
+        "fuente": "ACG · Am J Gastroenterol 2026",
+        "doi": "10.14309/ajg.0000000000004186"
+       },
+       {
+        "titulo": "Cirugía abdominal extrahepática en cirrosis",
+        "fuente": "EASL · J Hepatol 2025",
+        "doi": "10.1016/j.jhep.2025.04.008"
+       },
+       {
+        "titulo": "Evaluación y manejo del riesgo perioperatorio",
+        "fuente": "ACG · Am J Gastroenterol 2025",
+        "doi": "10.14309/ajg.0000000000003616"
+       },
+       {
+        "titulo": "Sangrado y trombosis en cirrosis",
+        "fuente": "EASL · J Hepatol 2022",
+        "doi": "10.1016/j.jhep.2021.09.003"
+       },
+       {
+        "titulo": "Trastornos de la coagulación en cirrosis",
+        "fuente": "AGA · Gastroenterology 2021",
+        "doi": "10.1053/j.gastro.2021.08.015"
+       },
+       {
+        "titulo": "Manejo ambulatorio de la cirrosis, parte 1 de 3",
+        "fuente": "BSG · Frontline Gastroenterol 2023",
+        "doi": "10.1136/flgastro-2023-102430"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tumores",
+   "menu": "Tumores hepáticos y biliares",
+   "titulo": "Tumores hepáticos y biliares",
+   "subtemas": [
+    {
+     "id": "chc",
+     "etiqueta": "Carcinoma hepatocelular",
+     "titulo": "Carcinoma hepatocelular",
+     "principal": true,
+     "busqueda": "Carcinoma hepatocelular",
+     "buscar": "chc hcc cancer higado tumor bclc vigilancia",
+     "grupos": {
+      "Latinoamérica": [
+       {
+        "titulo": "Terapia sistémica combinada con tratamiento locorregional: carta de expertos latinoamericanos",
+        "fuente": "Grupo de interés especial de la ALEH · Ann Hepatol 2025",
+        "doi": "10.1016/j.aohep.2025.101905"
+       },
+       {
+        "titulo": "GPC argentina para el manejo del carcinoma hepatocelular",
+        "fuente": "Ann Hepatol 2020",
+        "doi": "10.1016/j.aohep.2020.06.003"
+       }
+      ],
+      "Internacional": [
+       {
+        "titulo": "Estrategia BCLC de pronóstico y tratamiento: actualización 2026",
+        "fuente": "BCLC · J Hepatol 2026",
+        "doi": "10.1016/j.jhep.2025.10.020"
+       },
+       {
+        "titulo": "Prevención, diagnóstico y tratamiento del CHC",
+        "fuente": "AASLD · Hepatology 2023",
+        "doi": "10.1097/HEP.0000000000000466"
+       },
+       {
+        "titulo": "Actualización crítica de la guía de CHC",
+        "fuente": "AASLD · Hepatology 2025",
+        "doi": "10.1097/HEP.0000000000001269"
+       },
+       {
+        "titulo": "Manejo del carcinoma hepatocelular",
+        "fuente": "EASL · J Hepatol 2025",
+        "doi": "10.1016/j.jhep.2024.08.028"
+       },
+       {
+        "titulo": "Carcinoma hepatocelular",
+        "fuente": "ESMO · Ann Oncol 2025",
+        "doi": "10.1016/j.annonc.2025.02.006"
+       },
+       {
+        "titulo": "Estratificación del riesgo y nuevas estrategias de vigilancia del CHC",
+        "fuente": "AGA · Gastroenterology 2026",
+        "doi": "10.1053/j.gastro.2026.03.006"
+       },
+       {
+        "titulo": "Terapia sistémica del CHC avanzado",
+        "fuente": "ASCO · J Clin Oncol 2024",
+        "doi": "10.1200/JCO.23.02745"
+       }
+      ]
+     }
+    },
+    {
+     "id": "colangiocarcinoma",
+     "etiqueta": "Colangiocarcinoma",
+     "titulo": "Colangiocarcinoma y estenosis biliares",
+     "busqueda": "Colangiocarcinoma",
+     "buscar": "colangiocarcinoma vias biliares estenosis biliar cancer biliar",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Colangiocarcinoma intrahepático (EASL–ILCA)",
+        "fuente": "EASL · J Hepatol 2023",
+        "doi": "10.1016/j.jhep.2023.03.010"
+       },
+       {
+        "titulo": "Colangiocarcinoma extrahepático (perihiliar y distal)",
+        "fuente": "EASL · J Hepatol 2025",
+        "doi": "10.1016/j.jhep.2025.03.007"
+       },
+       {
+        "titulo": "Colangiocarcinoma",
+        "fuente": "BSG · Gut 2024",
+        "doi": "10.1136/gutjnl-2023-330029"
+       },
+       {
+        "titulo": "Cáncer de vías biliares",
+        "fuente": "ESMO · Ann Oncol 2023",
+        "doi": "10.1016/j.annonc.2022.10.506"
+       },
+       {
+        "titulo": "Diagnóstico y manejo de las estenosis biliares",
+        "fuente": "ACG · Am J Gastroenterol 2023",
+        "doi": "10.14309/ajg.0000000000002190"
+       },
+       {
+        "titulo": "Cáncer de vías biliares avanzado: guía en actualización continua",
+        "fuente": "ASCO · J Clin Oncol 2026",
+        "doi": "10.1200/JCO-26-02462"
+       }
+      ]
+     }
+    },
+    {
+     "id": "lesiones-benignas",
+     "etiqueta": "Benignas y quísticas",
+     "titulo": "Lesiones benignas y quísticas",
+     "busqueda": "Lesiones benignas y quistes del hígado",
+     "buscar": "lesion focal hemangioma adenoma hiperplasia nodular quiste hidatidico equinococosis",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Lesiones hepáticas focales",
+        "fuente": "ACG · Am J Gastroenterol 2024",
+        "doi": "10.14309/ajg.0000000000002857"
+       },
+       {
+        "titulo": "Tumores hepáticos benignos",
+        "fuente": "EASL · J Hepatol 2016",
+        "doi": "10.1016/j.jhep.2016.04.001"
+       },
+       {
+        "titulo": "Enfermedades quísticas del hígado",
+        "fuente": "EASL · J Hepatol 2022",
+        "doi": "10.1016/j.jhep.2022.06.002"
+       },
+       {
+        "titulo": "Tratamiento de la equinococosis quística",
+        "fuente": "OMS · 2025",
+        "url": "https://www.who.int/publications/i/item/9789240110472"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "autoinmunes",
+   "menu": "Autoinmunes y colestásicas",
+   "titulo": "Autoinmunes y colestásicas",
+   "descripcion": "Hepatitis autoinmune (HAI), colangitis biliar primaria (CBP), colangitis esclerosante primaria (CEP) y enfermedad relacionada con IgG4.",
+   "subtemas": [
+    {
+     "id": "hai",
+     "etiqueta": "HAI",
+     "titulo": "Hepatitis autoinmune",
+     "busqueda": "Hepatitis autoinmune",
+     "buscar": "hai autoinmune",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Hepatitis autoinmune",
+        "fuente": "EASL · J Hepatol 2025",
+        "doi": "10.1016/j.jhep.2025.03.017"
+       },
+       {
+        "titulo": "Diagnóstico y manejo de la hepatitis autoinmune en adultos y niños",
+        "fuente": "AASLD · Hepatology 2020",
+        "doi": "10.1002/hep.31065"
+       },
+       {
+        "titulo": "Hepatitis autoinmune",
+        "fuente": "BSG · Gut 2025",
+        "doi": "10.1136/gutjnl-2024-333171"
+       },
+       {
+        "titulo": "Variante CBP–HAI: diagnóstico y manejo",
+        "fuente": "ERN RARE-LIVER e IAIHG · Hepatology 2026",
+        "doi": "10.1097/HEP.0000000000001793"
+       }
+      ]
+     }
+    },
+    {
+     "id": "cbp",
+     "etiqueta": "CBP",
+     "titulo": "Colangitis biliar primaria",
+     "busqueda": "Colangitis biliar primaria",
+     "buscar": "cbp pbc colangitis biliar ursodesoxicolico elafibranor seladelpar",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Manejo de la colangitis biliar primaria",
+        "fuente": "AGA–AASLD · Gastroenterology 2026",
+        "doi": "10.1053/j.gastro.2026.08.025"
+       },
+       {
+        "titulo": "Colangitis biliar primaria",
+        "fuente": "EASL · J Hepatol 2017",
+        "doi": "10.1016/j.jhep.2017.03.022"
+       },
+       {
+        "titulo": "Variante CBP–HAI: diagnóstico y manejo",
+        "fuente": "ERN RARE-LIVER e IAIHG · Hepatology 2026",
+        "doi": "10.1097/HEP.0000000000001793"
+       }
+      ]
+     }
+    },
+    {
+     "id": "cep",
+     "etiqueta": "CEP",
+     "titulo": "Colangitis esclerosante primaria",
+     "busqueda": "Colangitis esclerosante primaria",
+     "buscar": "cep psc colangitis esclerosante",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Colangitis esclerosante",
+        "fuente": "EASL · J Hepatol 2022",
+        "doi": "10.1016/j.jhep.2022.05.011"
+       },
+       {
+        "titulo": "Colangitis esclerosante primaria y colangiocarcinoma",
+        "fuente": "AASLD · Hepatology 2023",
+        "doi": "10.1002/hep.32771"
+       }
+      ]
+     }
+    },
+    {
+     "id": "igg4",
+     "etiqueta": "IgG4",
+     "titulo": "Enfermedad relacionada con IgG4",
+     "busqueda": "Enfermedad relacionada con IgG4",
+     "buscar": "igg4 colangitis igg4 pancreatitis autoinmune",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Enfermedad digestiva y biliar relacionada con IgG4",
+        "fuente": "UEG y SGF · United European Gastroenterol J 2020",
+        "doi": "10.1177/2050640620934911"
+       },
+       {
+        "titulo": "Criterios de clasificación de la enfermedad relacionada con IgG4",
+        "fuente": "ACR y EULAR · Ann Rheum Dis 2020",
+        "doi": "10.1136/annrheumdis-2019-216561"
+       },
+       {
+        "titulo": "Tratamiento de la enfermedad relacionada con IgG4",
+        "fuente": "IgG4ward! · Lancet Rheumatol 2027",
+        "doi": "10.1016/S2665-9913(26)00312-7"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "medicamentos-higado",
+   "menu": "Hígado y medicamentos",
+   "titulo": "Hígado y medicamentos",
+   "descripcion": "Lesión hepática por medicamentos, hierbas y suplementos (DILI) y uso de fármacos en la enfermedad hepática. Para consultar un fármaco concreto, LiverTox y el comprobador de interacciones de Liverpool están en <a href=\"medicamentos.html#seguridad\">Medicamentos</a>.",
+   "sin_aviso": true,
+   "busqueda": "Hígado y medicamentos (DILI)",
+   "buscar": "dili toxicidad hepatotoxicidad farmacos medicamentos suplementos inmunoterapia rucam",
+   "grupos": {
+    "Latinoamérica": [
+     {
+      "titulo": "Lesión hepática inducida por medicamentos: posición de la ALEH",
+      "fuente": "ALEH · Ann Hepatol 2021",
+      "doi": "10.1016/j.aohep.2021.100321"
+     }
+    ],
+    "Internacional": [
+     {
+      "titulo": "Lesión hepática inducida por medicamentos",
+      "fuente": "EASL · J Hepatol 2019",
+      "doi": "10.1016/j.jhep.2019.02.014"
+     },
+     {
+      "titulo": "Lesión hepática por medicamentos, hierbas y suplementos",
+      "fuente": "AASLD · Hepatology 2023",
+      "doi": "10.1002/hep.32689"
+     },
+     {
+      "titulo": "Lesión hepática idiosincrásica por medicamentos",
+      "fuente": "ACG · Am J Gastroenterol 2021",
+      "doi": "10.14309/ajg.0000000000001259"
+     },
+     {
+      "titulo": "Colitis y hepatitis por inhibidores de punto de control inmunitario",
+      "fuente": "AGA · Gastroenterology 2021",
+      "doi": "10.1053/j.gastro.2020.08.063"
+     },
+     {
+      "titulo": "Uso seguro de medicamentos en pacientes con cirrosis",
+      "fuente": "Drug Saf 2018",
+      "doi": "10.1007/s40264-017-0635-x"
+     },
+     {
+      "titulo": "Selección y ajuste de dosis de medicamentos en cirrosis: panel de expertos",
+      "fuente": "Clin Drug Investig 2026",
+      "doi": "10.1007/s40261-026-01536-0"
+     },
+     {
+      "titulo": "RECAM: versión revisada y electrónica del RUCAM para evaluar la causalidad",
+      "fuente": "Hepatology 2022",
+      "doi": "10.1002/hep.32327"
+     }
+    ]
+   }
+  },
+  {
+   "id": "falla-aguda",
+   "menu": "Falla hepática aguda",
+   "titulo": "Falla hepática aguda",
+   "descripcion": "En personas sin enfermedad hepática previa. La falla aguda sobre crónica (ACLF) está en Cirrosis.",
+   "busqueda": "Falla hepática aguda",
+   "buscar": "falla hepatica aguda fulminante paracetamol acetaminofen",
+   "grupos": {
+    "Internacional": [
+     {
+      "titulo": "Manejo de la falla hepática aguda (fulminante)",
+      "fuente": "EASL · J Hepatol 2017",
+      "doi": "10.1016/j.jhep.2016.12.003"
+     },
+     {
+      "titulo": "Falla hepática aguda",
+      "fuente": "ACG · Am J Gastroenterol 2023",
+      "doi": "10.14309/ajg.0000000000002340"
+     },
+     {
+      "titulo": "Falla hepática aguda y ACLF en la UCI, parte 1",
+      "fuente": "SCCM · Crit Care Med 2020",
+      "doi": "10.1097/CCM.0000000000004192"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trasplante",
+   "menu": "Trasplante hepático",
+   "titulo": "Trasplante hepático",
+   "busqueda": "Trasplante hepático",
+   "buscar": "trasplante donacion lista espera",
+   "grupos": {
+    "Latinoamérica": [
+     {
+      "titulo": "Cuidado previo al trasplante: criterios de remisión, evaluación y lista de espera",
+      "fuente": "ALEH · Ann Hepatol 2025",
+      "doi": "10.1016/j.aohep.2025.101939"
+     },
+     {
+      "titulo": "Cuidado posterior al trasplante hepático",
+      "fuente": "ALEH · Ann Hepatol 2025",
+      "doi": "10.1016/j.aohep.2025.101899"
+     }
+    ],
+    "Internacional": [
+     {
+      "titulo": "Trasplante hepático",
+      "fuente": "EASL · J Hepatol 2024",
+      "doi": "10.1016/j.jhep.2024.07.032"
+     },
+     {
+      "titulo": "Trasplante hepático de adultos: evaluación del candidato",
+      "fuente": "AASLD y AST · Hepatology 2026",
+      "doi": "10.1097/HEP.0000000000001644"
+     },
+     {
+      "titulo": "Trasplante hepático de adultos: complicaciones del injerto",
+      "fuente": "AASLD y AST · Liver Transpl 2026",
+      "doi": "10.1097/LVT.0000000000000715"
+     },
+     {
+      "titulo": "Trasplante hepático de adultos: complicaciones no relacionadas con el injerto",
+      "fuente": "AASLD y AST · Liver Transpl 2026",
+      "doi": "10.1097/LVT.0000000000000785"
+     },
+     {
+      "titulo": "Trasplante por carcinoma hepatocelular y colangiocarcinoma intrahepático",
+      "fuente": "ILTS e ILCA · Liver Transpl 2025",
+      "doi": "10.1097/LVT.0000000000000589"
+     },
+     {
+      "titulo": "Evaluación cardiovascular antes del trasplante hepático",
+      "fuente": "ILTS y LICAGE · Am J Transplant 2026",
+      "doi": "10.1016/j.ajt.2025.09.020"
+     }
+    ]
+   }
+  },
+  {
+   "id": "vasculares",
+   "menu": "Vasculares",
+   "titulo": "Enfermedades vasculares del hígado",
+   "descripcion": "Trombosis portal, síndrome de Budd-Chiari, enfermedad vascular porto-sinusoidal y otras.",
+   "busqueda": "Enfermedades vasculares del hígado",
+   "buscar": "vascular trombosis portal budd chiari porto sinusoidal telangiectasia",
+   "grupos": {
+    "Internacional": [
+     {
+      "titulo": "Enfermedades vasculares del hígado",
+      "fuente": "EASL · J Hepatol 2026",
+      "doi": "10.1016/j.jhep.2025.08.001"
+     },
+     {
+      "titulo": "Enfermedades vasculares del hígado, trombosis portal y sangrado en procedimientos",
+      "fuente": "AASLD · Hepatology 2021",
+      "doi": "10.1002/hep.31646"
+     },
+     {
+      "titulo": "Enfermedad vascular porto-sinusoidal: definición y criterios comunes",
+      "fuente": "Multisociedad · Ann Hepatol 2026",
+      "doi": "10.1016/j.aohep.2026.102219"
+     },
+     {
+      "titulo": "Trombosis portal en cirrosis",
+      "fuente": "AGA · Gastroenterology 2025",
+      "doi": "10.1053/j.gastro.2024.10.038"
+     },
+     {
+      "titulo": "Trastornos de la circulación hepática y mesentérica",
+      "fuente": "ACG · Am J Gastroenterol 2020",
+      "doi": "10.14309/ajg.0000000000000486"
+     },
+     {
+      "titulo": "Telangiectasia hemorrágica hereditaria: segunda guía internacional",
+      "fuente": "Ann Intern Med 2020",
+      "doi": "10.7326/M20-1443"
+     }
+    ]
+   }
+  },
+  {
+   "id": "geneticas",
+   "menu": "Genéticas y metabólicas",
+   "titulo": "Enfermedades genéticas y metabólicas",
+   "descripcion": "Wilson, hemocromatosis, déficit de alfa-1 antitripsina, colestasis genéticas y porfirias.",
+   "busqueda": "Enfermedades genéticas y metabólicas",
+   "buscar": "genetica wilson hemocromatosis alfa 1 antitripsina porfiria pfic alagille colestasis familiar",
+   "grupos": {
+    "Latinoamérica": [
+     {
+      "titulo": "Colestasis intrahepática familiar: consenso latinoamericano",
+      "fuente": "Bol Med Hosp Infant Mex 2026",
+      "doi": "10.24875/BMHIM.25000067"
+     }
+    ],
+    "Internacional": [
+     {
+      "titulo": "Enfermedad de Wilson",
+      "fuente": "EASL–ERN · J Hepatol 2025",
+      "doi": "10.1016/j.jhep.2024.11.007"
+     },
+     {
+      "titulo": "Enfermedad de Wilson",
+      "fuente": "AASLD · Hepatology 2022",
+      "doi": "10.1002/hep.32801"
+     },
+     {
+      "titulo": "Hemocromatosis",
+      "fuente": "EASL · J Hepatol 2022",
+      "doi": "10.1016/j.jhep.2022.03.033"
+     },
+     {
+      "titulo": "Hemocromatosis hereditaria",
+      "fuente": "ACG · Am J Gastroenterol 2019",
+      "doi": "10.14309/ajg.0000000000000315"
+     },
+     {
+      "titulo": "Evaluación clínica de la enfermedad hepática por déficit de alfa-1 antitripsina en adultos: consenso multisociedad",
+      "fuente": "AGA, AASLD, EASL y Alpha-1 Foundation · Gastroenterology 2026",
+      "doi": "10.1053/j.gastro.2025.12.012"
+     },
+     {
+      "titulo": "Colestasis genéticas (PFIC, Alagille y otras)",
+      "fuente": "EASL · J Hepatol 2024",
+      "doi": "10.1016/j.jhep.2024.04.006"
+     },
+     {
+      "titulo": "Porfirias hepáticas agudas",
+      "fuente": "AGA · Gastroenterology 2023",
+      "doi": "10.1053/j.gastro.2022.11.034"
+     },
+     {
+      "titulo": "Porfiria aguda",
+      "fuente": "International Porphyria Network · Lancet Haematol 2026",
+      "doi": "10.1016/S2352-3026(26)00044-X"
+     }
+    ]
+   }
+  },
+  {
+   "id": "embarazo-pediatria",
+   "menu": "Embarazo y pediatría",
+   "titulo": "Embarazo y pediatría",
+   "subtemas": [
+    {
+     "id": "embarazo",
+     "etiqueta": "Embarazo",
+     "titulo": "Embarazo y salud reproductiva",
+     "busqueda": "Embarazo y enfermedad hepática",
+     "buscar": "embarazo gestante colestasis intrahepatica materno infantil reproductiva",
+     "grupos": {
+      "Internacional": [
+       {
+        "titulo": "Enfermedades hepáticas en el embarazo",
+        "fuente": "EASL · J Hepatol 2023",
+        "doi": "10.1016/j.jhep.2023.03.006"
+       },
+       {
+        "titulo": "Salud reproductiva y enfermedad hepática",
+        "fuente": "AASLD · Hepatology 2021",
+        "doi": "10.1002/hep.31559"
+       },
+       {
+        "titulo": "Enfermedad gastrointestinal y hepática en el embarazo",
+        "fuente": "AGA · Gastroenterology 2024",
+        "doi": "10.1053/j.gastro.2024.06.014"
+       },
+       {
+        "titulo": "Colestasis intrahepática del embarazo",
+        "fuente": "SMFM · Am J Obstet Gynecol 2021",
+        "doi": "10.1016/j.ajog.2020.11.002"
+       },
+       {
+        "titulo": "Colestasis intrahepática del embarazo (Green-top n.º 43)",
+        "fuente": "RCOG · BJOG 2022",
+        "doi": "10.1111/1471-0528.17206"
+       }
+      ],
+      "Salud pública (OPS/OMS)": [
+       {
+        "titulo": "ETMI Plus: marco para la eliminación de la transmisión materno-infantil del VIH, la sífilis, la hepatitis B y la enfermedad de Chagas",
+        "fuente": "OPS · 2017",
+        "url": "https://www.paho.org/es/documentos/etmi-plus-marco-para-eliminacion-transmision-maternoinfantil-vih-sifilis-hepatitis"
+       }
+      ]
+     }
+    },
+    {
+     "id": "pediatria",
+     "etiqueta": "Pediatría",
+     "titulo": "Hepatología pediátrica",
+     "busqueda": "Hepatología pediátrica",
+     "buscar": "ninos pediatria atresia biliar ictericia lactante",
+     "grupos": {
+      "Latinoamérica": [
+       {
+        "titulo": "Colestasis intrahepática familiar: consenso latinoamericano",
+        "fuente": "Bol Med Hosp Infant Mex 2026",
+        "doi": "10.24875/BMHIM.25000067"
+       },
+       {
+        "titulo": "Hepatitis autoinmune en niños: consenso",
+        "fuente": "Bol Med Hosp Infant Mex 2025",
+        "doi": "10.24875/BMHIM.25000091"
+       }
+      ],
+      "Internacional": [
+       {
+        "titulo": "Ictericia colestásica del lactante",
+        "fuente": "NASPGHAN y ESPGHAN · J Pediatr Gastroenterol Nutr 2017",
+        "doi": "10.1097/MPG.0000000000001334"
+       },
+       {
+        "titulo": "Atresia biliar: identificación a las 2 a 4 semanas de vida en atención primaria",
+        "fuente": "AAP · Pediatrics 2025",
+        "doi": "10.1542/peds.2024-070077"
+       },
+       {
+        "titulo": "MASLD en niños",
+        "fuente": "AASLD · Hepatology 2025",
+        "doi": "10.1097/HEP.0000000000001368"
+       },
+       {
+        "titulo": "Enfermedad hepática autoinmune pediátrica",
+        "fuente": "ESPGHAN · J Pediatr Gastroenterol Nutr 2018",
+        "doi": "10.1097/MPG.0000000000001801"
+       },
+       {
+        "titulo": "Enfermedad de Wilson en niños",
+        "fuente": "ESPGHAN · J Pediatr Gastroenterol Nutr 2018",
+        "doi": "10.1097/MPG.0000000000001787"
+       },
+       {
+        "titulo": "Colestasis genéticas (PFIC, Alagille y otras)",
+        "fuente": "EASL · J Hepatol 2024",
+        "doi": "10.1016/j.jhep.2024.04.006"
+       },
+       {
+        "titulo": "Trasplante hepático pediátrico: evaluación del candidato",
+        "fuente": "AASLD, AST y NASPGHAN · Hepatology 2027",
+        "doi": "10.1097/HEP.0000000000001805"
+       },
+       {
+        "titulo": "Trasplante hepático pediátrico: manejo después del trasplante",
+        "fuente": "AASLD, AST y NASPGHAN · Liver Transpl 2026",
+        "doi": "10.1097/LVT.0000000000000939"
+       },
+       {
+        "titulo": "Tamizaje y diagnóstico de la MASLD en niños",
+        "fuente": "ESPGHAN · J Pediatr Gastroenterol Nutr 2026",
+        "doi": "10.1002/jpn3.70490"
+       },
+       {
+        "titulo": "Colangitis esclerosante en niños con enfermedad inflamatoria intestinal",
+        "fuente": "ESPGHAN · J Pediatr Gastroenterol Nutr 2025",
+        "doi": "10.1002/jpn3.12378"
+       },
+       {
+        "titulo": "Hipertensión portal en niños: causas, diagnóstico y complicaciones (parte I)",
+        "fuente": "ESPGHAN · J Pediatr Gastroenterol Nutr 2026",
+        "doi": "10.1002/jpn3.70551"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "diagnostico",
+   "menu": "Diagnóstico",
+   "titulo": "Diagnóstico",
+   "descripcion": "Estudio de las pruebas hepáticas alteradas, pruebas no invasivas de fibrosis, imagen y biopsia.",
+   "sin_aviso": true,
+   "busqueda": "Diagnóstico: pruebas hepáticas, imagen y biopsia",
+   "buscar": "diagnostico pruebas hepaticas alteradas transaminasas biopsia elastografia ecografia no invasivas",
+   "grupos": {
+    "Internacional": [
+     {
+      "titulo": "Estudio de la sospecha de enfermedad hepática en adultos",
+      "fuente": "BSG · Gut 2026",
+      "doi": "10.1136/gutjnl-2026-339875"
+     },
+     {
+      "titulo": "Pruebas sanguíneas no invasivas de fibrosis y esteatosis",
+      "fuente": "AASLD · Hepatology 2025",
+      "doi": "10.1097/HEP.0000000000000845"
+     },
+     {
+      "titulo": "Pruebas no invasivas por imagen",
+      "fuente": "AASLD · Hepatology 2025",
+      "doi": "10.1097/HEP.0000000000000843"
+     },
+     {
+      "titulo": "Pruebas no invasivas para evaluar la gravedad y el pronóstico",
+      "fuente": "EASL · J Hepatol 2021",
+      "doi": "10.1016/j.jhep.2021.05.025"
+     },
+     {
+      "titulo": "Biopsia hepática en la práctica clínica",
+      "fuente": "BSG, RCR y RCPath · Gut 2020",
+      "doi": "10.1136/gutjnl-2020-321299"
+     },
+     {
+      "titulo": "Papel de la biopsia hepática",
+      "fuente": "AGA · Clin Gastroenterol Hepatol 2026",
+      "doi": "10.1016/j.cgh.2026.09.015"
+     },
+     {
+      "titulo": "Ecografía hepática multiparamétrica, parte 1",
+      "fuente": "WFUMB · Ultrasound Med Biol 2024",
+      "doi": "10.1016/j.ultrasmedbio.2024.03.013"
+     },
+     {
+      "titulo": "Biomarcadores no invasivos en el hígado graso",
+      "fuente": "AGA · Gastroenterology 2023",
+      "doi": "10.1053/j.gastro.2023.06.013"
+     },
+     {
+      "titulo": "Elastografía hepática: consenso",
+      "fuente": "SRU · Radiology 2020",
+      "doi": "10.1148/radiol.2020192437"
+     }
+    ]
+   }
+  },
+  {
+   "id": "otras",
+   "menu": "Otras fuentes",
+   "titulo": "Otras fuentes",
+   "sin_aviso": true,
+   "busqueda": "Revistas y catálogos de guías",
+   "buscar": "revista catalogo easl aasld",
+   "grupos": {
+    "Internacional": [
+     {
+      "titulo": "Guías de práctica clínica de la EASL",
+      "fuente": "EASL · catálogo completo",
+      "url": "https://easl.eu/publication-category/clinical-practice-guidelines/"
+     },
+     {
+      "titulo": "Guías de práctica clínica de la AASLD",
+      "fuente": "AASLD · catálogo completo",
+      "url": "https://www.aasld.org/practice-guidelines"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+# Comprueba que las páginas de guías y los índices del buscador estén al día con datos/guias/.
+# Si alguien edita un JSON y olvida correr el generador, este paso falla y lo muestra en la pestaña Actions.
+name: Guías al día
+
+on:
+  push:
+    paths: ['datos/**', 'herramientas/**', 'guias.html', '*/guias.html', '**/indice-guias.js']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar que el generador no tenga cambios pendientes
+        run: python3 herramientas/generar_guias.py --revisar

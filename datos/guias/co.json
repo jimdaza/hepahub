@@ -1,0 +1,135 @@
+{
+ "pais": "Colombia",
+ "gentilicio": "colombiana",
+ "pie": "Selección en revisión por el comité científico · diciembre de 2026",
+ "temas": {
+  "hepatitis-a": {
+   "documentos": [
+    {
+     "titulo": "Informe de evento: hepatitis A",
+     "fuente": "Instituto Nacional de Salud · 2023 · PDF",
+     "url": "https://www.ins.gov.co/buscador-eventos/Informesdeevento/HEPATITIS%20A%20INFORME%202023.pdf"
+    }
+   ]
+  },
+  "hepatitis-b": {
+   "documentos": [
+    {
+     "titulo": "GPC para el diagnóstico y tratamiento de hepatitis B crónica (Guía n.º 56)",
+     "fuente": "MinSalud–IETS · 2016 · copia en hepb.org · actualización prevista para 2027",
+     "url": "https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf"
+    },
+    {
+     "titulo": "Protocolo de vigilancia en salud pública: hepatitis B, C y B-Delta (código 340)",
+     "fuente": "Instituto Nacional de Salud · PDF",
+     "url": "https://www.ins.gov.co/BibliotecaDigital/PRO-Hepatitis-B-C-y-Delta.pdf"
+    },
+    {
+     "titulo": "Informe de evento: hepatitis B, C y B-Delta",
+     "fuente": "Instituto Nacional de Salud · 2024 · PDF",
+     "url": "https://www.ins.gov.co/buscador-eventos/Informesdeevento/HEPATITIS%20BCD%20PE%20XII%202024.pdf"
+    },
+    {
+     "titulo": "Plan nacional ETMI-Plus 2025–2031: eliminación de la transmisión materno-infantil del VIH, la sífilis, la hepatitis B y la enfermedad de Chagas",
+     "fuente": "MinSalud · 2026 · PDF",
+     "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/plan-nacional-eliminacion-vih-sifilis-hepatitisb-chagas-2025-2031.pdf"
+    },
+    {
+     "titulo": "Lineamiento para el tamizaje y la vacunación contra la hepatitis B en poblaciones vulnerables priorizadas",
+     "fuente": "MinSalud · 2021 · PDF",
+     "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/lineamientos-vacunacion-hepatitis-B-poblaciones-vulnerables.pdf"
+    }
+   ],
+   "buscar": "gpc 56 etmi"
+  },
+  "hepatitis-c": {
+   "documentos": [
+    {
+     "titulo": "GPC para la tamización, el diagnóstico y el tratamiento de personas con infección por el virus de la hepatitis C (Guía n.º 57)",
+     "fuente": "MinSalud–IETS · 2016 · PDF",
+     "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/CA/gpc-Hepatitis-2016.pdf"
+    },
+    {
+     "titulo": "Vía clínica para el tratamiento de hepatitis C crónica",
+     "fuente": "MinSalud · 2.ª edición, 2018 · PDF",
+     "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf"
+    },
+    {
+     "titulo": "Protocolo de vigilancia en salud pública: hepatitis B, C y B-Delta (código 340)",
+     "fuente": "Instituto Nacional de Salud · PDF",
+     "url": "https://www.ins.gov.co/BibliotecaDigital/PRO-Hepatitis-B-C-y-Delta.pdf"
+    },
+    {
+     "titulo": "Informe de evento: hepatitis B, C y B-Delta",
+     "fuente": "Instituto Nacional de Salud · 2024 · PDF",
+     "url": "https://www.ins.gov.co/buscador-eventos/Informesdeevento/HEPATITIS%20BCD%20PE%20XII%202024.pdf"
+    }
+   ],
+   "buscar": "gpc 57 via clinica"
+  },
+  "hepatitis-d": {
+   "documentos": [
+    {
+     "titulo": "Protocolo de vigilancia en salud pública: hepatitis B, C y B-Delta (código 340)",
+     "fuente": "Instituto Nacional de Salud · PDF",
+     "url": "https://www.ins.gov.co/BibliotecaDigital/PRO-Hepatitis-B-C-y-Delta.pdf"
+    },
+    {
+     "titulo": "Informe de evento: hepatitis B, C y B-Delta",
+     "fuente": "Instituto Nacional de Salud · 2024 · PDF",
+     "url": "https://www.ins.gov.co/buscador-eventos/Informesdeevento/HEPATITIS%20BCD%20PE%20XII%202024.pdf"
+    }
+   ],
+   "buscar": "ins"
+  },
+  "masld": {
+   "documentos": [
+    {
+     "titulo": "Guía de práctica clínica para la enfermedad hepática grasa no alcohólica",
+     "fuente": "Rev Col Gastroenterol · 2015 · terminología anterior a MASLD",
+     "url": "https://repository.urosario.edu.co/handle/10336/23028"
+    }
+   ]
+  },
+  "trasplante": {
+   "documentos": [
+    {
+     "titulo": "Ley 2620 de 2026 sobre donación y trasplante de órganos",
+     "fuente": "Congreso · julio de 2026",
+     "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/ley_2620_2026.htm"
+    }
+   ],
+   "nota": "Desde la Ley 2620 de 2026, el Instituto Nacional de Salud fija los criterios de asignación de cada órgano con comisiones de expertos.",
+   "buscar": "ley 2620 ins"
+  },
+  "embarazo": {
+   "documentos": [
+    {
+     "titulo": "Plan nacional ETMI-Plus 2025–2031: eliminación de la transmisión materno-infantil del VIH, la sífilis, la hepatitis B y la enfermedad de Chagas",
+     "fuente": "MinSalud · 2026 · PDF",
+     "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/plan-nacional-eliminacion-vih-sifilis-hepatitisb-chagas-2025-2031.pdf"
+    }
+   ],
+   "nota": "La transmisión materno-infantil de la hepatitis B está en el plan ETMI-Plus; no encontramos otras guías nacionales colombianas."
+  },
+  "pediatria": {
+   "nota": "No encontramos una guía nacional colombiana; se muestran las latinoamericanas e internacionales."
+  },
+  "otras": {
+   "documentos": [
+    {
+     "titulo": "Hepatología, revista de la Asociación Colombiana de Hepatología",
+     "fuente": "Acceso abierto",
+     "url": "https://revistahepatologia.org"
+    },
+    {
+     "titulo": "Revista Colombiana de Gastroenterología",
+     "fuente": "Acceso abierto",
+     "url": "https://revistagastrocol.com/"
+    }
+   ],
+   "nota": "Revistas y catálogos completos de guías.",
+   "buscar": "hepatologia ach"
+  }
+ }
+}

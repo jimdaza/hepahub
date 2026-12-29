@@ -1,7 +1,7 @@
 // Calculadoras HepaHub. Todo se calcula en el navegador; no se envían datos.
 
 function allNum(arr) { return arr.every(function (x) { return typeof x === 'number' && isFinite(x) && x > 0; }); }
-function fmt(x, d) { return x.toFixed(d).replace('.', ','); }
+function fmt(x, d) { return x.toFixed(d).replace('.', ',').replace('-', '−'); }
 function clamp(x, lo, hi) { return Math.min(Math.max(x, lo), hi); }
 // Si al redondear el resultado coincide con un punto de corte que no alcanza (p. ej. Maddrey 31,97 → «32,0»),
 // muestra más decimales para que la cifra y la clasificación no se contradigan.
@@ -67,6 +67,15 @@ function albi(biliMgDl, albGdl) {
   return { score: s, grado: g };
 }
 
+// NAFLD fibrosis score (Angulo et al., Hepatology 2007). Albúmina en g/dL; plaquetas ×10³/µL; dm: 1 si hay glucemia alterada en ayunas o diabetes.
+function nfs(edad, imc, dm, ast, alt, plt, alb) {
+  return -1.675 + 0.037 * edad + 0.094 * imc + 1.13 * dm + 0.99 * (ast / alt) - 0.013 * plt - 0.66 * alb;
+}
+// Factor R de la lesión hepática por medicamentos: (ALT / LSN de ALT) / (fosfatasa alcalina / LSN de fosfatasa alcalina).
+function factorR(alt, ulnAlt, fa, ulnFa) { return (alt / ulnAlt) / (fa / ulnFa); }
+// AUDIT-C: tres preguntas de 0 a 4 puntos.
+function auditC(q1, q2, q3) { return q1 + q2 + q3; }
+
 // Hepatitis alcohólica
 function maddrey(tp, tpCtrl, bili) { return 4.6 * (tp - tpCtrl) + bili; }
 // Louvet et al., Hepatology 2007. Bilirrubina en mg/dL y albúmina en g/dL (se convierten a µmol/L y g/L).
@@ -94,7 +103,9 @@ var LIMITES = {
   tp: { bajo: [5, TP_MAL], alto: [150, 'Revise el tiempo de protrombina (en segundos).'] },
   tpc: { bajo: [5, TP_MAL], alto: [150, 'Revise el tiempo de protrombina (en segundos).'] },
   edad: { alto: [120, 'Revise la edad (en años).'] },
-  uln: { alto: [150, 'El límite superior normal de AST suele estar entre 30 y 50 U/L.'] }
+  uln: { alto: [150, 'El límite superior normal de AST suele estar entre 30 y 50 U/L.'] },
+  ulnalt: { alto: [150, 'El límite superior normal de ALT suele estar entre 30 y 50 U/L.'] },
+  imc: { alto: [80, 'Revise el IMC (en kg/m²).'], bajo: [10, 'Revise el IMC (en kg/m²).'] }
 };
 // Revisa los campos de un formulario y muestra los avisos debajo del resultado. Devuelve false si no se debe calcular.
 function revisarUnidades(f) {
@@ -159,6 +170,25 @@ var CALCS = {
     var s = lille(e, a, b0, b7, c, t);
     return { n: fmtCut(s, 2, [0.45]), l: '<b>' + (s > 0.45 ? '&gt; 0,45' : '≤ 0,45') + '</b>' };
   },
+  nfs: function (f) {
+    var e = num(f, 'edad'), i = num(f, 'imc'), s = num(f, 'ast'), l = num(f, 'alt'), p = num(f, 'plt'), a = num(f, 'alb');
+    if (!allNum([e, i, s, l, p, a])) return null;
+    var v = nfs(e, i, parseInt(f.elements.dm.value, 10), s, l, p, a), bajo = e >= 65 ? 0.12 : -1.455, bt = fmt(bajo, e >= 65 ? 2 : 3);
+    var z = v < bajo ? '&lt; ' + bt : (v > 0.676 ? '&gt; 0,676' : 'entre ' + bt + ' y 0,676');
+    return { n: fmtCut(v, 2, [bajo, 0.676]), l: '<b>' + z + '</b>' };
+  },
+  factorr: function (f) {
+    var a = num(f, 'alt'), ua = num(f, 'ulnalt'), x = num(f, 'fa'), ux = num(f, 'ulnfa');
+    if (!allNum([a, ua, x, ux])) return null;
+    var r = factorR(a, ua, x, ux);
+    return { n: fmtCut(r, 2, [2, 5]), l: '<b>' + (r > 5 ? 'hepatocelular' : (r < 2 ? 'colestásico' : 'mixto')) + '</b>' };
+  },
+  auditc: function (f) {
+    var q = ['q1', 'q2', 'q3'].map(function (n) { return parseInt(f.elements[n].value, 10); });
+    if (!q.every(function (x) { return x >= 0; })) return null;
+    var t = auditC(q[0], q[1], q[2]), corte = f.elements.sexo.value === 'f' ? 3 : 4;
+    return { n: t, l: 'puntos · <b>' + (t >= corte ? 'positivo' : 'negativo') + ' (corte ' + corte + ')</b>' };
+  },
   albi: function (f) {
     var b = num(f, 'bili'), a = num(f, 'alb');
     if (!allNum([b, a])) return null;
@@ -185,5 +215,5 @@ if (typeof document !== 'undefined') {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { fmtCut: fmtCut, meld: meld, meldNa: meldNa, meld3: meld3, childPugh: childPugh, fib4: fib4, apri: apri, albi: albi, maddrey: maddrey, lille: lille };
+  module.exports = { nfs: nfs, factorR: factorR, auditC: auditC, fmtCut: fmtCut, meld: meld, meldNa: meldNa, meld3: meld3, childPugh: childPugh, fib4: fib4, apri: apri, albi: albi, maddrey: maddrey, lille: lille };
 }

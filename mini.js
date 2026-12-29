@@ -2,21 +2,21 @@
 {
   const num = (f, n) => { const v = f.elements[n].value; return v === '' ? NaN : parseFloat(String(v).replace(',', '.')); };
   const ok = (a) => a.every((x) => isFinite(x) && x > 0);
-  const MAX = 3; // escala del APRI
-  const pos = (v) => Math.min(Math.max(v / MAX, 0), 1) * 100;
+  const MAX = 3; // escala del APRI; una portada puede cambiarla con data-max
+  const pos = (v, max) => Math.min(Math.max(v / (max || MAX), 0), 1) * 100;
 
   document.querySelectorAll('form[data-mini="apri"]').forEach((f) => {
-    const ticks = JSON.parse(f.dataset.ticks || '[]');
+    const ticks = JSON.parse(f.dataset.ticks || '[]'), max = parseFloat(f.dataset.max) || MAX;
     const tk = f.querySelector('.ticks'), bar = f.querySelector('.bar'), mark = bar.querySelector('b'), out = f.querySelector('.qn');
     ticks.forEach((t) => {
-      const line = document.createElement('i'); line.className = 'tick'; line.style.left = pos(t.v) + '%'; bar.appendChild(line);
-      const lab = document.createElement('span'); lab.textContent = t.l; lab.style.left = pos(t.v) + '%'; tk.appendChild(lab);
+      const line = document.createElement('i'); line.className = 'tick'; line.style.left = pos(t.v, max) + '%'; bar.appendChild(line);
+      const lab = document.createElement('span'); lab.textContent = t.l; lab.style.left = pos(t.v, max) + '%'; tk.appendChild(lab);
     });
     const run = () => {
       const s = num(f, 'ast'), u = num(f, 'uln'), p = num(f, 'plt');
       if (!revisarUnidades(f) || !ok([s, u, p])) { out.textContent = '—'; mark.hidden = true; return; }
       const v = apri(s, u, p);
-      out.textContent = fmt(v, 2); mark.hidden = false; mark.style.left = pos(v) + '%';
+      out.textContent = fmt(v, 2); mark.hidden = false; mark.style.left = pos(v, max) + '%';
     };
     f.addEventListener('input', run); f.addEventListener('submit', (e) => e.preventDefault()); run();
   });

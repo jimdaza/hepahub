@@ -1,31 +1,56 @@
-# HepaHub Colombia — hepahub.org
+# HepaHub — hepahub.org
 
-Sitio estático (HTML + CSS + JS, sin compilación) publicado con GitHub Pages.
+Sitio estático (HTML + CSS + JS, sin compilación) publicado con GitHub Pages. Tres países: Colombia (raíz), Perú (`pe/`) y Paraguay (`py/`).
+
+## Cómo está organizado el contenido
+
+Una base común y una base por país:
+
+| Qué | Dónde vive | Se reparte a |
+|---|---|---|
+| Guías latinoamericanas, internacionales y de salud pública; temas, subtemas y su orden | `datos/guias/comun.json` | Las tres páginas de guías y los tres buscadores |
+| Guías, normas y notas nacionales | `datos/guias/co.json`, `pe.json`, `py.json` | La página de guías y el buscador de ese país |
+| Calculadoras | `calculadoras.html` + `calculadoras.js` | `pe/` y `py/` las cargan con `incluir.js` (Perú agrega notas propias) |
+| Webinars, cursos, material para pacientes, seguridad de medicamentos | `educacion.html`, `medicamentos.html` | `pe/` y `py/` los cargan con `incluir.js` |
+| Entradas comunes del buscador (calculadoras, educación, seguridad) | `indice-comun.js` | Las tres portadas |
+| Portada, medicamentos y novedades de cada país | `index.html`, `pe/index.html`, `py/index.html`, etc. | Solo ese país |
+
+Las páginas de guías y los archivos `indice-guias.js` se generan:
+
+```
+python3 herramientas/generar_guias.py           # reescribe guias.html, pe/guias.html, py/guias.html y los indice-guias.js
+python3 herramientas/generar_guias.py --revisar # solo comprueba que estén al día
+```
+
+El generador escribe entre las marcas `<!-- GUIAS:INICIO … -->` y `<!-- GUIAS:FIN -->`; lo demás de cada página no se toca. En cada grupo común ordena primero EASL, AASLD, ACG, OMS, Baveno, BCLC, AGA–AASLD, ALEH y OPS, luego el resto, y en cada nivel de la más reciente a la más antigua. Si un tema no tiene guía nacional ni nota, el país muestra «No encontramos una guía nacional …» (salvo los temas marcados `sin_aviso`). La acción `.github/workflows/guias.yml` falla si alguien edita un JSON y no corre el generador.
 
 ## Estructura
 
 | Archivo | Contenido |
 |---|---|
 | `index.html` + `inicio.css` | Portada: buscador, cifras, rutas por condición, novedades y proyecto |
-| `guias.html` | Guías por tema (14 temas; Hepatitis virales, Cirrosis, Tumores, Autoinmunes y Embarazo y pediatría tienen subpestañas) |
-| `calculadoras.html` + `calculadoras.js` | FIB-4, APRI, Child-Pugh, MELD-Na, MELD 3.0, Maddrey, Lille, ALBI (una a la vez) |
+| `guias.html` | Guías por tema (14 temas; Hepatitis virales, Cirrosis, Tumores, Autoinmunes y Embarazo y pediatría tienen subpestañas). Generada desde `datos/guias/` |
+| `calculadoras.html` + `calculadoras.js` | FIB-4, APRI, NFS, Child-Pugh, MELD-Na, MELD 3.0, ALBI, AUDIT-C, Maddrey, Lille, factor R y enlaces a otras calculadoras oficiales (una a la vez). Avisan si un valor parece estar en otra unidad |
 | `medicamentos.html` | INVIMA, PBS, MIPRES y principios activos por condición |
 | `acerca.html` | Proyecto, comité, contacto y eventos |
 | `aviso-legal.html` | Aviso legal y privacidad |
-| `educacion.html`, `educacion.js` | Webinars HepaHub, cursos de sociedades y próximos eventos (se ocultan al pasar su fecha) |
+| `educacion.html`, `educacion.js` | Webinars HepaHub, cursos de sociedades, material para pacientes y próximos eventos (se ocultan al pasar su fecha) |
 | `menu.js` | Botón «Menú» en celulares y tabletas (hasta 1040 px) |
-| `pais.js` | Selector de país junto al logo (Colombia / Perú); funciona sin JavaScript y esto solo lo cierra al tocar fuera |
+| `pais.js` | Selector de país junto al logo (Colombia / Perú / Paraguay); funciona sin JavaScript y esto solo lo cierra al tocar fuera |
 | `pe/*.html` | HepaHub Perú: portada (cifras, ruta de hepatitis C, novedades), normas y guías (MINSA, EsSalud–IETSI), calculadoras con notas de las guías peruanas, medicamentos (PNUME) y educación (APEH). Usan los estilos y scripts de la raíz |
-| `incluir.js` | Inserta en las páginas de Perú partes de las páginas de Colombia (calculadoras, guías latinoamericanas e internacionales, lista de webinars) para no copiar contenido: si cambian allá, cambian aquí |
+| `py/*.html` | HepaHub Paraguay, versión de referencia: portada (cifras, hepatitis B según la OMS y el MSPBS, novedades), guías (MSPBS, INAT), calculadoras, medicamentos y educación |
+| `datos/guias/*.json`, `herramientas/generar_guias.py` | Base de guías (común y por país) y su generador |
+| `indice-guias.js` (uno por país), `indice-comun.js` | Índices del buscador: guías del país y entradas comunes |
+| `incluir.js` | Inserta en las páginas de Perú y Paraguay partes de las páginas de Colombia (calculadoras, webinars, cursos, pacientes, seguridad de medicamentos) para no copiar contenido |
 | `tabs.js` | Muestra un panel a la vez (guías, calculadoras, rutas) |
 | `buscador.js`, `fib4-rapido.js`, `mini.js` | Buscador y calculadoras de la portada |
 | `styles.css` | Colores y estilos |
 | `assets/` | Logos, ícono y fotos del proyecto DHH (autorizadas) |
 | `CNAME` | Dominio `hepahub.org` |
 
-Para agregar una guía: en `guias.html`, copiar una línea `<li>…</li>` del tema y cambiar el enlace, el título (`class="t"`) y la fuente (`class="m"`). Dentro de cada tema, los grupos van en este orden: Colombia, Latinoamérica, Internacional y Salud pública (OPS/OMS). Para agregar un tema o una subpestaña: crear el `<article data-panel>` o la `<section class="sub" data-sub>` en `guias.html`, su entrada en el menú o en `nav.subtabs`, su espejo en `pe/guias.html` (con `data-incluir` y `data-sin="Colombia"`) y su línea en los buscadores (`buscador.js` y `pe/index.html`). `data-principal` marca la subpestaña que se abre por defecto.
+Para agregar una guía: en `datos/guias/comun.json` (si es latinoamericana, internacional o de salud pública) o en el JSON del país, agregar `{"titulo": …, "fuente": …, "doi": …}` (o `"url"`) en el tema y grupo que corresponde, y correr el generador. Para agregar un tema o subtema: crearlo en `comun.json` (el orden del archivo es el orden del menú) y correr el generador; aparece en los tres países y en sus buscadores. Para agregar un país: crear `datos/guias/XX.json`, copiar la carpeta `py/` como `XX/`, agregar el país en `PAISES` de `herramientas/generar_guias.py` y en el selector de país de todas las páginas.
 
-Para editar contenido: abrir el `.html` en GitHub, lápiz ✏️, cambiar el texto o el enlace, "Commit changes". El sitio se actualiza en 1–2 minutos.
+Para editar contenido que no sea de guías: abrir el `.html` en GitHub, lápiz ✏️, cambiar el texto o el enlace, "Commit changes". El sitio se actualiza en 1–2 minutos.
 
 ## Publicar (una sola vez)
 
