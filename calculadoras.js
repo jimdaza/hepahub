@@ -3,6 +3,12 @@
 function allNum(arr) { return arr.every(function (x) { return typeof x === 'number' && isFinite(x) && x > 0; }); }
 function fmt(x, d) { return x.toFixed(d).replace('.', ','); }
 function clamp(x, lo, hi) { return Math.min(Math.max(x, lo), hi); }
+// Si al redondear el resultado coincide con un punto de corte que no alcanza (p. ej. Maddrey 31,97 → «32,0»),
+// muestra más decimales para que la cifra y la clasificación no se contradigan.
+function fmtCut(x, d, cuts) {
+  cuts.forEach(function (c) { while (d < 4 && x !== c && Number(x.toFixed(d)) === c) d++; });
+  return fmt(x, d);
+}
 
 // ---- Funciones de cálculo (puras, para poder probarlas) ----
 // MELD clásico (sin sodio), con las mismas reglas de la OPTN; es el MELD(i) de meldNa.
@@ -106,25 +112,26 @@ var CALCS = {
     var t = num(f, 'tp'), c = num(f, 'tpc'), b = num(f, 'bili');
     if (!allNum([t, c, b])) return null;
     var m = maddrey(t, c, b);
-    return { n: fmt(m, 1), l: '<b>' + (m >= 32 ? '≥ 32' : '&lt; 32') + '</b>' };
+    return { n: fmtCut(m, 1, [32]), l: '<b>' + (m >= 32 ? '≥ 32' : '&lt; 32') + '</b>' };
   },
   lille: function (f) {
     var e = num(f, 'edad'), a = num(f, 'alb'), b0 = num(f, 'b0'), b7 = num(f, 'b7'), c = num(f, 'cr'), t = num(f, 'tp');
     if (!allNum([e, a, b0, b7, c, t])) return null;
     var s = lille(e, a, b0, b7, c, t);
-    return { n: fmt(s, 2), l: '<b>' + (s > 0.45 ? '&gt; 0,45' : '≤ 0,45') + '</b>' };
+    return { n: fmtCut(s, 2, [0.45]), l: '<b>' + (s > 0.45 ? '&gt; 0,45' : '≤ 0,45') + '</b>' };
   },
   albi: function (f) {
     var b = num(f, 'bili'), a = num(f, 'alb');
     if (!allNum([b, a])) return null;
     var r = albi(b, a);
-    return { n: fmt(r.score, 2), l: '<b>grado ' + r.grado + '</b>' };
+    return { n: fmtCut(r.score, 2, [-2.6, -1.39]), l: '<b>grado ' + r.grado + '</b>' };
   }
 };
 
 if (typeof document !== 'undefined') {
   document.querySelectorAll('form[data-calc]').forEach(function (f) {
     var box = f.querySelector('.out > div');
+    box.setAttribute('aria-live', 'polite');
     var run = function () {
       var r = CALCS[f.dataset.calc](f);
       box.innerHTML = r
@@ -139,5 +146,5 @@ if (typeof document !== 'undefined') {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { meld: meld, meldNa: meldNa, meld3: meld3, childPugh: childPugh, fib4: fib4, apri: apri, albi: albi, maddrey: maddrey, lille: lille };
+  module.exports = { fmtCut: fmtCut, meld: meld, meldNa: meldNa, meld3: meld3, childPugh: childPugh, fib4: fib4, apri: apri, albi: albi, maddrey: maddrey, lille: lille };
 }
