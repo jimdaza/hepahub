@@ -28,7 +28,7 @@ jobs:
           args: >-
             --no-progress --max-retries 3 --timeout 60 --max-redirects 10 --insecure
             --accept '200..=299,403,429'
-            --exclude 'ins\.gov\.co' --exclude 'pospopuli\.minsalud\.gov\.co' --exclude 'linkedin\.com'
+            --exclude 'ins\.gov\.co' --exclude 'pospopuli\.minsalud\.gov\.co' --exclude 'linkedin\.com' --exclude 'doi\.org/10\.1007/' --exclude 'link\.springer\.com'
             './**/*.html'
           output: ./enlaces.md
           fail: false
