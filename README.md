@@ -29,7 +29,7 @@ El generador escribe entre las marcas `<!-- GUIAS:INICIO … -->` y `<!-- GUIAS:
 
 | Archivo | Contenido |
 |---|---|
-| `index.html` + `inicio.css` | Portada: buscador, cifras, rutas por condición (hepatitis virales B y C, MASLD, alcohol, cirrosis, tumores y autoinmunes), novedades y proyecto |
+| `index.html` + `inicio.css` | Portada: buscador, cifras, rutas por condición (hepatitis virales B, C y D, MASLD, alcohol, cirrosis, tumores y autoinmunes), novedades y proyecto |
 | `guias.html` | Guías por tema (14 temas; Hepatitis virales, Cirrosis, Tumores, Autoinmunes y Embarazo y pediatría tienen subpestañas). Generada desde `datos/guias/` |
 | `calculadoras.html` + `calculadoras.js` | FIB-4, APRI, NFS, Child-Pugh, MELD-Na, MELD 3.0, ALBI, AUDIT-C, Maddrey, Lille, factor R y enlaces a otras calculadoras oficiales (una a la vez). Avisan si un valor parece estar en otra unidad |
 | `medicamentos.html` | INVIMA, PBS, MIPRES y principios activos por condición |

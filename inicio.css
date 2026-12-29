@@ -144,6 +144,7 @@
 
 .intro .beta { font-size: 13.5px; color: var(--muted); margin: 26px 0 0; }
 
-/* Subpestañas dentro de una ruta (hepatitis virales: B y C) */
+/* Subpestañas dentro de una ruta (hepatitis virales: B, C y D) */
 .routes .rsub { margin: -8px auto 18px; }
-@media (max-width: 640px) { .routes .rsub { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Una ruta común puede llevar fuentes de cada país; en Colombia se ocultan las de Perú y Paraguay (en sus portadas, incluir.js quita las de los demás). */
+.home .routes .src.pe, .home .routes .src.py { display: none; }
