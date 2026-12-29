@@ -39,4 +39,5 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 - Guías: nunca en los `.html`. Las comunes (latinoamericanas, internacionales, salud pública) en `datos/guias/comun.json`; las nacionales en `co.json`, `pe.json` o `py.json`. Después correr `python3 herramientas/generar_guias.py` e incluir en la pull request los `.html` e `indice-guias.js` que cambie. Un cambio en `comun.json` llega a los tres países a la vez.
 - Calculadoras, webinars, cursos, material para pacientes y seguridad de medicamentos: en las páginas de Colombia; Perú y Paraguay las cargan con `incluir.js`.
 - Entradas del buscador que no son guías: las comunes en `indice-comun.js`; las propias de cada país en `window.BUSCADOR_LOCAL` de su portada.
+- Rutas de la portada: MASLD, alcohol, cirrosis, tumores y autoinmunes se editan en `index.html` (Colombia) y llegan a Perú y Paraguay; las fuentes colombianas (`src co`) no se copian. Las rutas de hepatitis B y C son de cada país (Perú: NTS 146 y EsSalud; Paraguay: MSPBS 2026).
 - Portadas, medicamentos y novedades: en la carpeta de cada país.

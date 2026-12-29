@@ -1,4 +1,4 @@
-// Mini calculadoras de las rutas (APRI, Child-Pugh y Maddrey). Usan apri(), childPugh(), maddrey(), fmt(), fmtCut() y revisarUnidades() de calculadoras.js.
+// Mini calculadoras de las rutas (APRI, ALBI, Child-Pugh y Maddrey). Usan apri(), childPugh(), maddrey(), fmt(), fmtCut() y revisarUnidades() de calculadoras.js.
 {
   const num = (f, n) => { const v = f.elements[n].value; return v === '' ? NaN : parseFloat(String(v).replace(',', '.')); };
   const ok = (a) => a.every((x) => isFinite(x) && x > 0);
@@ -17,6 +17,18 @@
       if (!revisarUnidades(f) || !ok([s, u, p])) { out.textContent = '—'; mark.hidden = true; return; }
       const v = apri(s, u, p);
       out.textContent = fmt(v, 2); mark.hidden = false; mark.style.left = pos(v, max) + '%';
+    };
+    f.addEventListener('input', run); f.addEventListener('submit', (e) => e.preventDefault()); run();
+  });
+
+  document.querySelectorAll('form[data-mini="albi"]').forEach((f) => {
+    const out = f.querySelector('.qn'), segs = f.querySelectorAll('.cpbar i');
+    const run = () => {
+      const b = num(f, 'bili'), a = num(f, 'alb');
+      if (!revisarUnidades(f) || !ok([b, a])) { out.textContent = '—'; segs.forEach((x) => x.classList.remove('on')); return; }
+      const r = albi(b, a);
+      out.textContent = fmtCut(r.score, 2, [-2.6, -1.39]);
+      segs.forEach((x) => x.classList.toggle('on', x.dataset.c === String(r.grado)));
     };
     f.addEventListener('input', run); f.addEventListener('submit', (e) => e.preventDefault()); run();
   });

@@ -143,3 +143,7 @@
 @media (max-width: 560px) { .ncards { grid-template-columns: minmax(0, 1fr); } }
 
 .intro .beta { font-size: 13.5px; color: var(--muted); margin: 26px 0 0; }
+
+/* Subpestañas dentro de una ruta (hepatitis virales: B y C) */
+.routes .rsub { margin: -8px auto 18px; }
+@media (max-width: 640px) { .routes .rsub { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

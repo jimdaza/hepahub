@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../inicio.css">
 </head>
-<body>
+<body data-despues="../tabs.js ../fib4-rapido.js ../mini.js">
 
 <header class="site has-country">
   <div class="wrap bar">
@@ -104,12 +104,42 @@
   </div>
 </section>
 
-<!-- Ruta -->
+<!-- Rutas: hepatitis B y C son de este país; MASLD, alcohol, cirrosis, tumores y autoinmunes vienen de la portada de Colombia, sin sus fuentes colombianas -->
 <section class="band routes">
   <div class="wrap">
-    <h2>Hepatitis C en el Perú</h2>
-    <p class="lead">Los pasos clave de la guía de EsSalud y de la cobertura del MINSA, con la fuente de cada uno.</p>
-    <article class="rpanel">
+    <h2>Rutas por condición</h2>
+    <p class="lead">Los pasos clave de las guías, con la fuente de cada recomendación. Donde hay norma nacional, la ruta la sigue.</p>
+    <nav class="rtabs" aria-label="Condiciones"><a href="#ruta-hepatitis-virales" data-tab="ruta-hepatitis-virales">Hepatitis virales</a><a href="#ruta-masld" data-tab="ruta-masld">MASLD</a><a href="#ruta-alcohol" data-tab="ruta-alcohol">Alcohol</a><a href="#ruta-cirrosis" data-tab="ruta-cirrosis">Cirrosis</a><a href="#ruta-tumores" data-tab="ruta-tumores">Tumores</a><a href="#ruta-autoinmunes" data-tab="ruta-autoinmunes">Autoinmunes</a></nav>
+      <div class="rgroup" data-panel="ruta-hepatitis-virales">
+        <nav class="subtabs rsub" aria-label="Hepatitis virales"><a href="#ruta-hepatitis-b" data-subtab="ruta-hepatitis-b">Hepatitis B</a><a href="#ruta-hepatitis-c" data-subtab="ruta-hepatitis-c">Hepatitis C</a></nav>
+      <article class="rpanel" data-sub="ruta-hepatitis-b" data-principal>
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>Confirmar y evaluar</h3><p>HBsAg con anti-HBc total y sin IgM anti-HBc, o HBsAg por más de 6 meses, confirma la infección crónica. Completar con HBeAg, carga viral, ALT, serología de hepatitis D y una prueba no invasiva de fibrosis.</p><div class="srcs"><a class="src pe" href="https://www.gob.pe/institucion/minsa/normas-legales/235349-1330-2018-minsa" target="_blank" rel="noopener">MINSA, NTS 146 (2018)</a></div></div></li>
+          <li><span class="num">2</span><div><h3>Evaluar la fibrosis</h3><p>APRI o elastografía de transición, según disponibilidad. APRI mayor de 2 o más de 12 kPa indican cirrosis; APRI entre 1,5 y 2, fibrosis significativa. La OMS (2024) bajó los umbrales a 0,5 y 1.</p><div class="srcs"><a class="src pe" href="https://www.gob.pe/institucion/minsa/normas-legales/235349-1330-2018-minsa" target="_blank" rel="noopener">MINSA, NTS 146 (2018)</a><a class="src" href="https://www.who.int/publications/i/item/9789240090903" target="_blank" rel="noopener">OMS 2024</a></div></div></li>
+          <li><span class="num">3</span><div><h3>A quién tratar</h3><p>Toda cirrosis, sin importar ALT, HBeAg ni carga viral. Sin cirrosis: carga viral mayor de 2.000 UI/mL con ALT de 2 o más veces el límite normal, o persistentemente alterada. Desde los 30 años, también con HBeAg positivo y carga mayor de 2.000 UI/mL aunque la ALT sea normal.</p><div class="srcs"><a class="src pe" href="https://www.gob.pe/institucion/minsa/normas-legales/235349-1330-2018-minsa" target="_blank" rel="noopener">MINSA, NTS 146 (2018)</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Con qué tratar y vigilar</h3><p>Tenofovir disoproxil 300 mg al día de primera elección; entecavir si el filtrado es menor de 50 mL/min, hay osteoporosis o enfermedad hematológica. Ecografía y alfafetoproteína cada 6 meses con cirrosis o antecedente familiar de carcinoma hepatocelular.</p><div class="srcs"><a class="src pe" href="https://www.gob.pe/institucion/minsa/normas-legales/235349-1330-2018-minsa" target="_blank" rel="noopener">MINSA, NTS 146 (2018)</a></div></div></li>
+          <li><span class="num">5</span><div><h3>Embarazo</h3><p>Tamizaje en la primera atención prenatal y en el tercer trimestre. Con HBeAg positivo y carga mayor de 200.000 UI/mL, o daño hepático, tenofovir desde la semana 24 hasta 4 meses después del parto. El recién nacido recibe vacuna e inmunoglobulina en las primeras 12 horas.</p><div class="srcs"><a class="src pe" href="https://www.gob.pe/institucion/minsa/normas-legales/235349-1330-2018-minsa" target="_blank" rel="noopener">MINSA, NTS 146 (2018)</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>APRI</h3>
+          <form data-mini="apri" data-ticks='[{"v": 1.5, "l": "1,5"}, {"v": 2, "l": "2"}]' autocomplete="off">
+            <div class="qf">
+              <label for="peb-ast">AST<span class="in"><input id="peb-ast" name="ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
+              <label for="peb-uln">LSN de AST<span class="in"><input id="peb-uln" name="uln" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="u">U/L</span></span></label>
+              <label for="peb-plt">Plaquetas<span class="in"><input id="peb-plt" name="plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="scale" aria-hidden="true"><div class="bar plain"><b hidden></b></div><div class="ticks"></div></div>
+            </div>
+            <p class="qnote">Según la NTS 146 (2018): de 1,5 a 2, fibrosis significativa; más de 2, cirrosis. La OMS (2024) usa 0,5 y 1. LSN: límite superior normal.</p>
+          </form>
+        </div>
+        <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-b">Guías de hepatitis B</a><a href="medicamentos.html">Medicamentos</a></div>
+        </aside>
+      </article>
+    <article class="rpanel" data-sub="ruta-hepatitis-c">
       <ol class="rsteps">
         <li><span class="num">1</span><div><h3>APRI o FIB-4 primero</h3><p>Para estadificar la fibrosis, APRI o FIB-4 son las pruebas de primera elección (recomendación fuerte, certeza baja).</p><div class="srcs"><a class="src pe" href="https://ietsi.essalud.gob.pe/wp-content/uploads/2019/12/GPC-HVC-Version-corta.pdf" target="_blank" rel="noopener">EsSalud 2019</a></div></div></li>
         <li><span class="num">2</span><div><h3>Elastografía si hay dudas</h3><p>Si el resultado es dudoso o una condición clínica puede alterarlo, se sugiere elastografía hepática.</p><div class="srcs"><a class="src pe" href="https://ietsi.essalud.gob.pe/wp-content/uploads/2019/12/GPC-HVC-Version-corta.pdf" target="_blank" rel="noopener">EsSalud 2019</a></div></div></li>
@@ -135,6 +165,9 @@
         <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-c">Guías de hepatitis C</a><a href="medicamentos.html">Medicamentos</a></div>
       </aside>
     </article>
+      </div>
+      <div data-incluir="../index.html" data-sel='[data-panel="ruta-masld"], [data-panel="ruta-alcohol"], [data-panel="ruta-cirrosis"], [data-panel="ruta-tumores"], [data-panel="ruta-autoinmunes"]' data-quitar=".src.co" data-local data-reemplazar><p class="scope"><a href="../index.html#ruta-masld">Ver las demás rutas</a></p></div>
+    <p class="rnote">Resumen orientativo de las guías citadas. No reemplaza el juicio clínico. Las fuentes peruanas están marcadas en verde.</p>
   </div>
 </section>
 
@@ -174,6 +207,6 @@
 <script>window.BUSCADOR_LOCAL = [["Medicamentos y PNUME", "Medicamentos", "medicamentos.html", "pnume petitorio digemid lista complementaria rm 929 tenofovir sofosbuvir daclatasvir"], ["Evaluaciones de tecnologías (IETSI)", "Medicamentos", "medicamentos.html#evaluaciones", "dictamen ietsi essalud terlipresina atezolizumab sorafenib rifaximina sofosbuvir"], ["Congreso Nacional de Hepatología", "APEH ↗", "https://apeh.com.pe/x-congreso-nacional-de-hepatologia/", "congreso apeh eventos curso monotematico"], ["APEH", "Sociedad científica ↗", "https://apeh.com.pe/", "asociacion peruana estudio higado sociedad hepatologos"]];</script>
 <script src="../buscador.js"></script>
 <script src="../calculadoras.js"></script>
-<script src="../mini.js"></script>
+<script src="../incluir.js"></script>
 </body>
 </html>

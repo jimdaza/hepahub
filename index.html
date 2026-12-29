@@ -112,7 +112,64 @@
   <div class="wrap">
     <h2>Rutas por condición</h2>
     <p class="lead">Los pasos clave de las guías, con la fuente de cada recomendación.</p>
-    <nav class="rtabs" aria-label="Condiciones"><a href="#ruta-masld" data-tab="ruta-masld">MASLD</a><a href="#ruta-alcohol" data-tab="ruta-alcohol">Alcohol</a><a href="#ruta-hepatitis-b" data-tab="ruta-hepatitis-b">Hepatitis B</a><a href="#ruta-hepatitis-c" data-tab="ruta-hepatitis-c">Hepatitis C</a><a href="#ruta-cirrosis" data-tab="ruta-cirrosis">Cirrosis</a></nav>
+    <nav class="rtabs" aria-label="Condiciones"><a href="#ruta-hepatitis-virales" data-tab="ruta-hepatitis-virales">Hepatitis virales</a><a href="#ruta-masld" data-tab="ruta-masld">MASLD</a><a href="#ruta-alcohol" data-tab="ruta-alcohol">Alcohol</a><a href="#ruta-cirrosis" data-tab="ruta-cirrosis">Cirrosis</a><a href="#ruta-tumores" data-tab="ruta-tumores">Tumores</a><a href="#ruta-autoinmunes" data-tab="ruta-autoinmunes">Autoinmunes</a></nav>
+      <div class="rgroup" data-panel="ruta-hepatitis-virales">
+        <nav class="subtabs rsub" aria-label="Hepatitis virales"><a href="#ruta-hepatitis-b" data-subtab="ruta-hepatitis-b">Hepatitis B</a><a href="#ruta-hepatitis-c" data-subtab="ruta-hepatitis-c">Hepatitis C</a></nav>
+      <article class="rpanel" data-sub="ruta-hepatitis-b" data-principal>
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>Evaluación inicial</h3><p>HBsAg positivo: HBeAg, ADN-VHB, ALT y plaquetas; además pruebas para VIH, hepatitis C y hepatitis delta.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a></div></div></li>
+          <li><span class="num">2</span><div><h3>Evaluar fibrosis</h3><p>Elastografía o FibroTest. Con recursos limitados: APRI mayor de 2 sugiere cirrosis en adultos (la OMS bajó el umbral a 1,0 en 2024); también FIB-4.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a><a class="src" href="https://www.who.int/publications/i/item/9789240090903" target="_blank" rel="noopener">OMS 2024</a></div></div></li>
+          <li><span class="num">3</span><div><h3>¿A quién tratar?</h3><p>Colombia (2016): toda cirrosis, y sin cirrosis con ALT persistentemente elevada y ADN-VHB mayor de 20.000 UI/mL. EASL (2025) amplía: ADN mayor de 2.000 UI/mL con ALT elevada o fibrosis significativa, y cirrosis con ADN detectable.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a><a class="src" href="https://doi.org/10.1016/j.jhep.2025.03.018" target="_blank" rel="noopener">EASL 2025</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Tratamiento y vigilancia</h3><p>Entecavir o tenofovir de primera línea. Ecografía y alfafetoproteína cada 6 meses en cirrosis, antecedente familiar de CHC o mayores de 40 años con ADN mayor de 2.000 UI/mL.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>APRI</h3>
+          <form data-mini="apri" data-ticks='[{"v": 1, "l": "1,0"}, {"v": 2, "l": "2"}]' autocomplete="off">
+            <div class="qf">
+              <label for="apb-ast">AST<span class="in"><input id="apb-ast" name="ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
+              <label for="apb-uln">LSN de AST<span class="in"><input id="apb-uln" name="uln" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="u">U/L</span></span></label>
+              <label for="apb-plt">Plaquetas<span class="in"><input id="apb-plt" name="plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="scale" aria-hidden="true"><div class="bar plain"><b hidden></b></div><div class="ticks"></div></div>
+            </div>
+            <p class="qnote">Umbral de cirrosis en adultos: 2 según la guía colombiana (2016); 1,0 según la OMS (2024). LSN: límite superior normal.</p>
+          </form>
+        </div>
+
+        <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-b">Guías de hepatitis B</a><a href="medicamentos.html">Medicamentos</a></div>
+        </aside>
+      </article>
+      <article class="rpanel" data-sub="ruta-hepatitis-c">
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>Tamizaje</h3><p>Anti-VHC en personas con factores de riesgo (uso de drogas inyectadas, hemodiálisis, VIH o hepatitis B, entre otros) y en nacidos entre 1945 y 1965.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>
+          <li><span class="num">2</span><div><h3>Confirmar viremia</h3><p>Si el anti-VHC es reactivo, ARN-VHC cuantitativo: un resultado positivo confirma la infección crónica.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>
+          <li><span class="num">3</span><div><h3>Evaluar fibrosis</h3><p>Elastografía o FibroTest; si no hay disponibilidad, APRI o FIB-4, para identificar cirrosis antes de tratar.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Tratar y confirmar curación</h3><p>Sin cirrosis ni tratamiento previo: sofosbuvir/velpatasvir 12 semanas o glecaprevir/pibrentasvir 8 semanas. Curación: ARN indetectable 12 semanas después de terminar. Con cirrosis, control cada 6 meses aun curado.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a><a class="src co" href="https://www.minsalud.gov.co/Normatividad_Nuevo/Resolucion%20No%20453%20de%202026.pdf" target="_blank" rel="noopener">Resolución 453 de 2026</a><a class="src" href="https://doi.org/10.1016/j.jhep.2020.08.018" target="_blank" rel="noopener">EASL 2020</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>APRI</h3>
+          <form data-mini="apri" data-ticks='[]' autocomplete="off">
+            <div class="qf">
+              <label for="apc-ast">AST<span class="in"><input id="apc-ast" name="ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
+              <label for="apc-uln">LSN de AST<span class="in"><input id="apc-uln" name="uln" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="u">U/L</span></span></label>
+              <label for="apc-plt">Plaquetas<span class="in"><input id="apc-plt" name="plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="scale" aria-hidden="true"><div class="bar plain"><b hidden></b></div><div class="ticks"></div></div>
+            </div>
+            <p class="qnote">La vía clínica de MinSalud (2018) incluye APRI y FIB-4 cuando no hay elastografía, sin fijar puntos de corte. LSN: límite superior normal.</p>
+          </form>
+        </div>
+
+        <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-c">Guías de hepatitis C</a><a href="medicamentos.html">Medicamentos</a></div>
+        </aside>
+      </article>
+      </div>
       <article class="rpanel" data-panel="ruta-masld">
         <ol class="rsteps">
           <li><span class="num">1</span><div><h3>A quién evaluar</h3><p>Personas con factores de riesgo cardiometabólico, enzimas hepáticas alteradas o esteatosis en imagen; en especial con diabetes tipo 2 u obesidad.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2024.04.031" target="_blank" rel="noopener">EASL 2024</a><a class="src" href="https://doi.org/10.1097/HEP.0000000000000323" target="_blank" rel="noopener">AASLD 2023</a></div></div></li>
@@ -169,60 +226,6 @@
         </aside>
       </article>
 
-      <article class="rpanel" data-panel="ruta-hepatitis-b">
-        <ol class="rsteps">
-          <li><span class="num">1</span><div><h3>Evaluación inicial</h3><p>HBsAg positivo: HBeAg, ADN-VHB, ALT y plaquetas; además pruebas para VIH, hepatitis C y hepatitis delta.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a></div></div></li>
-          <li><span class="num">2</span><div><h3>Evaluar fibrosis</h3><p>Elastografía o FibroTest. Con recursos limitados: APRI mayor de 2 sugiere cirrosis en adultos (la OMS bajó el umbral a 1,0 en 2024); también FIB-4.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a><a class="src" href="https://www.who.int/publications/i/item/9789240090903" target="_blank" rel="noopener">OMS 2024</a></div></div></li>
-          <li><span class="num">3</span><div><h3>¿A quién tratar?</h3><p>Colombia (2016): toda cirrosis, y sin cirrosis con ALT persistentemente elevada y ADN-VHB mayor de 20.000 UI/mL. EASL (2025) amplía: ADN mayor de 2.000 UI/mL con ALT elevada o fibrosis significativa, y cirrosis con ADN detectable.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a><a class="src" href="https://doi.org/10.1016/j.jhep.2025.03.018" target="_blank" rel="noopener">EASL 2025</a></div></div></li>
-          <li><span class="num">4</span><div><h3>Tratamiento y vigilancia</h3><p>Entecavir o tenofovir de primera línea. Ecografía y alfafetoproteína cada 6 meses en cirrosis, antecedente familiar de CHC o mayores de 40 años con ADN mayor de 2.000 UI/mL.</p><div class="srcs"><a class="src co" href="https://www.hepb.org/assets/Uploads/GPC-Hep-B.pdf" target="_blank" rel="noopener">MinSalud-IETS 2016</a></div></div></li>
-        </ol>
-        <aside>
-        <div class="quick">
-          <h3>APRI</h3>
-          <form data-mini="apri" data-ticks='[{"v": 1, "l": "1,0"}, {"v": 2, "l": "2"}]' autocomplete="off">
-            <div class="qf">
-              <label for="apb-ast">AST<span class="in"><input id="apb-ast" name="ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
-              <label for="apb-uln">LSN de AST<span class="in"><input id="apb-uln" name="uln" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="u">U/L</span></span></label>
-              <label for="apb-plt">Plaquetas<span class="in"><input id="apb-plt" name="plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
-            </div>
-            <div class="qout" aria-live="polite">
-              <span class="qn">—</span>
-              <div class="scale" aria-hidden="true"><div class="bar plain"><b hidden></b></div><div class="ticks"></div></div>
-            </div>
-            <p class="qnote">Umbral de cirrosis en adultos: 2 según la guía colombiana (2016); 1,0 según la OMS (2024). LSN: límite superior normal.</p>
-          </form>
-        </div>
-
-        <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-b">Guías de hepatitis B</a><a href="medicamentos.html">Medicamentos</a></div>
-        </aside>
-      </article>
-      <article class="rpanel" data-panel="ruta-hepatitis-c">
-        <ol class="rsteps">
-          <li><span class="num">1</span><div><h3>Tamizaje</h3><p>Anti-VHC en personas con factores de riesgo (uso de drogas inyectadas, hemodiálisis, VIH o hepatitis B, entre otros) y en nacidos entre 1945 y 1965.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>
-          <li><span class="num">2</span><div><h3>Confirmar viremia</h3><p>Si el anti-VHC es reactivo, ARN-VHC cuantitativo: un resultado positivo confirma la infección crónica.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>
-          <li><span class="num">3</span><div><h3>Evaluar fibrosis</h3><p>Elastografía o FibroTest; si no hay disponibilidad, APRI o FIB-4, para identificar cirrosis antes de tratar.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a></div></div></li>
-          <li><span class="num">4</span><div><h3>Tratar y confirmar curación</h3><p>Sin cirrosis ni tratamiento previo: sofosbuvir/velpatasvir 12 semanas o glecaprevir/pibrentasvir 8 semanas. Curación: ARN indetectable 12 semanas después de terminar. Con cirrosis, control cada 6 meses aun curado.</p><div class="srcs"><a class="src co" href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/MET/via-clinica-tratamiento-hepatitisc.pdf" target="_blank" rel="noopener">MinSalud 2018</a><a class="src co" href="https://www.minsalud.gov.co/Normatividad_Nuevo/Resolucion%20No%20453%20de%202026.pdf" target="_blank" rel="noopener">Resolución 453 de 2026</a><a class="src" href="https://doi.org/10.1016/j.jhep.2020.08.018" target="_blank" rel="noopener">EASL 2020</a></div></div></li>
-        </ol>
-        <aside>
-        <div class="quick">
-          <h3>APRI</h3>
-          <form data-mini="apri" data-ticks='[]' autocomplete="off">
-            <div class="qf">
-              <label for="apc-ast">AST<span class="in"><input id="apc-ast" name="ast" type="number" inputmode="decimal" min="0" step="any"><span class="u">U/L</span></span></label>
-              <label for="apc-uln">LSN de AST<span class="in"><input id="apc-uln" name="uln" type="number" inputmode="decimal" min="0" step="any" value="40"><span class="u">U/L</span></span></label>
-              <label for="apc-plt">Plaquetas<span class="in"><input id="apc-plt" name="plt" type="number" inputmode="decimal" min="0" step="any"><span class="u">×10³/µL</span></span></label>
-            </div>
-            <div class="qout" aria-live="polite">
-              <span class="qn">—</span>
-              <div class="scale" aria-hidden="true"><div class="bar plain"><b hidden></b></div><div class="ticks"></div></div>
-            </div>
-            <p class="qnote">La vía clínica de MinSalud (2018) incluye APRI y FIB-4 cuando no hay elastografía, sin fijar puntos de corte. LSN: límite superior normal.</p>
-          </form>
-        </div>
-
-        <div class="tools"><a href="calculadoras.html#apri">APRI</a><a href="calculadoras.html#fib-4">FIB-4</a><a href="guias.html#hepatitis-c">Guías de hepatitis C</a><a href="medicamentos.html">Medicamentos</a></div>
-        </aside>
-      </article>
       <article class="rpanel" data-panel="ruta-cirrosis">
         <ol class="rsteps">
           <li><span class="num">1</span><div><h3>Estadificar</h3><p>Child-Pugh y MELD son las escalas de gravedad más usadas.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2021.12.022" target="_blank" rel="noopener">Baveno VII 2022</a></div></div></li>
@@ -249,6 +252,48 @@
         </div>
 
         <div class="tools"><a href="calculadoras.html#child-pugh">Child-Pugh</a><a href="calculadoras.html#meld-na">MELD-Na</a><a href="calculadoras.html#meld-3">MELD 3.0</a><a href="guias.html#cirrosis">Guías de cirrosis</a></div>
+        </aside>
+      </article>
+      <article class="rpanel" data-panel="ruta-tumores">
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>Vigilancia</h3><p>Ecografía con alfafetoproteína cada 6 meses en personas con cirrosis y en otros grupos de riesgo, como algunas personas con hepatitis B.</p><div class="srcs"><a class="src" href="https://doi.org/10.1097/HEP.0000000000000466" target="_blank" rel="noopener">AASLD 2023</a><a class="src" href="https://doi.org/10.1016/j.jhep.2024.08.028" target="_blank" rel="noopener">EASL 2025</a></div></div></li>
+          <li><span class="num">2</span><div><h3>Diagnóstico</h3><p>Nódulo de 1 cm o más, o alfafetoproteína elevada: TC multifásica o RM con contraste. En personas en riesgo, el realce arterial con lavado posterior confirma el carcinoma hepatocelular sin biopsia.</p><div class="srcs"><a class="src" href="https://doi.org/10.1097/HEP.0000000000000466" target="_blank" rel="noopener">AASLD 2023</a></div></div></li>
+          <li><span class="num">3</span><div><h3>Estadificar</h3><p>Con el sistema BCLC, que combina la extensión del tumor, la función hepática y el estado funcional (ECOG).</p><div class="srcs"><a class="src" href="https://doi.org/10.1097/HEP.0000000000000466" target="_blank" rel="noopener">AASLD 2023</a><a class="src" href="https://doi.org/10.1016/j.jhep.2024.08.028" target="_blank" rel="noopener">EASL 2025</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Tratar según el estadio</h3><p>En comité multidisciplinario. Estadios tempranos: resección, ablación o trasplante. Intermedio: quimioembolización (TACE). Avanzado: inmunoterapia combinada de primera línea, atezolizumab con bevacizumab o durvalumab con tremelimumab.</p><div class="srcs"><a class="src" href="https://doi.org/10.1097/HEP.0000000000000466" target="_blank" rel="noopener">AASLD 2023</a><a class="src" href="https://doi.org/10.1016/j.jhep.2024.08.028" target="_blank" rel="noopener">EASL 2025</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>ALBI</h3>
+          <form data-mini="albi" autocomplete="off">
+            <div class="qf">
+              <label for="alq-bili">Bilirrubina<span class="in"><input id="alq-bili" name="bili" type="number" inputmode="decimal" min="0" step="any"><span class="u">mg/dL</span></span></label>
+              <label for="alq-alb">Albúmina<span class="in"><input id="alq-alb" name="alb" type="number" inputmode="decimal" min="0" step="any"><span class="u">g/dL</span></span></label>
+            </div>
+            <div class="qout" aria-live="polite">
+              <span class="qn">—</span>
+              <div class="cpbar" aria-hidden="true"><i data-c="1">Grado 1</i><i data-c="2">Grado 2</i><i data-c="3">Grado 3</i></div>
+            </div>
+            <p class="qnote">Función hepática en personas con carcinoma hepatocelular (Johnson et al., 2015).</p>
+          </form>
+        </div>
+
+        <div class="tools"><a href="calculadoras.html#albi">ALBI</a><a href="calculadoras.html#child-pugh">Child-Pugh</a><a href="calculadoras.html#meld-na">MELD-Na</a><a href="guias.html#chc">Guías de tumores</a><a href="medicamentos.html">Medicamentos</a></div>
+        </aside>
+      </article>
+      <article class="rpanel" data-panel="ruta-autoinmunes">
+        <ol class="rsteps">
+          <li><span class="num">1</span><div><h3>Estudiar según el patrón</h3><p>Transaminasas elevadas: hepatitis autoinmune (ANA, anti-músculo liso, anti-LKM1, IgG y biopsia). Fosfatasa alcalina elevada: colangitis biliar primaria (antimitocondriales y, si son negativos, ANA específicos) o colangitis esclerosante (colangiorresonancia).</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2025.03.017" target="_blank" rel="noopener">EASL 2025</a><a class="src" href="https://doi.org/10.1053/j.gastro.2026.08.025" target="_blank" rel="noopener">AGA–AASLD 2026</a><a class="src" href="https://doi.org/10.1016/j.jhep.2022.05.011" target="_blank" rel="noopener">EASL 2022</a></div></div></li>
+          <li><span class="num">2</span><div><h3>Hepatitis autoinmune</h3><p>Inducción con corticoide (prednisolona, o budesonida si no hay cirrosis) y azatioprina para mantener la remisión. Meta: transaminasas e IgG normales.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2025.03.017" target="_blank" rel="noopener">EASL 2025</a><a class="src" href="https://doi.org/10.1002/hep.31065" target="_blank" rel="noopener">AASLD 2020</a></div></div></li>
+          <li><span class="num">3</span><div><h3>Colangitis biliar primaria</h3><p>Ácido ursodesoxicólico 13 a 15 mg/kg al día, de por vida; evaluar la respuesta al año. Si es insuficiente o no se tolera, agonistas PPAR (elafibranor o seladelpar). La elastografía ayuda a estimar el pronóstico.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2017.03.022" target="_blank" rel="noopener">EASL 2017</a><a class="src" href="https://doi.org/10.1053/j.gastro.2026.08.025" target="_blank" rel="noopener">AGA–AASLD 2026</a></div></div></li>
+          <li><span class="num">4</span><div><h3>Colangitis esclerosante primaria</h3><p>Colonoscopia al diagnóstico, por su asociación con la enfermedad inflamatoria intestinal, y seguimiento con imágenes para detectar a tiempo el colangiocarcinoma y los pólipos de la vesícula.</p><div class="srcs"><a class="src" href="https://doi.org/10.1016/j.jhep.2022.05.011" target="_blank" rel="noopener">EASL 2022</a></div></div></li>
+        </ol>
+        <aside>
+        <div class="quick">
+          <h3>Antes de remitir</h3>
+          <p class="qnote">Transaminasas, fosfatasa alcalina, GGT, bilirrubina, IgG y autoanticuerpos, además de ecografía, orientan el estudio. En la colangitis biliar primaria, el riesgo a largo plazo se calcula con el puntaje UK-PBC.</p>
+        </div>
+
+        <div class="tools"><a href="calculadoras.html#otras-calc">UK-PBC</a><a href="guias.html#hai">Guías de autoinmunes</a><a href="medicamentos.html">Medicamentos</a></div>
         </aside>
       </article>
     <p class="rnote">Resumen orientativo de las guías citadas, en revisión por el comité científico. No reemplaza el juicio clínico. Las fuentes colombianas están marcadas en verde.</p>

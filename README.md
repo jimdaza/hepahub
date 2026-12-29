@@ -13,7 +13,8 @@ Una base común y una base por país:
 | Calculadoras | `calculadoras.html` + `calculadoras.js` | `pe/` y `py/` las cargan con `incluir.js` (Perú agrega notas propias) |
 | Webinars, cursos, material para pacientes, seguridad de medicamentos | `educacion.html`, `medicamentos.html` | `pe/` y `py/` los cargan con `incluir.js` |
 | Entradas comunes del buscador (calculadoras, educación, seguridad) | `indice-comun.js` | Las tres portadas |
-| Portada, medicamentos y novedades de cada país | `index.html`, `pe/index.html`, `py/index.html`, etc. | Solo ese país |
+| Rutas de la portada: MASLD, alcohol, cirrosis, tumores y autoinmunes | `index.html` (Colombia) | `pe/` y `py/` las cargan con `incluir.js`, sin las fuentes colombianas (`data-quitar=".src.co"`) |
+| Rutas de hepatitis B y C, cifras, medicamentos y novedades de cada país | `index.html`, `pe/index.html`, `py/index.html`, etc. | Solo ese país |
 
 Las páginas de guías y los archivos `indice-guias.js` se generan:
 
@@ -28,7 +29,7 @@ El generador escribe entre las marcas `<!-- GUIAS:INICIO … -->` y `<!-- GUIAS:
 
 | Archivo | Contenido |
 |---|---|
-| `index.html` + `inicio.css` | Portada: buscador, cifras, rutas por condición, novedades y proyecto |
+| `index.html` + `inicio.css` | Portada: buscador, cifras, rutas por condición (hepatitis virales B y C, MASLD, alcohol, cirrosis, tumores y autoinmunes), novedades y proyecto |
 | `guias.html` | Guías por tema (14 temas; Hepatitis virales, Cirrosis, Tumores, Autoinmunes y Embarazo y pediatría tienen subpestañas). Generada desde `datos/guias/` |
 | `calculadoras.html` + `calculadoras.js` | FIB-4, APRI, NFS, Child-Pugh, MELD-Na, MELD 3.0, ALBI, AUDIT-C, Maddrey, Lille, factor R y enlaces a otras calculadoras oficiales (una a la vez). Avisan si un valor parece estar en otra unidad |
 | `medicamentos.html` | INVIMA, PBS, MIPRES y principios activos por condición |
