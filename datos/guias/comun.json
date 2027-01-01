@@ -78,6 +78,16 @@
         "titulo": "Guía de hepatitis B: actualización 2026",
         "fuente": "APASL · Hepatol Int 2026",
         "doi": "10.1007/s12072-026-11108-1"
+       },
+       {
+        "titulo": "Tamizaje y pruebas de hepatitis B",
+        "fuente": "CDC · MMWR 2023",
+        "doi": "10.15585/mmwr.rr7201a1"
+       },
+       {
+        "titulo": "Diagnóstico y tratamiento de las hepatitis B y delta: documento de consenso (en español)",
+        "fuente": "AEEH · Gastroenterol Hepatol 2026",
+        "doi": "10.1016/j.gastrohep.2026.502717"
        }
       ],
       "Salud pública (OPS/OMS)": [
@@ -136,6 +146,11 @@
         "titulo": "Manual consolidado de hepatitis B y C, incluida la hepatitis D",
         "fuente": "OMS · 2026",
         "url": "https://www.who.int/publications/i/item/9789240119529"
+       },
+       {
+        "titulo": "Hepatitis C en la enfermedad renal crónica: resumen de la guía KDIGO 2022",
+        "fuente": "KDIGO · Ann Intern Med 2023",
+        "doi": "10.7326/M23-2391"
        }
       ],
       "Salud pública (OPS/OMS)": [
@@ -180,6 +195,11 @@
         "titulo": "A quién y cómo hacer la prueba de hepatitis D (capítulos 12–14)",
         "fuente": "OMS · 2024",
         "url": "https://www.who.int/publications/i/item/9789240090903"
+       },
+       {
+        "titulo": "Diagnóstico y tratamiento de las hepatitis B y delta: documento de consenso (en español)",
+        "fuente": "AEEH · Gastroenterol Hepatol 2026",
+        "doi": "10.1016/j.gastrohep.2026.502717"
        }
       ]
      }
@@ -260,9 +280,9 @@
       "doi": "10.1016/j.jhepr.2026.101798"
      },
      {
-      "titulo": "Ruta clínica multisociedad para el hígado graso",
-      "fuente": "AGA · Gastroenterology 2021",
-      "doi": "10.1053/j.gastro.2021.07.049"
+      "titulo": "Ruta clínica para la estratificación del riesgo y el manejo de la MASLD",
+      "fuente": "AGA · Gastroenterology 2026",
+      "doi": "10.1053/j.gastro.2026.01.047"
      },
      {
       "titulo": "Hígado graso en atención primaria y endocrinología",
@@ -283,6 +303,11 @@
       "titulo": "Pruebas no invasivas para evaluar la gravedad y el pronóstico",
       "fuente": "EASL · J Hepatol 2021",
       "doi": "10.1016/j.jhep.2021.05.025"
+     },
+     {
+      "titulo": "Manejo de la esteatosis hepática metabólica (en español)",
+      "fuente": "AEEH · Gastroenterol Hepatol 2025",
+      "doi": "10.1016/j.gastrohep.2025.502442"
      }
     ]
    }
@@ -385,6 +410,26 @@
         "titulo": "Hemorragia variceal aguda",
         "fuente": "APASL · Hepatol Int 2025",
         "doi": "10.1007/s12072-025-10894-4"
+       },
+       {
+        "titulo": "TIPS, embolización de várices y obliteración transvenosa retrógrada en la hemorragia variceal",
+        "fuente": "AASLD · Hepatology 2024",
+        "doi": "10.1097/HEP.0000000000000530"
+       },
+       {
+        "titulo": "Manejo de las várices esofágicas y gástricas en cirrosis",
+        "fuente": "ASGE · Gastrointest Endosc 2027",
+        "doi": "10.1016/j.gie.2026.07.026"
+       },
+       {
+        "titulo": "Hipertensión portal: diagnóstico y tratamiento (en español)",
+        "fuente": "AEEH y CIBERehd · Gastroenterol Hepatol 2025",
+        "doi": "10.1016/j.gastrohep.2024.502208"
+       },
+       {
+        "titulo": "Hipertensión portopulmonar",
+        "fuente": "ILTS · Liver Transpl 2026",
+        "doi": "10.1097/LVT.0000000000000600"
        }
       ]
      }
@@ -426,6 +471,11 @@
         "titulo": "Manejo de la ascitis en cirrosis",
         "fuente": "BSG · Gut 2021",
         "doi": "10.1136/gutjnl-2020-321790"
+       },
+       {
+        "titulo": "Manejo ambulatorio de la cirrosis, parte 2 de 3: cirrosis descompensada",
+        "fuente": "BSG · Frontline Gastroenterol 2023",
+        "doi": "10.1136/flgastro-2023-102431"
        }
       ]
      }
@@ -489,9 +539,9 @@
         "doi": "10.14309/ajg.0000000000001595"
        },
        {
-        "titulo": "ACLF: consenso actualizado",
-        "fuente": "APASL · Hepatol Int 2019",
-        "doi": "10.1007/s12072-019-09946-3"
+        "titulo": "ACLF: consenso de Kioto",
+        "fuente": "APASL · Hepatol Int 2025",
+        "doi": "10.1007/s12072-024-10773-4"
        },
        {
         "titulo": "Falla hepática aguda y ACLF en la UCI, parte 2",
@@ -584,6 +634,16 @@
         "titulo": "Manejo ambulatorio de la cirrosis, parte 1 de 3",
         "fuente": "BSG · Frontline Gastroenterol 2023",
         "doi": "10.1136/flgastro-2023-102430"
+       },
+       {
+        "titulo": "Manejo ambulatorio de la cirrosis, parte 2 de 3: cirrosis descompensada",
+        "fuente": "BSG · Frontline Gastroenterol 2023",
+        "doi": "10.1136/flgastro-2023-102431"
+       },
+       {
+        "titulo": "Manejo ambulatorio de la cirrosis, parte 3 de 3: situaciones especiales",
+        "fuente": "BSG · Frontline Gastroenterol 2023",
+        "doi": "10.1136/flgastro-2023-102432"
        }
       ]
      }
@@ -650,6 +710,26 @@
         "titulo": "Terapia sistémica del CHC avanzado",
         "fuente": "ASCO · J Clin Oncol 2024",
         "doi": "10.1200/JCO.23.02745"
+       },
+       {
+        "titulo": "Manejo del carcinoma hepatocelular en adultos",
+        "fuente": "BSG · Gut 2024",
+        "doi": "10.1136/gutjnl-2023-331695"
+       },
+       {
+        "titulo": "Vigilancia del CHC y de los quistes pancreáticos en adultos mayores",
+        "fuente": "AGA · Clin Gastroenterol Hepatol 2027",
+        "doi": "10.1016/j.cgh.2026.08.005"
+       },
+       {
+        "titulo": "Cánceres primarios de hígado poco frecuentes",
+        "fuente": "EASL · J Hepatol 2024",
+        "doi": "10.1016/j.jhep.2024.06.004"
+       },
+       {
+        "titulo": "Carcinoma fibrolamelar: diagnóstico y tratamiento",
+        "fuente": "Hepatology 2026",
+        "doi": "10.1097/HEP.0000000000001700"
        }
       ]
      }
@@ -691,6 +771,16 @@
         "titulo": "Cáncer de vías biliares avanzado: guía en actualización continua",
         "fuente": "ASCO · J Clin Oncol 2026",
         "doi": "10.1200/JCO-26-02462"
+       },
+       {
+        "titulo": "Cáncer de vías biliares: actualización interina",
+        "fuente": "ESMO · ESMO Open 2025",
+        "doi": "10.1016/j.esmoop.2024.104003"
+       },
+       {
+        "titulo": "Manejo endoscópico de las estenosis biliares",
+        "fuente": "ESGE · Endoscopy 2026",
+        "doi": "10.1055/a-2921-6492"
        }
       ]
      }
@@ -722,6 +812,11 @@
         "titulo": "Tratamiento de la equinococosis quística",
         "fuente": "OMS · 2025",
         "url": "https://www.who.int/publications/i/item/9789240110472"
+       },
+       {
+        "titulo": "Tratamiento médico de la poliquistosis hepática",
+        "fuente": "ERN RARE-LIVER · Liver Int 2026",
+        "doi": "10.1111/liv.70451"
        }
       ]
      }
@@ -787,6 +882,11 @@
         "titulo": "Variante CBP–HAI: diagnóstico y manejo",
         "fuente": "ERN RARE-LIVER e IAIHG · Hepatology 2026",
         "doi": "10.1097/HEP.0000000000001793"
+       },
+       {
+        "titulo": "Enfermedades colestásicas en adultos y niños (en español)",
+        "fuente": "AEEH y SEGHNP · Gastroenterol Hepatol 2026",
+        "doi": "10.1016/j.gastrohep.2025.502629"
        }
       ]
      }
@@ -808,6 +908,11 @@
         "titulo": "Colangitis esclerosante primaria y colangiocarcinoma",
         "fuente": "AASLD · Hepatology 2023",
         "doi": "10.1002/hep.32771"
+       },
+       {
+        "titulo": "Enfermedades colestásicas en adultos y niños (en español)",
+        "fuente": "AEEH y SEGHNP · Gastroenterol Hepatol 2026",
+        "doi": "10.1016/j.gastrohep.2025.502629"
        }
       ]
      }
@@ -1023,6 +1128,11 @@
       "titulo": "Telangiectasia hemorrágica hereditaria: segunda guía internacional",
       "fuente": "Ann Intern Med 2020",
       "doi": "10.7326/M20-1443"
+     },
+     {
+      "titulo": "Compromiso hepático en la circulación de tipo Fontan",
+      "fuente": "EASL–ERN · J Hepatol 2023",
+      "doi": "10.1016/j.jhep.2023.07.013"
      }
     ]
    }
@@ -1082,6 +1192,16 @@
       "titulo": "Porfiria aguda",
       "fuente": "International Porphyria Network · Lancet Haematol 2026",
       "doi": "10.1016/S2352-3026(26)00044-X"
+     },
+     {
+      "titulo": "Enfermedad hepatobiliar en la fibrosis quística",
+      "fuente": "Cystic Fibrosis Foundation · Hepatology 2024",
+      "doi": "10.1097/HEP.0000000000000646"
+     },
+     {
+      "titulo": "Compromiso hepático en la protoporfiria",
+      "fuente": "Hepatology 2024",
+      "doi": "10.1097/HEP.0000000000000546"
      }
     ]
    }
@@ -1123,6 +1243,16 @@
         "titulo": "Colestasis intrahepática del embarazo (Green-top n.º 43)",
         "fuente": "RCOG · BJOG 2022",
         "doi": "10.1111/1471-0528.17206"
+       },
+       {
+        "titulo": "Hepatitis B en el embarazo",
+        "fuente": "SMFM · Am J Obstet Gynecol 2024",
+        "doi": "10.1016/j.ajog.2023.12.023"
+       },
+       {
+        "titulo": "Hepatitis virales en el embarazo",
+        "fuente": "ACOG · Obstet Gynecol 2023",
+        "doi": "10.1097/AOG.0000000000005300"
        }
       ],
       "Salud pública (OPS/OMS)": [
@@ -1208,6 +1338,26 @@
         "titulo": "Hipertensión portal en niños: causas, diagnóstico y complicaciones (parte I)",
         "fuente": "ESPGHAN · J Pediatr Gastroenterol Nutr 2026",
         "doi": "10.1002/jpn3.70551"
+       },
+       {
+        "titulo": "Tratamiento de la hepatitis C en niños y adolescentes",
+        "fuente": "ESPGHAN · J Pediatr Gastroenterol Nutr 2024",
+        "doi": "10.1002/jpn3.12160"
+       },
+       {
+        "titulo": "Prueba de hepatitis C en lactantes y niños con exposición perinatal",
+        "fuente": "CDC · MMWR 2023",
+        "doi": "10.15585/mmwr.rr7204a1"
+       },
+       {
+        "titulo": "Hipertensión portal en niños: manejo (parte II)",
+        "fuente": "ESPGHAN · J Pediatr Gastroenterol Nutr 2026",
+        "doi": "10.1002/jpn3.70550"
+       },
+       {
+        "titulo": "Diagnóstico del lactante con colestasis",
+        "fuente": "FISPGHAN · J Pediatr Gastroenterol Nutr 2025",
+        "doi": "10.1002/jpn3.70207"
        }
       ]
      }
@@ -1268,6 +1418,16 @@
       "titulo": "Elastografía hepática: consenso",
       "fuente": "SRU · Radiology 2020",
       "doi": "10.1148/radiol.2020192437"
+     },
+     {
+      "titulo": "Biopsia hepática",
+      "fuente": "AASLD · EXPO, Hepatology 2026",
+      "doi": "10.1097/HEP.0000000000001828"
+     },
+     {
+      "titulo": "Ecografía hepática multiparamétrica, parte 2: cuantificación de grasa",
+      "fuente": "WFUMB · Ultrasound Med Biol 2024",
+      "doi": "10.1016/j.ultrasmedbio.2024.03.014"
      }
     ]
    }
