@@ -1,10 +1,10 @@
-# Comprueba que las páginas de guías y los índices del buscador estén al día con datos/guias/.
+# Comprueba que las páginas de guías, los índices del buscador y la fecha de revisión estén al día con datos/.
 # Si alguien edita un JSON y olvida correr el generador, este paso falla y lo muestra en la pestaña Actions.
 name: Guías al día
 
 on:
   push:
-    paths: ['datos/**', 'herramientas/**', 'guias.html', '*/guias.html', '**/indice-guias.js']
+    paths: ['datos/**', 'herramientas/**', '*.html', '*/*.html', '**/indice-guias.js']
   pull_request:
   workflow_dispatch:
 

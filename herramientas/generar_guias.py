@@ -9,6 +9,9 @@
 
 Escribe, entre las marcas GUIAS:INICIO y GUIAS:FIN, el contenido de guias.html, pe/guias.html
 y py/guias.html, y el índice del buscador de cada portada (indice-guias.js, pe/…, py/…).
+También pone en cada página de cada país el mes de datos/revision.json en los elementos con
+data-revision («Fuentes revisadas en enero de 2027»), y copia en las páginas de Perú y Paraguay las
+partes de las páginas de Colombia marcadas con <!-- INCLUIR … --> (ver herramientas/incluir.py).
 Uso:  python3 herramientas/generar_guias.py           (regenera)
       python3 herramientas/generar_guias.py --revisar (falla si algo no está al día)
 Solo usa la biblioteca estándar de Python.
@@ -18,6 +21,9 @@ import json
 import re
 import sys
 from pathlib import Path
+
+sys.dont_write_bytecode = True  # sin carpeta __pycache__ en el repositorio
+import incluir  # herramientas/incluir.py  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / 'datos' / 'guias'
@@ -122,27 +128,60 @@ def indice(comun, pais):
             'window.BUSCADOR_GUIAS = ' + json.dumps(filas, ensure_ascii=False, indent=0).replace('\n', '') + ';\n')
 
 
+MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre',
+         'noviembre', 'diciembre']
+CARPETAS = {'co': '.', 'pe': 'pe', 'py': 'py'}
+REVISION = re.compile(r'(<(\w+)[^>]*\sdata-revision[^>]*>)[^<]*(</\2>)')
+
+
+def con_revision(s, mes):
+    """Pone «Fuentes revisadas en <mes> de <año>» en los elementos con data-revision."""
+    a, m = mes.split('-')
+    texto = f'Fuentes revisadas en {MESES[int(m) - 1]} de {a}'
+    return REVISION.sub(lambda x: x.group(1) + texto + x.group(3), s)
+
+
 def main():
     revisar = '--revisar' in sys.argv
     comun = json.loads((DATOS / 'comun.json').read_text())
-    pendientes = []
+    textos = {}  # ruta desde la raíz -> contenido nuevo; cada paso lee lo que dejó el anterior
+
+    def leer(ruta):
+        return textos[ruta] if ruta in textos else (RAIZ / ruta).read_text()
+
+    # 1) Guías e índices del buscador
     for cod, (pag, idx) in PAISES.items():
         pais = json.loads((DATOS / f'{cod}.json').read_text())
         sobra = set(pais['temas']) - {n['id'] for t in comun['temas'] for n in [t] + t.get('subtemas', [])}
         if sobra:
             sys.exit(f'{cod}.json usa temas que no existen en comun.json: {sorted(sobra)}')
-        ruta = RAIZ / pag
-        s = ruta.read_text()
+        s = leer(pag)
         a, b = s.index(INICIO) + len(INICIO), s.index(FIN)
-        nuevo = s[:a] + '\n' + pagina(comun, pais) + '\n' + s[b:]
-        for r, contenido in [(ruta, nuevo), (RAIZ / idx, indice(comun, pais))]:
-            actual = r.read_text() if r.exists() else ''
-            if actual != contenido:
-                pendientes.append(str(r.relative_to(RAIZ)))
-                if not revisar:
-                    r.write_text(contenido)
+        textos[pag] = s[:a] + '\n' + pagina(comun, pais) + '\n' + s[b:]
+        textos[idx] = indice(comun, pais)
+    # 2) Fecha de revisión de fuentes
+    revision = json.loads((RAIZ / 'datos' / 'revision.json').read_text())
+    for cod, carpeta in CARPETAS.items():
+        for r in sorted((RAIZ / carpeta).glob('*.html')):
+            ruta = str(r.relative_to(RAIZ))
+            textos[ruta] = con_revision(leer(ruta), revision[cod])
+    # 3) Partes de las páginas de Colombia que se copian en Perú y Paraguay (herramientas/incluir.py)
+    for carpeta in ('pe', 'py'):
+        for r in sorted((RAIZ / carpeta).glob('*.html')):
+            ruta = str(r.relative_to(RAIZ))
+            try:
+                textos[ruta] = incluir.generar(ruta, leer(ruta), leer)
+            except ValueError as e:
+                sys.exit(f'{ruta}: {e}')
+    pendientes = []
+    for ruta, contenido in textos.items():
+        r = RAIZ / ruta
+        if (r.read_text() if r.exists() else '') != contenido:
+            pendientes.append(ruta)
+            if not revisar:
+                r.write_text(contenido)
     if revisar and pendientes:
-        sys.exit('Páginas de guías desactualizadas; ejecute python3 herramientas/generar_guias.py: ' + ', '.join(pendientes))
+        sys.exit('Páginas desactualizadas; ejecute python3 herramientas/generar_guias.py: ' + ', '.join(pendientes))
     print(('Sin cambios.' if not pendientes else ('Desactualizado: ' if revisar else 'Actualizado: ') + ', '.join(pendientes)))
 
 

@@ -27,7 +27,8 @@
   <link rel="preload" href="../assets/fuentes/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../styles.css">
 </head>
-<body data-despues="../tabs.js ../calculadoras.js">
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 
 <header class="site has-country">
   <div class="wrap bar">
@@ -54,7 +55,7 @@
 <script src="../menu.js"></script>
 <script src="../pais.js"></script>
 
-<div class="pagehead">
+<div class="pagehead" id="contenido">
   <div class="wrap">
     <h1>Calculadoras</h1>
     <p>El cálculo se hace en su navegador; no se envía ni se guarda ningún dato.</p>
@@ -62,8 +63,211 @@
 </div>
 
 <main class="wrap">
-  <div data-incluir="../calculadoras.html" data-sel="main .split">
-    <p class="callout">Cargando las calculadoras… Si no aparecen, <a href="../calculadoras.html">ábralas aquí</a>.</p>
+  <div>
+    <!-- INCLUIR src="../calculadoras.html" sel="main .split" -->
+    <div class="split">
+    <nav class="menu" aria-label="Calculadoras">
+      <a href="#fib-4" data-tab="fib-4">FIB-4<small>Fibrosis avanzada</small></a>
+      <a href="#apri" data-tab="apri">APRI<small>Fibrosis y cirrosis</small></a>
+      <a href="#nfs" data-tab="nfs">NFS<small>Fibrosis en hígado graso</small></a>
+      <a href="#child-pugh" data-tab="child-pugh">Child-Pugh<small>Función hepática en cirrosis</small></a>
+      <a href="#meld-na" data-tab="meld-na">MELD-Na<small>Pronóstico en cirrosis</small></a>
+      <a href="#meld-3" data-tab="meld-3">MELD 3.0<small>Incluye sexo y albúmina</small></a>
+      <a href="#albi" data-tab="albi">ALBI<small>Función hepática en CHC</small></a>
+      <a href="#audit-c" data-tab="audit-c">AUDIT-C<small>Consumo de alcohol</small></a>
+      <a href="#maddrey" data-tab="maddrey">Maddrey<small>Gravedad de la hepatitis alcohólica</small></a>
+      <a href="#lille" data-tab="lille">Lille<small>Respuesta a corticoides</small></a>
+      <a href="#factor-r" data-tab="factor-r">Factor R<small>Patrón de daño por medicamentos</small></a>
+      <a href="#otras-calc" data-tab="otras-calc">Otras<small>Calculadoras oficiales externas</small></a>
+    </nav>
+
+    <div>
+      <!-- FIB-4 -->
+      <article class="panel" data-panel="fib-4">
+        <h2>FIB-4</h2>
+        <form data-calc="fib4" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="f4-edad">Edad</label><div class="in"><input id="f4-edad" name="edad" type="number" inputmode="numeric" step="1" min="0"><span class="u">años</span></div></div>
+            <div class="field"><label for="f4-ast">AST</label><div class="in"><input id="f4-ast" name="ast" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="f4-alt">ALT</label><div class="in"><input id="f4-alt" name="alt" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="f4-plt">Plaquetas</label><div class="in"><input id="f4-plt" name="plt" type="number" inputmode="decimal" step="any" min="0"><span class="u">×10³/µL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">Fórmula de <a href="https://doi.org/10.1002/hep.21178" target="_blank" rel="noopener">Sterling et al., 2006</a>, cuyos cortes en coinfección VIH/VHC son 1,45 y 3,25. En hígado graso, ≤ 1,30 hace poco probable la fibrosis avanzada y ≥ 2,67 la hace probable (<a href="https://doi.org/10.1016/j.cgh.2009.05.033" target="_blank" rel="noopener">Shah et al., 2009</a>); desde los 65 años el corte bajo es 2,0 (<a href="https://doi.org/10.1038/ajg.2016.453" target="_blank" rel="noopener">McPherson et al., 2017</a>). Poco fiable antes de los 35 años.</p>
+      </article>
+
+      <!-- APRI -->
+      <article class="panel" data-panel="apri">
+        <h2>APRI</h2>
+        <form data-calc="apri" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="ap-ast">AST</label><div class="in"><input id="ap-ast" name="ast" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="ap-uln">Límite superior normal de AST</label><div class="in"><input id="ap-uln" name="uln" type="number" inputmode="decimal" step="any" min="0" value="40"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="ap-plt">Plaquetas</label><div class="in"><input id="ap-plt" name="plt" type="number" inputmode="decimal" step="any" min="0"><span class="u">×10³/µL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note"><a href="https://doi.org/10.1053/jhep.2003.50346" target="_blank" rel="noopener">Wai et al., 2003</a>. En hepatitis B, la <a href="https://www.who.int/publications/i/item/9789240090903" target="_blank" rel="noopener">OMS (2024)</a> usa en adultos APRI &gt; 0,5 como indicio de fibrosis significativa y &gt; 1,0 de cirrosis; en 2015 el umbral de cirrosis era &gt; 2.</p>
+      </article>
+
+      <!-- NAFLD fibrosis score (NFS) -->
+      <article class="panel" data-panel="nfs">
+        <h2>NAFLD fibrosis score (NFS)</h2>
+        <form data-calc="nfs" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="nf-edad">Edad</label><div class="in"><input id="nf-edad" name="edad" type="number" inputmode="decimal" step="any" min="0"><span class="u">años</span></div></div>
+            <div class="field"><label for="nf-imc">Índice de masa corporal</label><div class="in"><input id="nf-imc" name="imc" type="number" inputmode="decimal" step="any" min="0"><span class="u">kg/m²</span></div></div>
+            <div class="field"><label for="nf-dm">Glucemia alterada en ayunas o diabetes</label><div class="in"><select id="nf-dm" name="dm"><option value="0">No</option><option value="1">Sí</option></select></div></div>
+            <div class="field"><label for="nf-ast">AST</label><div class="in"><input id="nf-ast" name="ast" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="nf-alt">ALT</label><div class="in"><input id="nf-alt" name="alt" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="nf-plt">Plaquetas</label><div class="in"><input id="nf-plt" name="plt" type="number" inputmode="decimal" step="any" min="0"><span class="u">×10³/µL</span></div></div>
+            <div class="field"><label for="nf-alb">Albúmina</label><div class="in"><input id="nf-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">−1,675 + 0,037 × edad + 0,094 × IMC + 1,13 × (glucemia alterada en ayunas o diabetes) + 0,99 × AST/ALT − 0,013 × plaquetas − 0,66 × albúmina (<a href="https://doi.org/10.1002/hep.21496" target="_blank" rel="noopener">Angulo et al., 2007</a>). Menos de −1,455 hace poco probable la fibrosis avanzada y más de 0,676 la hace probable; desde los 65 años el corte bajo es 0,12 (<a href="https://doi.org/10.1038/ajg.2016.453" target="_blank" rel="noopener">McPherson et al., 2017</a>). Poco fiable antes de los 35 años.</p>
+      </article>
+
+      <!-- Child-Pugh -->
+      <article class="panel" data-panel="child-pugh">
+        <h2>Child-Pugh</h2>
+        <form data-calc="cp" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="cp-bili">Bilirrubina total</label><div class="in"><input id="cp-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="cp-alb">Albúmina</label><div class="in"><input id="cp-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+            <div class="field"><label for="cp-inr">INR</label><div class="in"><input id="cp-inr" name="inr" type="number" inputmode="decimal" step="any" min="0"></div></div>
+            <div class="field"><label for="cp-asc">Ascitis</label><div class="in"><select id="cp-asc" name="asc"><option value="1">Ausente</option><option value="2">Leve</option><option value="3">Moderada a grave</option></select></div></div>
+            <div class="field"><label for="cp-enc">Encefalopatía</label><div class="in"><select id="cp-enc" name="enc"><option value="1">Ausente</option><option value="2">Grado 1–2</option><option value="3">Grado 3–4</option></select></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note"><a href="https://doi.org/10.1002/bjs.1800600817" target="_blank" rel="noopener">Pugh et al., 1973</a>, con el INR en lugar del tiempo de protrombina original, según la <a href="https://www.hcvguidelines.org/guidance/methods/table-4-child-turcotte-pugh-ctp-classification-of-cirrhosis-severity/" target="_blank" rel="noopener">tabla de AASLD–IDSA</a> (&lt; 1,7: 1 punto; 1,7–2,3: 2; &gt; 2,3: 3). Clase A: 5–6 puntos; B: 7–9; C: 10–15.</p>
+      </article>
+
+      <!-- MELD-Na -->
+      <article class="panel" data-panel="meld-na">
+        <h2>MELD-Na</h2>
+        <form data-calc="meldna" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="mn-bili">Bilirrubina total</label><div class="in"><input id="mn-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="mn-inr">INR</label><div class="in"><input id="mn-inr" name="inr" type="number" inputmode="decimal" step="any" min="0"></div></div>
+            <div class="field"><label for="mn-cr">Creatinina</label><div class="in"><input id="mn-cr" name="cr" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="mn-na">Sodio</label><div class="in"><input id="mn-na" name="na" type="number" inputmode="decimal" step="any" min="0"><span class="u">mEq/L</span></div></div>
+            <label class="check"><input id="mn-dial" name="dial" type="checkbox"> Diálisis ≥2 veces o TRRC 24 h en la última semana</label>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">Fórmula OPTN/UNOS (2016), descrita en <a href="https://doi.org/10.1053/j.gastro.2021.08.050" target="_blank" rel="noopener">Kim et al., 2021</a>. Valores &lt;1 se toman como 1; creatinina máxima 4,0; sodio acotado a 125–137; máximo 40. Se muestra también el MELD clásico, sin sodio: la guía ACG 2024 usa MELD &gt; 20 para definir hepatitis alcohólica grave.</p>
+      </article>
+
+      <!-- MELD 3.0 -->
+      <article class="panel" data-panel="meld-3">
+        <h2>MELD 3.0</h2>
+        <form data-calc="meld3" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="m3-sexo">Sexo</label><div class="in"><select id="m3-sexo" name="sexo"><option value="m">Masculino</option><option value="f">Femenino</option></select></div></div>
+            <div class="field"><label for="m3-bili">Bilirrubina total</label><div class="in"><input id="m3-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="m3-inr">INR</label><div class="in"><input id="m3-inr" name="inr" type="number" inputmode="decimal" step="any" min="0"></div></div>
+            <div class="field"><label for="m3-cr">Creatinina</label><div class="in"><input id="m3-cr" name="cr" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="m3-na">Sodio</label><div class="in"><input id="m3-na" name="na" type="number" inputmode="decimal" step="any" min="0"><span class="u">mEq/L</span></div></div>
+            <div class="field"><label for="m3-alb">Albúmina</label><div class="in"><input id="m3-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+            <label class="check"><input id="m3-dial" name="dial" type="checkbox"> Diálisis ≥2 veces o TRRC 24 h en la última semana</label>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note"><a href="https://doi.org/10.1053/j.gastro.2021.08.050" target="_blank" rel="noopener">Kim et al., 2021</a>. Valores &lt;1 se toman como 1; creatinina máxima 3,0; sodio 125–137; albúmina 1,5–3,5. El artículo no fija tope; aquí se limita a 40, como en el MELD-Na.</p>
+      </article>
+
+      <!-- ALBI -->
+      <article class="panel" data-panel="albi">
+        <h2>ALBI</h2>
+        <form data-calc="albi" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="al-bili">Bilirrubina total</label><div class="in"><input id="al-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="al-alb">Albúmina</label><div class="in"><input id="al-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note"><a href="https://doi.org/10.1200/JCO.2014.57.9151" target="_blank" rel="noopener">Johnson et al., 2015</a>. Grado 1: ≤ −2,60; grado 2: &gt; −2,60 a ≤ −1,39; grado 3: &gt; −1,39.</p>
+      </article>
+
+      <!-- AUDIT-C -->
+      <article class="panel" data-panel="audit-c">
+        <h2>AUDIT-C</h2>
+        <form data-calc="auditc" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="au-q1">¿Con qué frecuencia consume alguna bebida alcohólica?</label><div class="in"><select id="au-q1" name="q1"><option value="">Elegir</option><option value="0">Nunca</option><option value="1">Una o menos veces al mes</option><option value="2">De 2 a 4 veces al mes</option><option value="3">De 2 a 3 veces a la semana</option><option value="4">4 o más veces a la semana</option></select></div></div>
+            <div class="field"><label for="au-q2">¿Cuántas bebidas alcohólicas suele tomar en un día de consumo normal?</label><div class="in"><select id="au-q2" name="q2"><option value="">Elegir</option><option value="0">1 o 2</option><option value="1">3 o 4</option><option value="2">5 o 6</option><option value="3">De 7 a 9</option><option value="4">10 o más</option></select></div></div>
+            <div class="field"><label for="au-q3">¿Con qué frecuencia toma 6 o más bebidas alcohólicas en un solo día?</label><div class="in"><select id="au-q3" name="q3"><option value="">Elegir</option><option value="0">Nunca</option><option value="1">Menos de una vez al mes</option><option value="2">Mensualmente</option><option value="3">Semanalmente</option><option value="4">A diario o casi a diario</option></select></div></div>
+            <div class="field"><label for="au-sexo">Sexo</label><div class="in"><select id="au-sexo" name="sexo"><option value="m">Hombre</option><option value="f">Mujer</option></select></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">Tres primeras preguntas del AUDIT de la OMS, de 0 a 4 puntos cada una (<a href="https://doi.org/10.1001/archinte.158.16.1789" target="_blank" rel="noopener">Bush et al., 1998</a>). Es positivo con 4 o más puntos en hombres y 3 o más en mujeres (<a href="https://doi.org/10.1111/j.1530-0277.2007.00403.x" target="_blank" rel="noopener">Bradley et al., 2007</a>). Una bebida es un trago estándar; su tamaño cambia entre países.</p>
+      </article>
+
+      <!-- Maddrey -->
+      <article class="panel" data-panel="maddrey">
+        <h2>Función discriminante de Maddrey</h2>
+        <form data-calc="maddrey" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="md-tp">Protrombina del paciente</label><div class="in"><input id="md-tp" name="tp" type="number" inputmode="decimal" step="any" min="0"><span class="u">s</span></div></div>
+            <div class="field"><label for="md-tpc">Protrombina control</label><div class="in"><input id="md-tpc" name="tpc" type="number" inputmode="decimal" step="any" min="0"><span class="u">s</span></div></div>
+            <div class="field"><label for="md-bili">Bilirrubina total</label><div class="in"><input id="md-bili" name="bili" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">La guía <a href="https://doi.org/10.14309/ajg.0000000000002572" target="_blank" rel="noopener">ACG 2024</a> define la hepatitis alcohólica grave con MELD &gt; 20 (el MELD clásico aparece junto al <a href="#meld-na">MELD-Na</a>). El Maddrey es el índice histórico; un valor ≥ 32 también indica gravedad (<a href="https://doi.org/10.1002/hep.30866" target="_blank" rel="noopener">AASLD 2020</a>). Fórmula: 4,6 × (TP del paciente − TP control) + bilirrubina (<a href="https://doi.org/10.1016/0016-5085(78)90401-8" target="_blank" rel="noopener">Maddrey et al., 1978</a>, modificada por <a href="https://doi.org/10.7326/0003-4819-110-9-685" target="_blank" rel="noopener">Carithers et al., 1989</a>).</p>
+      </article>
+
+      <!-- Lille -->
+      <article class="panel" data-panel="lille">
+        <h2>Modelo de Lille</h2>
+        <form data-calc="lille" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="li-edad">Edad</label><div class="in"><input id="li-edad" name="edad" type="number" inputmode="decimal" step="any" min="0"><span class="u">años</span></div></div>
+            <div class="field"><label for="li-alb">Albúmina, día 0</label><div class="in"><input id="li-alb" name="alb" type="number" inputmode="decimal" step="any" min="0"><span class="u">g/dL</span></div></div>
+            <div class="field"><label for="li-b0">Bilirrubina, día 0</label><div class="in"><input id="li-b0" name="b0" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="li-b7">Bilirrubina, día 7 (o día 4)</label><div class="in"><input id="li-b7" name="b7" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="li-cr">Creatinina, día 0</label><div class="in"><input id="li-cr" name="cr" type="number" inputmode="decimal" step="any" min="0"><span class="u">mg/dL</span></div></div>
+            <div class="field"><label for="li-tp">Protrombina, día 0</label><div class="in"><input id="li-tp" name="tp" type="number" inputmode="decimal" step="any" min="0"><span class="u">s</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note"><a href="https://doi.org/10.1002/hep.21607" target="_blank" rel="noopener">Louvet et al., 2007</a>. Se calcula tras 7 días de corticoides; creatinina &gt; 1,3 mg/dL cuenta como insuficiencia renal. Un valor &gt; 0,45 indica falta de respuesta; la guía ACG 2024 recomienda suspender los corticoides en ese caso y acepta también el cálculo al día 4.</p>
+      </article>
+
+      <!-- Factor R (lesión hepática por medicamentos) -->
+      <article class="panel" data-panel="factor-r">
+        <h2>Factor R (lesión hepática por medicamentos)</h2>
+        <form data-calc="factorr" autocomplete="off">
+          <div class="fields">
+            <div class="field"><label for="fr-alt">ALT</label><div class="in"><input id="fr-alt" name="alt" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="fr-ulnalt">Límite superior normal de ALT</label><div class="in"><input id="fr-ulnalt" name="ulnalt" type="number" inputmode="decimal" step="any" min="0" value="40"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="fr-fa">Fosfatasa alcalina</label><div class="in"><input id="fr-fa" name="fa" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+            <div class="field"><label for="fr-ulnfa">Límite superior normal de fosfatasa alcalina</label><div class="in"><input id="fr-ulnfa" name="ulnfa" type="number" inputmode="decimal" step="any" min="0"><span class="u">U/L</span></div></div>
+          </div>
+          <div class="out"><div><span class="n">—</span></div><button class="ghost" type="reset">Borrar</button></div>
+        </form>
+        <p class="note">(ALT ÷ su límite superior normal) ÷ (fosfatasa alcalina ÷ su límite superior normal), con los valores del inicio del daño. Patrón hepatocelular si es mayor de 5, colestásico si es menor de 2 y mixto entre ambos (<a href="https://www.ncbi.nlm.nih.gov/books/NBK548272/" target="_blank" rel="noopener">LiverTox, RUCAM</a>); la guía de la <a href="https://doi.org/10.1016/j.jhep.2019.02.014" target="_blank" rel="noopener">EASL (2019)</a> usa ≥ 5 y ≤ 2. El patrón orienta la evaluación de causalidad con RUCAM.</p>
+      </article>
+
+      <!-- Otras calculadoras -->
+      <article class="panel" data-panel="otras-calc">
+        <h2>Otras calculadoras</h2>
+        <p class="scope">Calculadoras oficiales de los grupos que publicaron cada escala. Se abren en su sitio, en inglés.</p>
+        <ul class="links">
+          <li><a href="https://efclif.com/research-infrastructure/score-calculators/" target="_blank" rel="noopener"><span><span class="t">CLIF-C ACLF, CLIF-C AD y CLIF-C OF</span><span class="m">Falla hepática aguda sobre crónica y cirrosis descompensada · EF-CLIF</span></span></a></li>
+          <li><a href="https://www.uk-pbc.com/resources/tools/riskcalculator/" target="_blank" rel="noopener"><span><span class="t">Riesgo UK-PBC</span><span class="m">Colangitis biliar primaria · UK-PBC, en hoja de Excel y app</span></span></a></li>
+          <li><a href="https://www.vocalpennscore.com/" target="_blank" rel="noopener"><span><span class="t">VOCAL-Penn</span><span class="m">Riesgo quirúrgico en cirrosis · Universidad de Pensilvania</span></span></a></li>
+          <li><a href="https://www.mdcalc.com/calc/10654/metroticket-calculator-hepatocellular-carcinoma-hcc-survival-2" target="_blank" rel="noopener"><span><span class="t">Metroticket 2.0</span><span class="m">Supervivencia tras trasplante por carcinoma hepatocelular · MDCalc</span></span></a></li>
+          <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK548272/" target="_blank" rel="noopener"><span><span class="t">RUCAM</span><span class="m">Causalidad de la lesión hepática por medicamentos · LiverTox</span></span></a></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+    <!-- /INCLUIR -->
   </div>
   <noscript><p class="callout">Las calculadoras necesitan JavaScript.</p></noscript>
 
@@ -72,9 +276,10 @@
 <footer class="site">
   <div class="wrap row">
     <span>HepaHub Paraguay · Proyecto Digital Hepatology Hub (DHH) · <a href="mailto:g.gastrohepatologia@udea.edu.co">g.gastrohepatologia@udea.edu.co</a> · <a href="mailto:hepahub@gmail.com">hepahub@gmail.com</a></span>
-    <span>Coordinación: <a href="acerca.html#coordinacion">Jimmy Daza</a> · Sitio informativo, no diagnóstico · <a href="aviso-legal.html">Aviso legal</a></span>
+    <span>Coordinación: <a href="acerca.html#coordinacion">Jimmy Daza</a> · Sitio informativo, no diagnóstico · <span data-revision>Fuentes revisadas en enero de 2027</span> · <a href="aviso-legal.html">Aviso legal</a></span>
   </div>
 </footer>
-<script src="../incluir.js"></script>
+<script src="../tabs.js"></script>
+<script src="../calculadoras.js"></script>
 </body>
 </html>
