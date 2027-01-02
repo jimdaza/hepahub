@@ -41,7 +41,6 @@ El generador escribe entre las marcas `<!-- GUIAS:INICIO … -->` y `<!-- GUIAS:
 | `pe/*.html` | HepaHub Perú: portada (cifras, ruta de hepatitis C, novedades), normas y guías (MINSA, EsSalud–IETSI), calculadoras con notas de las guías peruanas, medicamentos (PNUME, tabla por condición, evaluaciones del IETSI y normas recientes), educación (APEH), acerca de y aviso legal. Usan los estilos y scripts de la raíz |
 | `py/*.html` | HepaHub Paraguay, versión de referencia: portada (cifras, hepatitis B según la OMS y el MSPBS, novedades), guías (MSPBS, INAT), calculadoras, medicamentos (Lista de Tecnologías Sanitarias, tabla por condición y normas recientes), educación (SPGE), acerca de y aviso legal |
 | `datos/guias/*.json`, `herramientas/generar_guias.py` | Base de guías (común y por país) y su generador |
-| `sitemap.xml`, `robots.txt` | Mapa del sitio para los buscadores (las 21 páginas, con su dirección canónica) y reglas de indexación. Al agregar o quitar una página, cambiar `sitemap.xml` |
 | `indice-guias.js` (uno por país), `indice-comun.js` | Índices del buscador: guías del país y entradas comunes |
 | `incluir.js` | Inserta en las páginas de Perú y Paraguay partes de las páginas de Colombia (calculadoras, rutas comunes, novedades internacionales, franja del proyecto, webinars, cursos, pacientes, seguridad de medicamentos, «Cómo se elabora» y eventos) para no copiar contenido |
 | `tabs.js` | Muestra un panel a la vez (guías, calculadoras, rutas) |
@@ -49,6 +48,7 @@ El generador escribe entre las marcas `<!-- GUIAS:INICIO … -->` y `<!-- GUIAS:
 | `styles.css` | Colores y estilos |
 | `assets/` | Logos, ícono, fotos del proyecto DHH (autorizadas) y tipografías Inter y Lexend en `assets/fuentes/` (licencia SIL OFL; se declaran en `styles.css`, sin pedirlas a Google) |
 | `CNAME` | Dominio `hepahub.org` |
+| `sitemap.xml`, `robots.txt` | Mapa del sitio para los buscadores (las 21 páginas, con su dirección canónica) y reglas de indexación. Al agregar o quitar una página, cambiar `sitemap.xml` |
 
 Para agregar una guía: en `datos/guias/comun.json` (si es latinoamericana, internacional o de salud pública) o en el JSON del país, agregar `{"titulo": …, "fuente": …, "doi": …}` (o `"url"`) en el tema y grupo que corresponde, y correr el generador. Para agregar un tema o subtema: crearlo en `comun.json` (el orden del archivo es el orden del menú) y correr el generador; aparece en los tres países y en sus buscadores. Para agregar un país: crear `datos/guias/XX.json`, copiar la carpeta `py/` como `XX/`, agregar el país en `PAISES` de `herramientas/generar_guias.py` y en el selector de país de todas las páginas.
 
