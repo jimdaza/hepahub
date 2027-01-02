@@ -19,9 +19,8 @@
   <meta property="og:image:alt" content="HepaHub: Hepatología al día. Guías, calculadoras y recursos de hepatología en el Perú.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/icono.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="../assets/fuentes/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fuentes/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -70,7 +69,7 @@
       <p>Petitorio Nacional Único de Medicamentos Esenciales (PNUME) para el sector público. RM 633-2023/MINSA.</p>
       <span class="go">MINSA–DIGEMID ↗</span>
     </a>
-    <a class="card" href="https://busquedas.elperuano.pe/dispositivo/NL/2565753-1" target="_blank" rel="noopener">
+    <a class="card" href="https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2026/RM_929-2026-MINSA.pdf" target="_blank" rel="noopener">
       <h3>Lista de hepatitis y VIH</h3>
       <p>Lista complementaria al PNUME de octubre de 2026: tenofovir alafenamida y sofosbuvir/daclatasvir.</p>
       <span class="go">RM 929-2026/MINSA ↗</span>
@@ -94,11 +93,11 @@
           <tbody>
             <tr class="grp"><th colspan="3">Hepatitis B</th></tr>
             <tr><td>Análogos de nucleós(t)idos</td><td>Tenofovir disoproxilo, entecavir</td><td><span class="tag p">PNUME</span><small>Entecavir cuando no se pueda usar tenofovir</small></td></tr>
-            <tr><td></td><td>Tenofovir alafenamida</td><td><span class="tag c">Lista complementaria</span><small>RM 929-2026/MINSA</small></td></tr>
+            <tr><td></td><td>Tenofovir alafenamida</td><td><span class="tag c">Lista complementaria</span><small>RM 929-2026/MINSA: adultos, con o sin enfermedad renal u ósea, como alternativa al disoproxilo; si hay daño renal, con depuración de 15 ml/min o más</small></td></tr>
 
             <tr class="grp"><th colspan="3">Hepatitis C</th></tr>
             <tr><td>Antivirales de acción directa</td><td>Sofosbuvir/velpatasvir</td><td><span class="tag p">PNUME</span><small>En personas sin tratamiento previo</small></td></tr>
-            <tr><td></td><td>Sofosbuvir/daclatasvir</td><td><span class="tag c">Lista complementaria</span><small>RM 929-2026/MINSA</small></td></tr>
+            <tr><td></td><td>Sofosbuvir/daclatasvir</td><td><span class="tag c">Lista complementaria</span><small>RM 929-2026/MINSA: genotipos 1 a 6, con o sin cirrosis</small></td></tr>
             <tr><td></td><td>Glecaprevir/pibrentasvir</td><td><span class="tag q">Fuera del PNUME</span></td></tr>
 
             <tr class="grp"><th colspan="3">Cirrosis y complicaciones</th></tr>
@@ -157,10 +156,9 @@
           <thead><tr><th>Norma</th><th>Qué establece</th><th>Fecha</th></tr></thead>
           <tbody>
             <tr><td><a href="https://busquedas.elperuano.pe/dispositivo/NL/2565749-1" target="_blank" rel="noopener">Decreto Supremo 016-2026-SA</a><small>MINSA</small></td><td>Modifica el reglamento de la Ley 28189 de donación y trasplante, incluido el diagnóstico de muerte encefálica.</td><td>Octubre de 2026</td></tr>
-            <tr><td><a href="https://busquedas.elperuano.pe/dispositivo/NL/2565753-1" target="_blank" rel="noopener">RM 929-2026/MINSA</a><small>MINSA</small></td><td>Lista complementaria al PNUME para VIH y hepatitis: tenofovir alafenamida para hepatitis B y sofosbuvir/daclatasvir para hepatitis C.</td><td>Octubre de 2026</td></tr>
+            <tr><td><a href="https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2026/RM_929-2026-MINSA.pdf" target="_blank" rel="noopener">RM 929-2026/MINSA</a><small>MINSA</small></td><td>Lista complementaria al PNUME para VIH y hepatitis: tenofovir alafenamida para hepatitis B y sofosbuvir/daclatasvir para hepatitis C.</td><td>Octubre de 2026</td></tr>
             <tr><td><a href="https://busquedas.elperuano.pe/dispositivo/NL/2521547-1" target="_blank" rel="noopener">RM 539-2026/MINSA</a><small>MINSA</small></td><td>Modifica la norma técnica de acreditación de establecimientos donadores y trasplantadores (NTS 151-MINSA/2019/DIGDOT).</td><td>Junio de 2026</td></tr>
-            <tr><td><a href="https://busquedas.elperuano.pe/dispositivo/NL/2431428-1" target="_blank" rel="noopener">RM 543-2025/MINSA</a><small>MINSA</small></td><td>Lista complementaria al PNUME de medicamentos para enfermedades oncológicas.</td><td>Agosto de 2025</td></tr>
-            <tr><td><a href="https://busquedas.elperuano.pe/dispositivo/NL/2409619-3" target="_blank" rel="noopener">Decreto Supremo 009-2025-SA</a><small>MINSA</small></td><td>Reglamento de la Ley 31756 (2023), que promueve la donación de órganos y tejidos para trasplante.</td><td>Junio de 2025</td></tr>
+              <tr><td><a href="https://busquedas.elperuano.pe/dispositivo/NL/2409619-3" target="_blank" rel="noopener">Decreto Supremo 009-2025-SA</a><small>MINSA</small></td><td>Reglamento de la Ley 31756 (2023), que promueve la donación de órganos y tejidos para trasplante.</td><td>Junio de 2025</td></tr>
             <tr><td><a href="https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2023/RM_633-2023-MINSA.pdf" target="_blank" rel="noopener">RM 633-2023/MINSA</a><small>MINSA–DIGEMID</small></td><td>Petitorio Nacional Único de Medicamentos Esenciales (PNUME) para el sector salud.</td><td>Julio de 2023</td></tr>
           </tbody>
         </table>
