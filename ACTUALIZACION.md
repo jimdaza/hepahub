@@ -28,6 +28,9 @@ Nada se publica directamente. Todo cambio va en una rama `actualizacion-AAAA-MM`
 - Cuerpo: lista de cambios, cada uno con fuente (DOI o URL oficial) y fecha; apartado "Para revisión del comité" con lo que cambia una recomendación (rutas por condición, umbrales); lo revisado sin cambios.
 - Si no hay novedades: no abrir pull request; solo informar.
 
+## Fecha de revisión
+- Al terminar la revisión de un país, poner el mes en `datos/revision.json` (`"co": "2027-02"`) y correr `python3 herramientas/generar_guias.py`: cambia «Fuentes revisadas en …» en el pie de todas las páginas de ese país y bajo el título de Guías y Medicamentos. Solo se cambia si ese mes de verdad se revisaron sus fuentes.
+
 ## Comprobaciones antes de abrir la pull request
 - Cada DOI resuelve al artículo correcto (PubMed).
 - Las páginas cambiadas abren sin errores en escritorio y móvil.

@@ -9,6 +9,8 @@
 
 Escribe, entre las marcas GUIAS:INICIO y GUIAS:FIN, el contenido de guias.html, pe/guias.html
 y py/guias.html, y el índice del buscador de cada portada (indice-guias.js, pe/…, py/…).
+También pone en cada página de cada país el mes de datos/revision.json en los elementos con
+data-revision («Fuentes revisadas en enero de 2027»).
 Uso:  python3 herramientas/generar_guias.py           (regenera)
       python3 herramientas/generar_guias.py --revisar (falla si algo no está al día)
 Solo usa la biblioteca estándar de Python.
@@ -122,6 +124,19 @@ def indice(comun, pais):
             'window.BUSCADOR_GUIAS = ' + json.dumps(filas, ensure_ascii=False, indent=0).replace('\n', '') + ';\n')
 
 
+MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre',
+         'noviembre', 'diciembre']
+CARPETAS = {'co': '.', 'pe': 'pe', 'py': 'py'}
+REVISION = re.compile(r'(<(\w+)[^>]*\sdata-revision[^>]*>)[^<]*(</\2>)')
+
+
+def con_revision(s, mes):
+    """Pone «Fuentes revisadas en <mes> de <año>» en los elementos con data-revision."""
+    a, m = mes.split('-')
+    texto = f'Fuentes revisadas en {MESES[int(m) - 1]} de {a}'
+    return REVISION.sub(lambda x: x.group(1) + texto + x.group(3), s)
+
+
 def main():
     revisar = '--revisar' in sys.argv
     comun = json.loads((DATOS / 'comun.json').read_text())
@@ -141,8 +156,17 @@ def main():
                 pendientes.append(str(r.relative_to(RAIZ)))
                 if not revisar:
                     r.write_text(contenido)
+    revision = json.loads((RAIZ / 'datos' / 'revision.json').read_text())
+    for cod, carpeta in CARPETAS.items():
+        for r in sorted((RAIZ / carpeta).glob('*.html')):
+            actual = r.read_text()
+            contenido = con_revision(actual, revision[cod])
+            if actual != contenido:
+                pendientes.append(str(r.relative_to(RAIZ)))
+                if not revisar:
+                    r.write_text(contenido)
     if revisar and pendientes:
-        sys.exit('Páginas de guías desactualizadas; ejecute python3 herramientas/generar_guias.py: ' + ', '.join(pendientes))
+        sys.exit('Páginas desactualizadas; ejecute python3 herramientas/generar_guias.py: ' + ', '.join(pendientes))
     print(('Sin cambios.' if not pendientes else ('Desactualizado: ' if revisar else 'Actualizado: ') + ', '.join(pendientes)))
 
 
