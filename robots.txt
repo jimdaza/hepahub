@@ -1,0 +1,8 @@
+# hepahub.org: todo el sitio se puede indexar, salvo los archivos de trabajo del repositorio.
+User-agent: *
+Disallow: /datos/
+Disallow: /herramientas/
+Disallow: /README.md
+Disallow: /ACTUALIZACION.md
+
+Sitemap: https://hepahub.org/sitemap.xml

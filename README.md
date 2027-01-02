@@ -49,6 +49,7 @@ El generador escribe entre las marcas `<!-- GUIAS:INICIO … -->` y `<!-- GUIAS:
 | `styles.css` | Colores y estilos |
 | `assets/` | Logos, ícono, fotos del proyecto DHH (autorizadas) y tipografías Inter y Lexend en `assets/fuentes/` (licencia SIL OFL; se declaran en `styles.css`, sin pedirlas a Google) |
 | `CNAME` | Dominio `hepahub.org` |
+| `sitemap.xml`, `robots.txt` | Mapa del sitio para los buscadores (las 21 páginas, con su dirección canónica) y reglas de indexación. Al agregar o quitar una página, cambiar `sitemap.xml` |
 
 Para agregar una guía: en `datos/guias/comun.json` (si es latinoamericana, internacional o de salud pública) o en el JSON del país, agregar `{"titulo": …, "fuente": …, "doi": …}` (o `"url"`) en el tema y grupo que corresponde, y correr el generador. Para agregar un tema o subtema: crearlo en `comun.json` (el orden del archivo es el orden del menú) y correr el generador; aparece en los tres países y en sus buscadores. Para agregar un país: crear `datos/guias/XX.json`, copiar la carpeta `py/` como `XX/`, agregar el país en `PAISES` de `herramientas/generar_guias.py` y en el selector de país de todas las páginas.
 
