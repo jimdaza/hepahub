@@ -41,6 +41,7 @@ El generador escribe entre las marcas `<!-- GUIAS:INICIO … -->` y `<!-- GUIAS:
 | `pe/*.html` | HepaHub Perú: portada (cifras, ruta de hepatitis C, novedades), normas y guías (MINSA, EsSalud–IETSI), calculadoras con notas de las guías peruanas, medicamentos (PNUME, tabla por condición, evaluaciones del IETSI y normas recientes), educación (APEH), acerca de y aviso legal. Usan los estilos y scripts de la raíz |
 | `py/*.html` | HepaHub Paraguay, versión de referencia: portada (cifras, hepatitis B según la OMS y el MSPBS, novedades), guías (MSPBS, INAT), calculadoras, medicamentos (Lista de Tecnologías Sanitarias, tabla por condición y normas recientes), educación (SPGE), acerca de y aviso legal |
 | `datos/guias/*.json`, `herramientas/generar_guias.py` | Base de guías (común y por país) y su generador |
+| `sitemap.xml`, `robots.txt` | Mapa del sitio para los buscadores (las 21 páginas, con su dirección canónica) y reglas de indexación. Al agregar o quitar una página, cambiar `sitemap.xml` |
 | `indice-guias.js` (uno por país), `indice-comun.js` | Índices del buscador: guías del país y entradas comunes |
 | `incluir.js` | Inserta en las páginas de Perú y Paraguay partes de las páginas de Colombia (calculadoras, rutas comunes, novedades internacionales, franja del proyecto, webinars, cursos, pacientes, seguridad de medicamentos, «Cómo se elabora» y eventos) para no copiar contenido |
 | `tabs.js` | Muestra un panel a la vez (guías, calculadoras, rutas) |
