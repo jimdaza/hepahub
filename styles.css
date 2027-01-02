@@ -73,6 +73,7 @@ nav.main a[aria-current="page"] { background: var(--teal-soft); color: var(--nav
 .pagehead { background: #fff; border-bottom: 1px solid var(--line); padding: 36px 0 30px; }
 .pagehead h1 { font-size: clamp(28px, 3.6vw, 38px); margin: 0 0 6px; }
 .pagehead p { color: var(--muted); margin: 0; max-width: 680px; }
+.pagehead p.revisado { font-size: 14px; margin-top: 8px; }
 main { padding: 32px 0 8px; }
 main.wrap { padding-top: 28px; padding-bottom: 8px; }
 section.block { margin-top: 40px; }

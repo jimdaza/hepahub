@@ -1,0 +1,6 @@
+{
+  "nota": "Mes de la última revisión de fuentes de cada país (AAAA-MM). Lo actualiza la revisión mensual; después correr herramientas/generar_guias.py.",
+  "co": "2027-01",
+  "pe": "2027-01",
+  "py": "2027-01"
+}
