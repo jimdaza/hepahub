@@ -171,7 +171,7 @@
      "id": "hepatitis-d",
      "etiqueta": "Hepatitis D",
      "titulo": "Hepatitis D (delta)",
-     "descripcion": "Solo afecta a personas con hepatitis B (HBsAg positivo). La OMS (2024) y la AASLD (2026) recomiendan buscar anticuerpos contra el virus delta al menos una vez en toda persona con HBsAg positivo.",
+     "descripcion": "Solo afecta a personas con hepatitis B (HBsAg positivo). La AASLD (2026) recomienda buscar anticuerpos contra el virus delta al menos una vez en toda persona con HBsAg positivo; la OMS (2024) también prefiere hacer la prueba a todas, con recomendación condicional.",
      "busqueda": "Hepatitis D (delta)",
      "buscar": "vhd hdv delta bulevirtida anti-hdv",
      "grupos": {
@@ -1160,7 +1160,7 @@
      },
      {
       "titulo": "Enfermedad de Wilson",
-      "fuente": "AASLD · Hepatology 2022",
+      "fuente": "AASLD · Hepatology 2025 (en línea 2022)",
       "doi": "10.1002/hep.32801"
      },
      {

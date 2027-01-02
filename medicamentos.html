@@ -20,9 +20,8 @@
   <meta property="og:image:alt" content="HepaHub: Hepatología al día. Guías, calculadoras y recursos de hepatología en Colombia.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icono.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fuentes/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -116,7 +115,8 @@
 
           <tr class="grp"><th colspan="3">Cáncer de vías biliares</th></tr>
           <tr><td>Inmunoterapia, enfermedad avanzada</td><td>Durvalumab o pembrolizumab, combinados con gemcitabina y cisplatino</td><td><span class="tag p">PBS</span><small>Anexo 1, para durvalumab y pembrolizumab</small></td></tr>
-          <tr><td>Quimioterapia</td><td>Gemcitabina, oxaliplatino, capecitabina</td><td><span class="tag m">MIPRES</span><small>Uso en la lista UNIRS, que la UPC no cubre (art. 35)</small></td></tr>
+          <tr><td>Quimioterapia</td><td>Gemcitabina, oxaliplatino</td><td><span class="tag m">MIPRES</span><small>Uso en la lista UNIRS, con evidencia suficiente; la UPC no lo cubre (art. 35)</small></td></tr>
+          <tr><td></td><td>Capecitabina</td><td><span class="tag m">MIPRES</span><small>Uso en la lista UNIRS, con evidencia insuficiente; la UPC no lo cubre (art. 35)</small></td></tr>
 
           <tr class="grp"><th colspan="3">Hepatitis autoinmune</th></tr>
           <tr><td>Corticoides</td><td>Budesonida</td><td><span class="tag p">PBS</span><small>Anexo 1; cápsula de 3 mg</small></td></tr>
@@ -131,7 +131,7 @@
         </tbody>
       </table>
     </div>
-    <p class="note">Según el Anexo 1 de la <a href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3160-de-2026.pdf" target="_blank" rel="noopener">Resolución 3160 de 2026</a> (vigencia 2027), revisado en enero de 2027. Registros sanitarios: <a href="https://www.invima.gov.co/biblioteca/acom-for110-vig-1126pdf" target="_blank" rel="noopener">listado de vigentes</a> y <a href="https://www.invima.gov.co/biblioteca/acom-for110-tnc-1126pdf" target="_blank" rel="noopener">listado de no comercializados</a> del INVIMA, noviembre de 2026, y <a href="https://consultaregistro.invima.gov.co/ConsultasCapcha/consultas/consreg_encabcum.jsp" target="_blank" rel="noopener">consulta de registros</a>, 1 de enero de 2027. Usos no incluidos en el registro sanitario: <a href="https://consultorsalud.com/incorpora-usos-de-medicamentos-cancer-infantil/" target="_blank" rel="noopener">lista UNIRS del MinSalud</a>, junio de 2026. La UPC solo paga las indicaciones autorizadas por el INVIMA y, en algunas filas del Anexo 1, usos específicos (artículo 35); la aclaración de cada medicamento se consulta en POS Pópuli. «Off-label»: uso fuera del registro INVIMA; toque la etiqueta para ver por qué.</p>
+    <p class="note">Según el Anexo 1 de la <a href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3160-de-2026.pdf" target="_blank" rel="noopener">Resolución 3160 de 2026</a> (vigencia 2027), revisado en enero de 2027. Registros sanitarios: <a href="https://www.invima.gov.co/biblioteca/acom-for110-vig-1126pdf" target="_blank" rel="noopener">listado de vigentes</a> y <a href="https://www.invima.gov.co/biblioteca/acom-for110-tnc-1126pdf" target="_blank" rel="noopener">listado de no comercializados</a> del INVIMA, noviembre de 2026, y <a href="https://consultaregistro.invima.gov.co/ConsultasCapcha/consultas/consreg_encabcum.jsp" target="_blank" rel="noopener">consulta de registros</a>, 1 de enero de 2027. Usos no incluidos en el registro sanitario: <a href="https://consultorsalud.com/wp-content/uploads/2026/07/UNIRS-V25-06-2026.xlsx" target="_blank" rel="noopener">lista UNIRS del MinSalud</a> (Excel), 25 de junio de 2026. La UPC solo paga las indicaciones autorizadas por el INVIMA y, en algunas filas del Anexo 1, usos específicos (artículo 35); la aclaración de cada medicamento se consulta en POS Pópuli. «Off-label»: uso fuera del registro INVIMA; toque la etiqueta para ver por qué.</p>
 
     <div class="callout">
       <strong>Qué significa «Off-label».</strong> Una guía puede recomendar un medicamento para un uso que el INVIMA no ha autorizado. No está prohibido, pero cambia quién lo paga y exige revisar las contraindicaciones. Cada indicación vale solo para la enfermedad que nombra la ficha: estar indicado en cirrosis o várices no lo autoriza en colangitis biliar primaria. Las sociedades científicas pueden pedir al MinSalud que tramite la inclusión de un uso ante el INVIMA (<a href="https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/8_RESOLUCIONES/RESOLUCIONES%202026/Resolucion%20001816%20de%202026.pdf" target="_blank" rel="noopener">Resolución 1816 de 2026, art. 44</a>).
