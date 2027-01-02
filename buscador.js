@@ -4,9 +4,21 @@
   // Orden: guías del país (indice-guias.js, generado desde datos/guias/), entradas comunes (indice-comun.js)
   // y entradas propias de la portada de cada país (window.BUSCADOR_LOCAL).
   const IDX = (window.BUSCADOR_GUIAS || []).concat(window.BUSCADOR_COMUN || [], window.BUSCADOR_LOCAL || [])
-.map(([t, d, u, k]) => ({ t, d, u, k: norm(t + ' ' + k) }));
+.map(([t, d, u, k], i) => ({ t, d, u, i, tn: ' ' + norm(t).replace(/ +/g, ' ').trim() + ' ', toks: norm(t + ' ' + k).split(' ').filter(Boolean) }));
 
   function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' '); }
+  // Una letra o cifra sola («hepatitis d») cuenta solo como palabra completa; dos o tres, como comienzo de
+  // palabra; cuatro o más, en cualquier parte de una palabra.
+  function hay(toks, w) {
+    return toks.some((t) => (w.length === 1 ? t === w : w.length < 4 ? t.startsWith(w) : t.includes(w)));
+  }
+  // Primero el título igual a la búsqueda, luego el que empieza con ella, el que la contiene como frase y
+  // el que tiene más palabras de la búsqueda; a igualdad, el orden del índice.
+  function puntos(e, words) {
+    const f = ' ' + words.join(' ');
+    const enTitulo = words.filter((w) => hay(e.tn.trim().split(' '), w)).length;
+    return (e.tn === f + ' ' ? 1000 : 0) + (e.tn.startsWith(f) ? 500 : 0) + (e.tn.includes(f) ? 200 : 0) + enTitulo * 10;
+  }
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   const q = document.getElementById('q');
@@ -16,7 +28,8 @@
   function render() {
     const words = norm(q.value).split(' ').filter(Boolean);
     if (!words.length) { box.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
-    hits = IDX.filter((e) => words.every((w) => e.k.includes(w))).slice(0, 7);
+    hits = IDX.filter((e) => words.every((w) => hay(e.toks, w)))
+      .map((e) => ({ e, p: puntos(e, words) })).sort((a, b) => b.p - a.p || a.e.i - b.e.i).map((x) => x.e).slice(0, 7);
     sel = hits.length ? 0 : -1;
     box.innerHTML = hits.length
       ? hits.map((e, i) => `<li role="option"><a href="${e.u}"${e.u.startsWith('http') ? ' target="_blank" rel="noopener"' : ''} class="${i === sel ? 'on' : ''}">${esc(e.t)}<span>${esc(e.d)}</span></a></li>`).join('')
