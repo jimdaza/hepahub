@@ -184,6 +184,9 @@ a.card .go { color: var(--teal); font-weight: 600; font-size: 14.5px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { text-decoration: none; background: #fff; border: 1px solid var(--line); color: var(--navy); font-weight: 500; padding: 8px 15px; border-radius: 999px; }
 .chips a:hover { border-color: var(--teal); background: var(--teal-soft); }
+.saltos { margin: 0 0 22px; gap: 6px; }
+.saltos a { padding: 6px 12px; font-size: 14px; }
+tr.grp, section.block { scroll-margin-top: 16px; }
 .callout { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--teal); border-radius: 12px; padding: 16px 18px; margin-top: 16px; font-size: 15px; }
 
 /* Tabla */
